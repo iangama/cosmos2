@@ -1,0 +1,9 @@
+{
+  "accepted": true,
+  "completed": true,
+  "stage": "output/c214-orbit-maps-ui-staging-v4",
+  "functional_receipt": "evidence/c214-orbit-maps-ui-20261126c.json",
+  "functional_groups_passed": 18,
+  "review_scope": "Separate browser captures at100/150; static sampling control hidden, quantitative map visible earlier, legend and requested measurement revealed after action, signed residual and constant-value states. No original-launcher or native acceptance.",
+  "native_delivered": false
+}

@@ -1,0 +1,34 @@
+{
+  "accepted": true,
+  "completed": true,
+  "checked_utc": "2026-11-26T17:07:40.408863+00:00",
+  "repository": "https://github.com/iangama/cosmos2",
+  "repository_id": 1473449354,
+  "branch": "main",
+  "final_commit": "4b404d10bb5519a677c8cf62d97b1fd076a33538",
+  "final_tree": "dcd8429618a5a0ac21ad5190ea979b049be03b59",
+  "remote_head": "4b404d10bb5519a677c8cf62d97b1fd076a33538",
+  "commits_checked": 2,
+  "published_paths": 14360,
+  "github_author_logins": [
+    "iangama"
+  ],
+  "github_committer_logins": [
+    "iangama"
+  ],
+  "github_contributors": [
+    {
+      "login": "iangama",
+      "contributions": 1
+    }
+  ],
+  "tracked_worktree_clean": true,
+  "old_history_preserved": true,
+  "candidate": "0.29.0",
+  "anonymous_access_receipt": "evidence/github-republish-public-access-20261126a.json",
+  "handoff": "PUBLICACAO-GITHUB-20261126.txt",
+  "owner_requested_stop_after_publication": true,
+  "remaining_publication_work": false,
+  "scientific_implementation_started": false,
+  "scope": "Final remote branch/tree and attribution verification after publishing the confirmation handoff; local audit receipt only to avoid recursive commit hashes."
+}

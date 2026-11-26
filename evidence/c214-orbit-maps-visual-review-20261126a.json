@@ -1,0 +1,16 @@
+{
+  "accepted": false,
+  "completed": true,
+  "stage": "output/c214-orbit-maps-ui-staging-v2",
+  "functional_receipt": "evidence/c214-orbit-maps-ui-20261126a.json",
+  "functional_groups_passed": 18,
+  "findings": [
+    "Author label display:flex overrides hidden sampling label on static probes; a misleading grid/internal selector remains visible.",
+    "Reading and legend above canvas move the map below the initial viewport at150%; move map details below the canvas."
+  ],
+  "native_delivered": false,
+  "source_images": [
+    "output/c214-orbit-maps-ui-20261126a/1-clock-scale-and-reading.png",
+    "output/c214-orbit-maps-ui-20261126a/1-5-signed-grid-residual.png"
+  ]
+}

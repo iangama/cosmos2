@@ -200,3 +200,8 @@ vigentes para publicações futuras nem o próximo passo científico.
 Pedido posterior do dono em26/11: “Quando acabar e hospedar certinho pode
 parar os trabalhos”. Concluir a publicação e a confirmação no GitHub e então
 parar. Não retomar a implementação científica neste pedido.
+
+Retomada posterior em26/11: o novo pedido “Cosmos 2” reabre a implementação
+local autorizada após a parada da publicação. Seguir o próximo passo técnico
+de LEIA-PRIMEIRO.md e o trabalho contínuo vigente. A parada acima se referia
+ao atendimento da republicação, já concluído. Não há pedido novo de push.

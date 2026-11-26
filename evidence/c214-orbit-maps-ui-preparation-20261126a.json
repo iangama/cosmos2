@@ -1,0 +1,8 @@
+{
+  "accepted": false,
+  "completed": true,
+  "phase": "preparation-only",
+  "script_sha256": "e60b88b1b0c6538276a955045a3b9028e6097566fde201918b72d151649197f1",
+  "partial_staging": "output/c214-orbit-maps-ui-staging-v1",
+  "failure": "HTML parent omits optional closing </head>; exact-marker assertion refused preparation before HTML write. No browser, physics, native or owner installation executed."
+}

@@ -1,0 +1,113 @@
+{
+  "source_sha256": {
+    "scripts/verify-c214-orbit-maps-v1.py": "a3eea75940b91631023485858b5fed11e7eafc0ff0dc822368ece3024a1cdf44",
+    "output/c214-orbit-maps-staging-v1/orbit_maps.py": "3a5dfa64f5d493b4e512066ae7381ab0b691c1c662f5d4c6f6349b1e0241a224",
+    "output/original-flow-hotfix-product0.29.0/app/timelike_orbits.py": "fb742a77da5ea3c111987a8ebecad3c8a047aa7309a7b1c0e2707856405a8270",
+    "output/original-flow-hotfix-product0.29.0/app/timelike_force_adapter.py": "319e21317d4c8f3443cbc6db155b5df4438f2770c849901c4d7820633c6ea81a",
+    "C2-14-MAPAS-CONTRATO-20261121.md": "94543fdbc20a591150822e5d1265509afe19cc10ab61e91a82538b72292b7183",
+    "C2-14-MAPAS-RECEITA-20261126.md": "19476917639c518430e122d46a97c1ae9a6ef19bd23a1dc4353fa2ec38b2a3c9",
+    "C2-14-ORBITAS-CONTRATO-20261114.md": "c604bfb87240ce8634d96535be14d15d8d3d40d08f049ea40011bd4385253804"
+  },
+  "cases": [
+    {
+      "mu_m3_s2": 1.3271244e+21,
+      "semi_latus_rectum_rs": 10000.0,
+      "eccentricity": 0.0,
+      "source_radius_rs": 1.0,
+      "radial_cycles": 1,
+      "output_samples": 257,
+      "orientation": 1
+    },
+    {
+      "mu_m3_s2": 1.3271244e+21,
+      "semi_latus_rectum_rs": 10000.0,
+      "eccentricity": 0.0,
+      "source_radius_rs": 1.0,
+      "radial_cycles": 1,
+      "output_samples": 257,
+      "orientation": -1
+    },
+    {
+      "mu_m3_s2": 1.3271244e+21,
+      "semi_latus_rectum_rs": 1000.0,
+      "eccentricity": 0.2,
+      "source_radius_rs": 1.0,
+      "radial_cycles": 1,
+      "output_samples": 257,
+      "orientation": 1
+    },
+    {
+      "mu_m3_s2": 1.3271244e+21,
+      "semi_latus_rectum_rs": 1000.0,
+      "eccentricity": 0.2,
+      "source_radius_rs": 1.0,
+      "radial_cycles": 1,
+      "output_samples": 257,
+      "orientation": -1
+    },
+    {
+      "mu_m3_s2": 1.3271244e+21,
+      "semi_latus_rectum_rs": 10000.0,
+      "eccentricity": 0.6,
+      "source_radius_rs": 1.0,
+      "radial_cycles": 1,
+      "output_samples": 257,
+      "orientation": 1
+    },
+    {
+      "mu_m3_s2": 1.3271244e+21,
+      "semi_latus_rectum_rs": 10000.0,
+      "eccentricity": 0.6,
+      "source_radius_rs": 1.0,
+      "radial_cycles": 1,
+      "output_samples": 257,
+      "orientation": -1
+    },
+    {
+      "mu_m3_s2": 1.3271244e+21,
+      "semi_latus_rectum_rs": 100000000.0,
+      "eccentricity": 0.6,
+      "source_radius_rs": 1.0,
+      "radial_cycles": 1,
+      "output_samples": 257,
+      "orientation": 1
+    },
+    {
+      "mu_m3_s2": 1.3271244e+21,
+      "semi_latus_rectum_rs": 100000000.0,
+      "eccentricity": 0.6,
+      "source_radius_rs": 1.0,
+      "radial_cycles": 1,
+      "output_samples": 257,
+      "orientation": -1
+    },
+    {
+      "mu_m3_s2": 1.3271244e+21,
+      "semi_latus_rectum_rs": 10000.0,
+      "eccentricity": 0.0,
+      "source_radius_rs": 1.0,
+      "radial_cycles": 1,
+      "output_samples": 4097,
+      "orientation": 1
+    }
+  ],
+  "joint_scales": [
+    2.0,
+    0.5
+  ],
+  "decimal_precision": 80,
+  "bounds": {
+    "scalar_relative": 2e-14,
+    "point_residual_absolute": 2e-15,
+    "reconstruction_maximum": 1e-13,
+    "radial_residual": 2e-10,
+    "metric_residual": 2e-12,
+    "initial_separation_L": 1e-12
+  },
+  "limits": {
+    "grid_points": 4097,
+    "internal_nodes": 200000,
+    "static_probes": 36
+  },
+  "purpose": "New pure adapter only; accepted solver, profiles and native journeys are not reaccepted by this cohort."
+}

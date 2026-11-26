@@ -1,0 +1,14 @@
+{
+  "accepted": false,
+  "completed": true,
+  "stage": "output/c214-orbit-maps-ui-staging-v3",
+  "functional_receipt": "evidence/c214-orbit-maps-ui-20261126b.json",
+  "fixed_findings": [
+    "Static sampling selector hidden correctly",
+    "Legend/readings moved below map; map visible earlier"
+  ],
+  "remaining": [
+    "Measurement updates a reading below the plot without bringing it into view. Reveal the actual result after measurement and the map after view/quantity changes."
+  ],
+  "native_delivered": false
+}

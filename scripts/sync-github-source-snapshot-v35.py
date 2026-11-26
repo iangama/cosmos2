@@ -1,0 +1,85 @@
+"""Incrementally preserve the new isolated map work and its refusals; local only."""
+from pathlib import Path
+from collections import defaultdict
+import argparse
+import hashlib
+import json
+import shutil
+import subprocess
+
+ROOT=Path(__file__).resolve().parents[1]
+TARGET=ROOT.parent/'cosmos2-github-snapshot-20261103'
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+
+
+def main():
+    parser=argparse.ArgumentParser();parser.add_argument('--label',required=True);args=parser.parse_args()
+    assert args.label and all(c in 'abcdefghijklmnopqrstuvwxyz0123456789-' for c in args.label)
+    receipt=ROOT/('evidence/github-source-local-'+args.label+'.json')
+    assert not receipt.exists()
+    inventory_path=TARGET/'snapshot-inventory.json';inventory=json.loads(inventory_path.read_text())
+    old={r['path']:r for r in inventory['files']}
+    patterns=['LEIA-PRIMEIRO.md','AGENTS.md','C2-14-MAPAS*.md','scripts/*orbit-map*',
+      'scripts/prepare-c214-orbit-maps*','scripts/sync-github-source-snapshot-v35.py',
+      'evidence/c214-orbit-maps*.json','evidence/github-republish-final-20261126a.json',
+      'output/c214-orbit-maps-staging-v1/*.py',
+      'output/c214-orbit-maps-service-staging-v1/app/**/*','output/c214-orbit-maps-service-staging-v1/data/**/*',
+      'output/c214-orbit-maps-service-staging-v1/preparation.json',
+      'output/c214-orbit-maps-ui-staging-v4/app/**/*','output/c214-orbit-maps-ui-staging-v4/data/**/*',
+      'output/c214-orbit-maps-ui-staging-v4/preparation.json',
+      'output/c214-orbit-maps-ui-staging-v[23]/app/ui/*','output/c214-orbit-maps-ui-staging-v[23]/preparation.json',
+      'output/c214-orbit-maps-offline-20261126a/*.json','output/c214-orbit-maps-http-20261126a/*.json',
+      'output/c214-orbit-maps-ui-20261126*/*.json','output/c214-orbit-maps-ui-20261126*/*.png',
+      'output/handoff-archive/antes-20261126-mapas-cpu-http-ui.txt']
+    selected=set()
+    for pattern in patterns:
+        for p in ROOT.glob(pattern):
+            relative=p.relative_to(ROOT)
+            if not p.is_file() or any(part in {'user','__pycache__','.git','.tooling','.upstream'} or
+                                      part.startswith('.runtime') for part in relative.parts):continue
+            assert relative.suffix.lower() not in {'.zip','.pem','.key','.exe','.dll','.pyc'}
+            if p.suffix=='.json':json.loads(p.read_text(encoding='utf8'))
+            if p.suffix=='.png':assert p.read_bytes().endswith(b'IEND\xaeB`\x82')
+            selected.add(relative.as_posix())
+    changed=[]
+    for name in sorted(selected):
+        source,target=ROOT/name,TARGET/name
+        if target.exists():
+            assert name in old and sha(target)==old[name]['sha256'],'Preserve backup edits: '+name
+        seal=sha(source)
+        if not target.exists() or sha(target)!=seal:
+            target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(source,target);changed.append(name)
+        assert sha(source)==sha(target)==seal
+        old[name]=dict(path=name,bytes=target.stat().st_size,sha256=seal)
+    inventory['files']=[old[n] for n in sorted(old)]
+    inventory_path.write_text(json.dumps(inventory,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+    paths=changed+['snapshot-inventory.json']
+    pathfile=ROOT/'output'/('map-backup-'+args.label+'-paths.nul')
+    pathfile.write_bytes(b'\0'.join(n.encode() for n in paths)+b'\0')
+    subprocess.run(['git','add','--force','--pathspec-from-file='+str(pathfile),'--pathspec-file-nul'],cwd=TARGET,check=True)
+    wanted=set(paths);objects=defaultdict(list)
+    for item in subprocess.check_output(['git','ls-files','--stage','-z'],cwd=TARGET).rstrip(b'\0').split(b'\0'):
+        metadata,name=item.split(b'\t',1);name=name.decode()
+        if name in wanted:objects[metadata.decode().split()[1]].append(name)
+    assert sum(map(len,objects.values()))==len(paths)
+    verified=0
+    with subprocess.Popen(['git','cat-file','--batch'],cwd=TARGET,stdin=subprocess.PIPE,stdout=subprocess.PIPE) as reader:
+        for oid,names in objects.items():
+            reader.stdin.write(oid.encode()+b'\n');reader.stdin.flush()
+            header=reader.stdout.readline().decode().split();assert header[0]==oid and header[1]=='blob'
+            blob=reader.stdout.read(int(header[2]));assert reader.stdout.read(1)==b'\n'
+            for name in names:assert hashlib.sha256(blob).hexdigest()==sha(TARGET/name),name
+            verified+=len(blob)
+        reader.stdin.close();assert reader.wait()==0
+    subprocess.run(['git','-c','gc.auto=0','commit','--quiet','-m','Preserva diagnósticos de órbitas CPU HTTP e UI isolada'],cwd=TARGET,check=True)
+    subprocess.run(['python3',str(TARGET/'scripts/verify-github-authorship.py'),'--history'],cwd=TARGET,check=True)
+    head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=TARGET,text=True).strip()
+    result=dict(accepted=True,completed=True,revision='v35',files=len(old),selected=len(selected),changed=len(changed),
+      verified_staged_blobs=len(objects),verified_raw_bytes=verified,commit=head,inventory_sha256=sha(inventory_path),
+      script_sha256=sha(Path(__file__)),published=False,
+      scope='Incremental local backup only; new selected blobs rehashed, prior inventory preserved. Accepted and refused map evidence retained. No runtime, private sessions, ZIP or push.')
+    receipt.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+    print(json.dumps(result),flush=True)
+
+
+if __name__=='__main__':main()
