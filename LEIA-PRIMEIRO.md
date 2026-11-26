@@ -49,21 +49,25 @@ revela a leitura solicitada. Não somar as tentativas como entregas distintas.
 Nenhum processo desses servidores isolados permanece ativo.
 
 Próximo passo exato
-Preparar candidata0.30.0 a partir da UI staging-v4, com backend idêntico ao
-HTTP aceito. Será necessário novo manifesto e launcher com suporte explícito
-à nova linhagem:145 Python científicos herdados,143 inalterados,2estendidos
-(science_contracts/timelike_force_adapter),1novo(orbit_maps). Não reutilizar
-as contagens fixas do launcher-v4 para esta geração. Não selecionar produto
-novo antes de preparo completo e preservação. Depois curadoria nativa pelo
+Candidata0.30.0 PREPARADA E NÃO SELECIONADA, por prepare-working-product-v11.py,
+manifesto4; backend idêntico ao HTTP aceito. Launchers novos
+open-working-cosmos2-v5.py/launch-working-cosmos2-v5.py preparados. Readiness
+working-maps-readiness-20261126a aceita leitura de0.29/0.30 e recusa versão/
+caminho inválidos, sem mudar seleção/atalhos. Linhagem145 Python herdados,
+143 iguais,2estendidos,1novo. Próximo: implementar preservação/troca e driver
+nativo conforme C2-14-MAPAS-NATIVO-CONTRATO-20261126.md. Não selecionar produto
+novo antes de preservação e preparo integral. Depois curadoria nativa pelo
 mesmo.cmd/cabeçalho/controles do dono em100/150%, inclusive medir e ver a
 leitura, recuperar erro e retornar. Não alegar entrega pela prova isolada.
 Após mapa entregue, reconciliar recibos de malha/observador/frequências de
 C2-14-PENDENCIAS-20261121.md antes de fechar o marco.
 
 Cota e backup
-Leitura real2026-11-26T17:48:33.928Z:18%5h/87%semanal restantes. Reconsultar
+Leitura real2026-11-26T17:59:15.522Z:5.0%5h/85.0%semanal restantes. Reconsultar
 telemetria da sessão; em8% salvar checkpoint e continuar até limite efetivo.
-Backup incremental localv35/26a ainda a executar/conferir. Sem push.
+Backupv35 local concluído15123arquivos,355blobs/38179465bytes verificados,
+commit348ff26f839b7ef20dca0a0f34ff99c102de991b; recibo github-source-local-20261126a.
+Candidata/launchers/readiness posteriores: próximo backupv36/26b. Sem push.
 Git: Ian <113548582+iangama@users.noreply.github.com>, hooks ativos.
 Snapshot local: /mnt/c/Users/Ian/cosmos2-github-snapshot-20261103.
 Publicação26/11 verificada no remoto4b404d10bb5519a677c8cf62d97b1fd076a33538,

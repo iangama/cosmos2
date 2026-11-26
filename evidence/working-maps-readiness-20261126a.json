@@ -1,0 +1,28 @@
+{
+  "accepted": true,
+  "completed": true,
+  "source_sha256": {
+    "scripts/open-working-cosmos2-v5.py": "6acc5084d158a7f35b8879e8117f51f10e34242816111293be23abeda3e783a3",
+    "scripts/launch-working-cosmos2-v5.py": "1f83c21d9636165895bdd92e1d4e232835a43f3e53e62ae3e4b89f22970a9b21",
+    "scripts/verify-working-maps-readiness-v1.py": "ddc4da9a7ebba74b5bea69f273b01381645f74b0538e76b9d937bffa10f751ae",
+    "scripts/prepare-working-product-v11.py": "ddc044030e0a984832dce91d4e5bdfdf414a7baf06cb210eaa5703fda11f6f60",
+    "output/original-flow-hotfix-product0.30.0/build-manifest.json": "1b1c7cd437c49316974cb8c7ed08ef19d8500b1a277480a977789467666279af",
+    "output/original-flow-hotfix-product0.29.0/build-manifest.json": "d3aa7aa71f7f9a09fc0f4e6ad9b5650f7e3889e7640615bf873e9f4e39c23874"
+  },
+  "protected_sha256": {
+    "config/local-working-product.json": "e55e6072b2a52b552b8a4111964865380deee74534f7c21c478272f3be997a8d",
+    "Iniciar-Cosmos2.cmd": "35ff65e1f3ab5038ed599a9a507b4d521b9f0c88ae43e407cd5504d1836ef602",
+    "Abrir-Planetas.cmd": "35ff65e1f3ab5038ed599a9a507b4d521b9f0c88ae43e407cd5504d1836ef602",
+    "Abrir-Planetas-e-Luas.cmd": "35ff65e1f3ab5038ed599a9a507b4d521b9f0c88ae43e407cd5504d1836ef602",
+    "output/session.json": "127124c75e6ee48919a5e3f98724309bb59f75bed09343725f6e71ac03704ccf"
+  },
+  "source_version": "0.29.0",
+  "candidate_version": "0.30.0",
+  "candidate_unselected": true,
+  "refusals": [
+    "wrong-version",
+    "outside-product"
+  ],
+  "native_user_flow_accepted": false,
+  "scope": "Read-only manifest and new launcher selection validation; no process, current shortcut, storage or selected-product changes."
+}
