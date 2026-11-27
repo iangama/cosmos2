@@ -1,0 +1,98 @@
+{
+  "accepted": true,
+  "completed": true,
+  "execution_label": "20261127d",
+  "review_label": "20261127f",
+  "review_type": "independent_reanalysis_of_unchanged_complete_capture",
+  "review_source_sha256": {
+    "scripts/review-c214-maps-profile-v1.py": "943e0a868807c9d19cc99ab0c4d67161f59c522da93e392caa0ea530708517c1",
+    "scripts/c214_maps_frame_admission_v1.py": "5baf36f0adf22a61d6f5b501ba5d5201b520e54a5ee82bb4aa4ed6c1cecfc703",
+    "evidence/maps-native-frame-contract-20261127a.json": "75970a4d4bd3ccc283f0aac5547a8fefee9adccc270b6f927702e12bf2bbdc9e",
+    "evidence/c214-maps-profile-audit-20261127d.json": "24655b42b872a86aeb6abeadbbea3011f60a3ae07e0f760add387de589bc6118",
+    "evidence/c214-maps-profile-plan-20261127d.json": "3a270e99d6bfe769f076ce9a204c619295681e3d6358e9d8cd73906ac91d05b4",
+    "C2-14-MAPAS-PERFIL-REVISAO-F-20261127.md": "6e718ba80f7c63379f3b8042ad8fbbe4b09cf5cc5c94772b47dc557db6d33cf8"
+  },
+  "original_audit_remains_refused": true,
+  "raw_poll_admission": {
+    "polls": 6486,
+    "maximum_gap_s": 0.12431629999991856,
+    "maximum_duration_s": 0.10253630000079283,
+    "first_poll_s": 0.01217029999679653,
+    "clock_pair_abi": 1,
+    "frequency": 10000000,
+    "maximum_pair_span_s": 8.63e-05
+  },
+  "windows": [
+    {
+      "name": "static-curvature",
+      "first_sample": 33,
+      "last_sample": 98,
+      "frames": {
+        "frames": 4503,
+        "excluded_initial_intervals": 1,
+        "interval_s": 60.0602630963549,
+        "median_ms": 13.330399990081787,
+        "p95_ms": 14.50735991820693,
+        "p99_ms": 15.236919838935135,
+        "maximum_ms": 18.52780021727085,
+        "over_100ms": 0,
+        "framebuffer_width": 1440.0,
+        "framebuffer_height": 900.0
+      },
+      "playback": {
+        "advances": 1205,
+        "loops": 5,
+        "ticks": 3600
+      }
+    },
+    {
+      "name": "internal-radial",
+      "first_sample": 132,
+      "last_sample": 197,
+      "frames": {
+        "frames": 4503,
+        "excluded_initial_intervals": 1,
+        "interval_s": 60.060636322014034,
+        "median_ms": 13.334199786186218,
+        "p95_ms": 14.537369925528765,
+        "p99_ms": 15.19003007560967,
+        "maximum_ms": 16.61589927971363,
+        "over_100ms": 0,
+        "framebuffer_width": 1440.0,
+        "framebuffer_height": 900.0
+      },
+      "playback": {
+        "advances": 1204,
+        "loops": 5,
+        "ticks": 3598
+      }
+    }
+  ],
+  "samples": 200,
+  "http_objects": 2,
+  "peaks": {
+    "GPU_bytes": 3050508288,
+    "RAM_bytes": 1160318976,
+    "GPU_dedicated_plus_shared_bytes": 3088809984
+  },
+  "initialization": {
+    "duration_s": 1.397733199999493,
+    "discovery_s": 1.296018400000321,
+    "gauge_samples": 0,
+    "attempts": 1
+  },
+  "lifecycle": {
+    "processes": 10,
+    "observed_births": 0,
+    "observed_exits": 0
+  },
+  "counter_transitions": [],
+  "timing": {
+    "maximum_raw_duration_s": 0.3724088668823242,
+    "minimum_cadence_s": 0.9850000000005821,
+    "maximum_cadence_s": 1.014999999999418
+  },
+  "native_poll_gap_s": 0.12431629999991856,
+  "executor_sha256": "1d57f9a982083b157048023594e7534d2a99a7d4de7f82a1f70af1c02f35e4b6",
+  "collector_sha256": "537f82ba40fcd8350336e9d4daf999583caf06d72592fb4b271ec9a98a1f1993"
+}

@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "id": "002-warmup",
+  "kind": "warmup",
+  "window": "static-curvature",
+  "recipe": {
+    "name": "static-curvature",
+    "view": "maps",
+    "orbit": true,
+    "orbit_kind": "eccentric",
+    "quantity": "curvature",
+    "sampling": "internal"
+  },
+  "expected_scenario": {
+    "map_lengths": {
+      "static": 36,
+      "internal": 2250,
+      "grid": 1025
+    },
+    "map_sha256": "78f1df9393577b1bdda77b3ee2d88a26a0a53213779f46d8e057a08fa6aa18eb",
+    "job_id": "bcdad10fcf8844da83e89fe694d6bb78",
+    "edit_token": "9575cf05f11249f7aaef6a443f63a6a6",
+    "revision": 5,
+    "body_sha256": "d2e3c9134b3a0a1ffd4b1b5b29a05c6d2f7a0fed942075ace337ed1d0cff0f23",
+    "configuration": {
+      "scenario": "timelike-orbits",
+      "controls": {
+        "gravity": {
+          "acting": true,
+          "visible": true,
+          "effects": {
+            "orbital_acceleration": true,
+            "ray_bending": true,
+            "static_clock_rate": true,
+            "primary_attraction": true,
+            "secondary_attraction": true,
+            "proper_clock_rate": true
+          }
+        },
+        "electromagnetic": {
+          "acting": true,
+          "visible": true,
+          "effects": {
+            "electric_acceleration": true,
+            "magnetic_deflection": true,
+            "stellar_radiative_capture": true,
+            "cno_radiative_capture": true,
+            "fusion_radiative_capture": true
+          }
+        },
+        "strong": {
+          "acting": true,
+          "visible": true,
+          "effects": {
+            "dt_fusion": true,
+            "dp_capture": true,
+            "he3_fusion": true,
+            "cno_c12_capture": true,
+            "cno_c13_capture": true,
+            "cno_n14_capture": true,
+            "cno_n15_alpha": true,
+            "fusion_dt": true,
+            "fusion_ddn": true,
+            "fusion_ddp": true,
+            "fusion_dp": true,
+            "fusion_he3he3": true,
+            "fusion_li7p": true,
+            "fusion_c12alpha": true
+          }
+        },
+        "weak": {
+          "acting": true,
+          "visible": true,
+          "effects": {
+            "beta_decay": true,
+            "pp_fusion": true,
+            "electron_capture": true,
+            "cno_n13_beta": true,
+            "cno_o15_beta": true,
+            "decay_n_beta_minus_0": true,
+            "decay_t_beta_minus_0": true,
+            "decay_c14_beta_minus_0": true,
+            "decay_be7_electron_capture_0": true,
+            "decay_be7_electron_capture_1": true,
+            "decay_n13_beta_plus_0": true,
+            "decay_n13_electron_capture_0": true,
+            "decay_o15_beta_plus_0": true,
+            "decay_o15_electron_capture_0": true,
+            "decay_f18_beta_plus_0": true,
+            "decay_f18_electron_capture_0": true,
+            "decay_na22_beta_plus_0": true,
+            "decay_na22_electron_capture_0": true,
+            "decay_na22_beta_plus_1": true,
+            "decay_na22_electron_capture_1": true,
+            "decay_sr90_beta_minus_0": true,
+            "decay_y90_beta_minus_0": true,
+            "decay_y90_beta_minus_1": true,
+            "decay_y90_beta_minus_3": true
+          }
+        }
+      },
+      "parameters": {
+        "mass_solar": 10,
+        "semi_latus_rectum_rs": 1000,
+        "orbit_kind": "eccentric",
+        "eccentricity": 0.6,
+        "radial_cycles": 16,
+        "orientation": "positive"
+      }
+    },
+    "configuration_sha256": "dc419405d366eca4ef7f0260f0ffeae1fab467c498396a338fff04e8db3c0063",
+    "physics_sha256": "56c7884b1eafd86e09cbaebc4f0f010eb7705c2c458b2c22b8a7ca3ec7e9bd08",
+    "kernel_configuration": {
+      "mu_m3_s2": 1.3271244e+21,
+      "semi_latus_rectum_rs": 1000.0,
+      "eccentricity": 0.6,
+      "source_radius_rs": 1.0,
+      "radial_cycles": 16,
+      "output_samples": 1025,
+      "orientation": 1
+    },
+    "orbit_effect_applied": true,
+    "clock_effect_applied": true
+  }
+}

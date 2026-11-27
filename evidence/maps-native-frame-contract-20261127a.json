@@ -1,0 +1,33 @@
+{
+  "accepted": true,
+  "completed": true,
+  "synthetic": {
+    "frames": 6000,
+    "excluded_initial_intervals": 1,
+    "interval_s": 60.0,
+    "median_ms": 10.0,
+    "p95_ms": 10.0,
+    "p99_ms": 10.0,
+    "maximum_ms": 10.0,
+    "over_100ms": 0,
+    "framebuffer_width": 1440,
+    "framebuffer_height": 900
+  },
+  "refusals": {
+    "wrong_dimensions": "Framebuffer dimensions differ",
+    "truncated": "Native frame data invalid or truncated",
+    "invalid_sample_counter": "Native frame data invalid or truncated",
+    "duration": "Frame interval does not cover the60second stable window",
+    "internal_hitch": "Stable frame limits exceeded",
+    "negative": "Invalid native frame duration",
+    "nan": "Invalid native frame duration",
+    "missing_index": "Native frame indices differ"
+  },
+  "source_sha256": {
+    "scripts/verify-maps-native-frame-contract-v1.py": "c56e780509f5f94d15065001d751e932bbc7481ce0deb682d06f9d149e027efa",
+    "scripts/c214_maps_frame_admission_v1.py": "5baf36f0adf22a61d6f5b501ba5d5201b520e54a5ee82bb4aa4ed6c1cecfc703",
+    "scripts/expanded_residency_contract_v4.py": "aadc8763851a81e1092dc02dfafa8efae38c7f4b2df5d2ae785f7fe6e2e16ab2",
+    "C2-14-MAPAS-PERFIL-REVISAO-E-20261127.md": "36c41b223afdc5b17488199e4db0c50c7e6f0b00d2acc747f2d0b6cdbce4a33c"
+  },
+  "scope": "Synthetic frame-contract fixture: declared1440x900, unchanged statistics/limits/exclusion. No reinterpretation of refused captures and no product/GPU/performance admission."
+}

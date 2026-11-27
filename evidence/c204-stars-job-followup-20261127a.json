@@ -1,0 +1,31 @@
+{
+  "completed": true,
+  "accepted": false,
+  "utc": "2026-11-27T17:54:03.477295+00:00",
+  "job_url": "https://gaia.ari.uni-heidelberg.de/tap/async/1795785527584",
+  "responses": [
+    {
+      "route": "/phase",
+      "status": 200,
+      "path": "output/c204-stars-job-followup-20261127a/phase.txt",
+      "bytes": 7,
+      "sha256": "3f448c7a81a3a16ecae1a04d0f38b232e25ca8f18616ec113326e69911a6d02e"
+    },
+    {
+      "route": "",
+      "status": 200,
+      "path": "output/c204-stars-job-followup-20261127a/job.xml",
+      "bytes": 1821,
+      "sha256": "2fca3cc365f484c13ce4b4902e2bea5279e0649a4f53bac976e58a84435e7044"
+    },
+    {
+      "route": "/error",
+      "status": 200,
+      "path": "output/c204-stars-job-followup-20261127a/error.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "scope": "Read-only follow-up of the same historical job. No new query or data acceptance.",
+  "phase": "ABORTED"
+}

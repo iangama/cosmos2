@@ -1,0 +1,15 @@
+{
+  "accepted": false,
+  "completed": false,
+  "label": "20261127e",
+  "raw_poll_admission": {
+    "polls": 1002,
+    "maximum_gap_s": 0.10968250000223634,
+    "maximum_duration_s": 0.09384719999798108,
+    "first_poll_s": 0.018460649996995926,
+    "clock_pair_abi": 1,
+    "frequency": 10000000,
+    "maximum_pair_span_s": 1.18e-05
+  },
+  "failure": "Traceback (most recent call last):\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\audit-c214-maps-profile-v3.py\", line 127, in main\n    answer.update(audit(report, collected, rows), completed=True,\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\audit-c214-maps-profile-v3.py\", line 23, in audit\n    c.require(report['completed'] is True and report['collector_exit'] == 0 and not report.get('failure') and\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\expanded_residency_contract_v4.py\", line 29, in require\n    raise ValueError(message)\nValueError: Profile executor did not complete\n"
+}

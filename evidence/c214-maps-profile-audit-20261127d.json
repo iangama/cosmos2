@@ -1,0 +1,15 @@
+{
+  "accepted": false,
+  "completed": false,
+  "label": "20261127d",
+  "raw_poll_admission": {
+    "polls": 6486,
+    "maximum_gap_s": 0.12431629999991856,
+    "maximum_duration_s": 0.10253630000079283,
+    "first_poll_s": 0.01217029999679653,
+    "clock_pair_abi": 1,
+    "frequency": 10000000,
+    "maximum_pair_span_s": 8.63e-05
+  },
+  "failure": "Traceback (most recent call last):\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\audit-c214-maps-profile-v2.py\", line 126, in main\n    answer.update(audit(report, collected, rows), completed=True,\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\audit-c214-maps-profile-v2.py\", line 77, in audit\n    frame = c.native.frames(run['capture'], run['wall_interval_s'], steady=True)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\expanded_residency_contract_v4.py\", line 199, in frames\n    require(capture['width'] == 1920 and capture['height'] == 1080, 'Framebuffer dimensions differ')\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\expanded_residency_contract_v4.py\", line 29, in require\n    raise ValueError(message)\nValueError: Framebuffer dimensions differ\n"
+}
