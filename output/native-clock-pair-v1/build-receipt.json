@@ -1,0 +1,14 @@
+﻿{
+    "policy":  "Native UTC/QPC clock pairs only; no product/science or performance admission.",
+    "compiler":  "C:\\Users\\Ian\\cosmos2\\.tooling\\vs-buildtools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+    "dll":  "build/native-clock-pair-v1/Release/cosmos2_clock_pair.dll",
+    "dll_sha256":  "dca80e2058bc53b9f52b9695b2888d2886b051e538d5829cd986b17c91c934f6",
+    "source_sha256":  {
+                          "scripts/build-native-clock-pair-v1.ps1":  "178d19f51982592adb51a20716f3b2f7209c82bb47dd3c7cb9f51865d99420b9",
+                          "scripts/native_clock_pair_v1/clock_pair.cpp":  "9568b2ae447485d9cf5e716d8fc8bc17d4a5b4a724aa49104d37639f1606366e",
+                          "scripts/native_clock_pair_v1/CMakeLists.txt":  "69f0c2c9e3c2c4ceb9376b9a63088677db2d6b05963501faa4eb68ffceda00f8"
+                      },
+    "abi":  1,
+    "schema":  1,
+    "compiler_sha256":  "fe251ef50a1545b1b0835ee17b1e785459712b38d79e45b5c1d3d28970a36619"
+}

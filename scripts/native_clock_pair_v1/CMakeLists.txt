@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.20)
+project(cosmos2_clock_pair LANGUAGES CXX)
+add_library(cosmos2_clock_pair SHARED clock_pair.cpp)
+target_compile_features(cosmos2_clock_pair PRIVATE cxx_std_17)
+target_compile_options(cosmos2_clock_pair PRIVATE /W4 /WX /fp:strict)

@@ -1,0 +1,7 @@
+{
+  "schema": 9,
+  "collector_pid": 12516,
+  "samples": 33,
+  "valid": false,
+  "failure": "Traceback (most recent call last):\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\collect_c214_maps_residency_v2.py\", line 170, in main\n    c214.admit_ui(row['ui'], row['worker_projection'], phase_before['recipe'], state['result']['result'])\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\c214_maps_profile_contract_v1.py\", line 90, in admit_ui\n    require(value['view'] == recipe['view'] and value['zoom'] == 1 and value['width'] == 1440 and value['height'] == 900,\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\expanded_residency_contract_v4.py\", line 29, in require\n    raise ValueError(message)\nValueError: Native CEF view/zoom/dimensions differ\n"
+}

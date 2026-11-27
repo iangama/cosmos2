@@ -1,0 +1,11 @@
+{
+  "accepted": false,
+  "completed": false,
+  "revision": "v39",
+  "failure": "JSON validation rejected the UTF-8 BOM in the PowerShell native-clock build receipt before any backup copy/staging.",
+  "script_sha256": "96e483a90bcce5b5d14c4b4d82c683681aba04b45a60d8916be282c53ce30524",
+  "stage": "source selection and JSON validation",
+  "copied": 0,
+  "published": false,
+  "correction": "v40 reads JSON with utf-8-sig, preserving the original bytes and their hashes."
+}

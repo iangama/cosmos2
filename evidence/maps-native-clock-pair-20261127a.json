@@ -1,0 +1,166 @@
+{
+  "accepted": true,
+  "completed": true,
+  "polls": [
+    {
+      "index": 0,
+      "started_filetime": 134402578509583631,
+      "finished_filetime": 134402578509939766,
+      "started_monotonic_s": 1341.68612475,
+      "duration_s": 0.035613499999954,
+      "gap_s": null,
+      "clock_pair_start": {
+        "filetime": 134402578509583631,
+        "qpc_before": 13416861245,
+        "qpc_after": 13416861250,
+        "frequency": 10000000,
+        "abi": 1
+      },
+      "clock_pair_finish": {
+        "filetime": 134402578509939766,
+        "qpc_before": 13417217380,
+        "qpc_after": 13417217385,
+        "frequency": 10000000,
+        "abi": 1
+      },
+      "completed": true
+    },
+    {
+      "index": 1,
+      "started_filetime": 134402578510045364,
+      "finished_filetime": 134402578510396342,
+      "started_monotonic_s": 1341.7322982,
+      "duration_s": 0.03509764999989784,
+      "gap_s": 0.04617344999996931,
+      "clock_pair_start": {
+        "filetime": 134402578510045364,
+        "qpc_before": 13417322981,
+        "qpc_after": 13417322983,
+        "frequency": 10000000,
+        "abi": 1
+      },
+      "clock_pair_finish": {
+        "filetime": 134402578510396342,
+        "qpc_before": 13417673956,
+        "qpc_after": 13417673961,
+        "frequency": 10000000,
+        "abi": 1
+      },
+      "completed": true
+    },
+    {
+      "index": 2,
+      "started_filetime": 134402578510501436,
+      "finished_filetime": 134402578510852693,
+      "started_monotonic_s": 1341.77790545,
+      "duration_s": 0.03512545000012324,
+      "gap_s": 0.04560724999987542,
+      "clock_pair_start": {
+        "filetime": 134402578510501436,
+        "qpc_before": 13417779053,
+        "qpc_after": 13417779056,
+        "frequency": 10000000,
+        "abi": 1
+      },
+      "clock_pair_finish": {
+        "filetime": 134402578510852693,
+        "qpc_before": 13418130306,
+        "qpc_after": 13418130312,
+        "frequency": 10000000,
+        "abi": 1
+      },
+      "completed": true
+    },
+    {
+      "index": 3,
+      "started_filetime": 134402578510957671,
+      "finished_filetime": 134402578511313105,
+      "started_monotonic_s": 1341.8235288,
+      "duration_s": 0.03554339999982403,
+      "gap_s": 0.04562335000014173,
+      "clock_pair_start": {
+        "filetime": 134402578510957671,
+        "qpc_before": 13418235286,
+        "qpc_after": 13418235290,
+        "frequency": 10000000,
+        "abi": 1
+      },
+      "clock_pair_finish": {
+        "filetime": 134402578511313105,
+        "qpc_before": 13418590719,
+        "qpc_after": 13418590725,
+        "frequency": 10000000,
+        "abi": 1
+      },
+      "completed": true
+    }
+  ],
+  "old_polls": [
+    {
+      "index": 0,
+      "started_filetime": 134402578511416408,
+      "finished_filetime": 134402578511771406,
+      "started_monotonic_s": 1341.9048735,
+      "duration_s": 3.670000000965956e-05,
+      "gap_s": null,
+      "completed": true
+    },
+    {
+      "index": 1,
+      "started_filetime": 134402578511881166,
+      "finished_filetime": 134402578512234426,
+      "started_monotonic_s": 1341.9511874,
+      "duration_s": 2.1600000081889448e-05,
+      "gap_s": 0.046313900000086505,
+      "completed": true
+    },
+    {
+      "index": 2,
+      "started_filetime": 134402578512339372,
+      "finished_filetime": 134402578512690479,
+      "started_monotonic_s": 1341.996791,
+      "duration_s": 2.4599999960628338e-05,
+      "gap_s": 0.04560360000004948,
+      "completed": true
+    },
+    {
+      "index": 3,
+      "started_filetime": 134402578512795466,
+      "finished_filetime": 134402578513149808,
+      "started_monotonic_s": 1342.0427243,
+      "duration_s": 2.380000000812288e-05,
+      "gap_s": 0.04593329999988782,
+      "completed": true
+    }
+  ],
+  "admission": {
+    "polls": 4,
+    "maximum_gap_s": 0.04617344999996931,
+    "maximum_duration_s": 0.035613499999954,
+    "first_poll_s": 0.035613499999954,
+    "clock_pair_abi": 1,
+    "frequency": 10000000,
+    "maximum_pair_span_s": 6e-07
+  },
+  "refusals": {
+    "old_handoff": "Native poll clocks disagree",
+    "changed_duration": "Native poll clocks disagree",
+    "changed_pair": "Native pair UTC differs",
+    "dropped_poll": "Raw native poll count differs",
+    "wide_native_interval": "Native pair interval exceeds1ms"
+  },
+  "source_sha256": {
+    "scripts/verify-maps-native-clock-pair-v1.py": "0ed27ff4ec075784095bdb3fce3a8f9b15bb9bccdafbad35429b9e59601a307e",
+    "scripts/owned_process_history_maps_v2.py": "5ac2bfe143bb2bce185cabbe3bf2f68c12ed92faef75f0efd251fbfe8802ac73",
+    "scripts/c214_profile_history_v4.py": "abf2d5b99c6566daf83ecf7a9785e13b6eaeaef5e5aa4c389c3c9403657aab45",
+    "scripts/c214_profile_history_v3.py": "a8ceeba9447fbcb4a6f75b61f63da47c1eac3e5bedbd17436f088c8804afe4e6",
+    "scripts/native_clock_pair_v1.py": "23bb4aaa6cc5fc5da3db06926bdb8da2c133e8d98ca2dacd75d1e33a9f1f7ec9",
+    "output/native-clock-pair-v1/build-receipt.json": "a373be44a950b9b4b0044e36540a4c37149b763ef9f054ff744280fe4babedc6",
+    "build/native-clock-pair-v1/Release/cosmos2_clock_pair.dll": "dca80e2058bc53b9f52b9695b2888d2886b051e538d5829cd986b17c91c934f6",
+    "scripts/native_clock_pair_v1/clock_pair.cpp": "9568b2ae447485d9cf5e716d8fc8bc17d4a5b4a724aa49104d37639f1606366e",
+    "scripts/native_clock_pair_v1/CMakeLists.txt": "69f0c2c9e3c2c4ceb9376b9a63088677db2d6b05963501faa4eb68ffceda00f8",
+    "scripts/build-native-clock-pair-v1.ps1": "178d19f51982592adb51a20716f3b2f7209c82bb47dd3c7cb9f51865d99420b9",
+    "C2-14-MAPAS-PERFIL-REVISAO-D-20261127.md": "a5b81ff02c7b6ee7521add8ba46cf705f00f5c2b1c04f7f7b237796b6da2aab8"
+  },
+  "scope": "Real native paired-clock fixture with35ms post-capture handoff delay, unchanged10ms/250ms admission plus1ms pair bound. Old observation and tampered/dropped polls refused. No product/science, process-gauge or performance acceptance."
+}

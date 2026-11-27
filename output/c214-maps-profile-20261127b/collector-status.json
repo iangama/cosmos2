@@ -1,0 +1,10 @@
+{
+  "schema": 9,
+  "collector_pid": 2500,
+  "session_engine_pid": 31712,
+  "samples": 186,
+  "acknowledged_id": "006-stable",
+  "phase_samples": 54,
+  "last_sample_utc": "2026-11-27T12:53:31.039665+00:00",
+  "valid": true
+}

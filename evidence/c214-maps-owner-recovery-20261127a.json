@@ -1,0 +1,42 @@
+{
+  "accepted": true,
+  "completed": true,
+  "actions": [
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "a.back",
+      "x": 1346,
+      "y": 40
+    }
+  ],
+  "scope": "Recovery only by the original native header. The separate map profile remains refused; phase, navigation, favorites and all sealed sources/protected files must match its pre-profile baseline.",
+  "window_before_return": {
+    "client": [
+      1440,
+      900
+    ],
+    "cef": {
+      "width": 1440,
+      "height": 900,
+      "url": "http://127.0.0.1:4700/forces.html#timelike-orbits"
+    }
+  },
+  "phase_preserved": true,
+  "navigation_preserved": true,
+  "favorites_preserved": true,
+  "sealed_files_preserved": 1739,
+  "capture": {
+    "path": "C:\\Users\\Ian\\cosmos2\\output\\c214-maps-owner-recovery-20261127a\\restored-owner-atlas.png",
+    "size": [
+      1440,
+      900
+    ],
+    "method": "Unedited Windows client-area capture",
+    "sha256": "1f2064d50cd78f18e972c8ac0777f0c185333cc7246c0f58d4bfb5911e3e41c1"
+  },
+  "source_sha256": {
+    "scripts/recover-c214-maps-owner-v1.py": "3495420c2090970b5d8220bc1f61378d010be0311ddbf7748fc7c101ad6740a4",
+    "evidence/c214-maps-profile-20261127a.json": "546539b83a69cd46e958f0fcb0cccc5ae1e53c7f3e3efdc78401a0b4183bddbc"
+  }
+}

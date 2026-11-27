@@ -1,0 +1,805 @@
+{
+  "schema": 1,
+  "kind": "pdh_provider_initialization",
+  "started_utc": "2026-11-27T12:50:24.278584+00:00",
+  "attempts": 1,
+  "gauge_samples": 0,
+  "phase_before": {
+    "schema": 1,
+    "id": "001-prepare",
+    "kind": "prepare",
+    "window": "static-curvature",
+    "recipe": {
+      "name": "static-curvature",
+      "view": "maps",
+      "orbit": true,
+      "orbit_kind": "eccentric",
+      "quantity": "curvature",
+      "sampling": "internal"
+    },
+    "expected_scenario": {
+      "map_lengths": {
+        "static": 36,
+        "internal": 2250,
+        "grid": 1025
+      },
+      "map_sha256": "78f1df9393577b1bdda77b3ee2d88a26a0a53213779f46d8e057a08fa6aa18eb",
+      "job_id": "863b4b624e6e40dbb9cc8ab4a5849786",
+      "edit_token": "4d864e0236c64df4b6eec0cd877ce63f",
+      "revision": 4,
+      "body_sha256": "3142205204dd719227943b5d48742d77f5058df23b8db9383ab2ef58aa780ce0",
+      "configuration": {
+        "scenario": "timelike-orbits",
+        "controls": {
+          "gravity": {
+            "acting": true,
+            "visible": true,
+            "effects": {
+              "orbital_acceleration": true,
+              "ray_bending": true,
+              "static_clock_rate": true,
+              "primary_attraction": true,
+              "secondary_attraction": true,
+              "proper_clock_rate": true
+            }
+          },
+          "electromagnetic": {
+            "acting": true,
+            "visible": true,
+            "effects": {
+              "electric_acceleration": true,
+              "magnetic_deflection": true,
+              "stellar_radiative_capture": true,
+              "cno_radiative_capture": true,
+              "fusion_radiative_capture": true
+            }
+          },
+          "strong": {
+            "acting": true,
+            "visible": true,
+            "effects": {
+              "dt_fusion": true,
+              "dp_capture": true,
+              "he3_fusion": true,
+              "cno_c12_capture": true,
+              "cno_c13_capture": true,
+              "cno_n14_capture": true,
+              "cno_n15_alpha": true,
+              "fusion_dt": true,
+              "fusion_ddn": true,
+              "fusion_ddp": true,
+              "fusion_dp": true,
+              "fusion_he3he3": true,
+              "fusion_li7p": true,
+              "fusion_c12alpha": true
+            }
+          },
+          "weak": {
+            "acting": true,
+            "visible": true,
+            "effects": {
+              "beta_decay": true,
+              "pp_fusion": true,
+              "electron_capture": true,
+              "cno_n13_beta": true,
+              "cno_o15_beta": true,
+              "decay_n_beta_minus_0": true,
+              "decay_t_beta_minus_0": true,
+              "decay_c14_beta_minus_0": true,
+              "decay_be7_electron_capture_0": true,
+              "decay_be7_electron_capture_1": true,
+              "decay_n13_beta_plus_0": true,
+              "decay_n13_electron_capture_0": true,
+              "decay_o15_beta_plus_0": true,
+              "decay_o15_electron_capture_0": true,
+              "decay_f18_beta_plus_0": true,
+              "decay_f18_electron_capture_0": true,
+              "decay_na22_beta_plus_0": true,
+              "decay_na22_electron_capture_0": true,
+              "decay_na22_beta_plus_1": true,
+              "decay_na22_electron_capture_1": true,
+              "decay_sr90_beta_minus_0": true,
+              "decay_y90_beta_minus_0": true,
+              "decay_y90_beta_minus_1": true,
+              "decay_y90_beta_minus_3": true
+            }
+          }
+        },
+        "parameters": {
+          "mass_solar": 10,
+          "semi_latus_rectum_rs": 1000,
+          "orbit_kind": "eccentric",
+          "eccentricity": 0.6,
+          "radial_cycles": 16,
+          "orientation": "positive"
+        }
+      },
+      "configuration_sha256": "dc419405d366eca4ef7f0260f0ffeae1fab467c498396a338fff04e8db3c0063",
+      "physics_sha256": "56c7884b1eafd86e09cbaebc4f0f010eb7705c2c458b2c22b8a7ca3ec7e9bd08",
+      "kernel_configuration": {
+        "mu_m3_s2": 1.3271244e+21,
+        "semi_latus_rectum_rs": 1000.0,
+        "eccentricity": 0.6,
+        "source_radius_rs": 1.0,
+        "radial_cycles": 16,
+        "output_samples": 1025,
+        "orientation": 1
+      },
+      "orbit_effect_applied": true,
+      "clock_effect_applied": true
+    }
+  },
+  "scenario_before": {
+    "mode": "atlas",
+    "renderer_confirmed": true,
+    "anchor": "Earth",
+    "et": 844992069.1823514
+  },
+  "inventory_before": {
+    "owned": [
+      {
+        "pid": 13356,
+        "parent": 27220,
+        "name": "python.exe",
+        "created_filetime": 134402571762041095,
+        "started_unix": 1795783576.2041097,
+        "executable": "C:\\Users\\Ian\\cosmos2\\.tooling\\python\\Scripts\\python.exe",
+        "scope_root": true
+      },
+      {
+        "pid": 14132,
+        "parent": 13356,
+        "name": "python.exe",
+        "created_filetime": 134402571762518117,
+        "started_unix": 1795783576.2518115,
+        "executable": "C:\\Users\\Ian\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "scope_root": false,
+        "parent_created_filetime": 134402571762041095
+      },
+      {
+        "pid": 19184,
+        "parent": 31712,
+        "name": "OpenSpace_Helper.exe",
+        "created_filetime": 134402571939196987,
+        "started_unix": 1795783593.9196987,
+        "executable": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace_Helper.exe",
+        "scope_root": false,
+        "parent_created_filetime": 134402571880552637
+      },
+      {
+        "pid": 24456,
+        "parent": 27572,
+        "name": "python.exe",
+        "created_filetime": 134402571991805708,
+        "started_unix": 1795783599.1805708,
+        "executable": "C:\\Users\\Ian\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "scope_root": false,
+        "parent_created_filetime": 134402571991002405
+      },
+      {
+        "pid": 27572,
+        "parent": 14132,
+        "name": "python.exe",
+        "created_filetime": 134402571991002405,
+        "started_unix": 1795783599.1002405,
+        "executable": "C:\\Users\\Ian\\cosmos2\\.tooling\\python\\Scripts\\python.exe",
+        "scope_root": false,
+        "parent_created_filetime": 134402571762518117
+      },
+      {
+        "pid": 28280,
+        "parent": 31712,
+        "name": "OpenSpace_Helper.exe",
+        "created_filetime": 134402571931217834,
+        "started_unix": 1795783593.1217835,
+        "executable": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace_Helper.exe",
+        "scope_root": false,
+        "parent_created_filetime": 134402571880552637
+      },
+      {
+        "pid": 31712,
+        "parent": 27220,
+        "name": "OpenSpace.exe",
+        "created_filetime": 134402571880552637,
+        "started_unix": 1795783588.0552635,
+        "executable": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace.exe",
+        "scope_root": true
+      },
+      {
+        "pid": 31948,
+        "parent": 31712,
+        "name": "OpenSpace_Helper.exe",
+        "created_filetime": 134402571926650616,
+        "started_unix": 1795783592.6650617,
+        "executable": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace_Helper.exe",
+        "scope_root": false,
+        "parent_created_filetime": 134402571880552637
+      },
+      {
+        "pid": 33540,
+        "parent": 31712,
+        "name": "OpenSpace_Helper.exe",
+        "created_filetime": 134402571938182015,
+        "started_unix": 1795783593.8182015,
+        "executable": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace_Helper.exe",
+        "scope_root": false,
+        "parent_created_filetime": 134402571880552637
+      },
+      {
+        "pid": 33856,
+        "parent": 31712,
+        "name": "OpenSpace_Helper.exe",
+        "created_filetime": 134402571930315961,
+        "started_unix": 1795783593.031596,
+        "executable": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace_Helper.exe",
+        "scope_root": false,
+        "parent_created_filetime": 134402571880552637
+      }
+    ],
+    "excluded_completed": [],
+    "excluded_old_parent_links": [],
+    "started_filetime": 134402574243267939,
+    "finished_filetime": 134402574243385327,
+    "generation": {
+      "id": "cosmos2:retained-native-history-maps-v1",
+      "version": "0.2.0",
+      "source_sha256": {
+        "scripts/owned_process_history.py": "f8cf2556cc1e1d305684e005f50c80f41cf535cafe36cd0d1c6c721dcfd2fddc",
+        "scripts/owned_process_snapshot.py": "0d30c69abc52fcaff693493a75fb88bb3a315cb5b973c787c6b6f4854804dfb8",
+        "IS-6-PERCURSO-AMPLIADO16-RESIDENCIA-REVISAO-D.md": "70ea7e0a87d6fd6a6900e0af123e1ca3394bb1a6347b7ff9861956edcbff6a77",
+        "scripts/owned_process_history_maps_v1.py": "68f9e1d3285ea1d63b4c85eef25609162de0b2779651851a934c4f65dd6842b0",
+        "C2-14-MAPAS-PERFIL-REVISAO-B-20261126.md": "e054a00f7476d8771ec90b5e5c464bb667591daf89d1cb5f9d54139acb2fde11"
+      }
+    }
+  },
+  "known_processes": [
+    13356,
+    14132,
+    19184,
+    24456,
+    27572,
+    28280,
+    31712,
+    31948,
+    33540,
+    33856
+  ],
+  "discovery_started_utc": "2026-11-27T12:50:24.348026+00:00",
+  "discovered_paths": {
+    "\\gpu process memory(pid_31712_luid_0x00000000_0x0000d144_phys_0)\\dedicated usage": {
+      "localized_path": "\\\\PC\\GPU Process Memory(pid_31712_luid_0x00000000_0x0000D144_phys_0)\\Dedicated Usage",
+      "instance": "pid_31712_luid_0x00000000_0x0000d144_phys_0",
+      "pid": 31712,
+      "object": "GPU Process Memory",
+      "counter": "dedicated usage"
+    },
+    "\\gpu process memory(pid_31948_luid_0x00000000_0x0000d144_phys_0)\\dedicated usage": {
+      "localized_path": "\\\\PC\\GPU Process Memory(pid_31948_luid_0x00000000_0x0000D144_phys_0)\\Dedicated Usage",
+      "instance": "pid_31948_luid_0x00000000_0x0000d144_phys_0",
+      "pid": 31948,
+      "object": "GPU Process Memory",
+      "counter": "dedicated usage"
+    },
+    "\\gpu process memory(pid_31712_luid_0x00000000_0x0000d144_phys_0)\\shared usage": {
+      "localized_path": "\\\\PC\\GPU Process Memory(pid_31712_luid_0x00000000_0x0000D144_phys_0)\\Shared Usage",
+      "instance": "pid_31712_luid_0x00000000_0x0000d144_phys_0",
+      "pid": 31712,
+      "object": "GPU Process Memory",
+      "counter": "shared usage"
+    },
+    "\\gpu process memory(pid_31948_luid_0x00000000_0x0000d144_phys_0)\\shared usage": {
+      "localized_path": "\\\\PC\\GPU Process Memory(pid_31948_luid_0x00000000_0x0000D144_phys_0)\\Shared Usage",
+      "instance": "pid_31948_luid_0x00000000_0x0000d144_phys_0",
+      "pid": 31948,
+      "object": "GPU Process Memory",
+      "counter": "shared usage"
+    },
+    "\\gpu adapter memory(luid_0x00000000_0x0000d144_phys_0)\\dedicated usage": {
+      "localized_path": "\\\\PC\\GPU Adapter Memory(luid_0x00000000_0x0000D144_phys_0)\\Dedicated Usage",
+      "instance": "luid_0x00000000_0x0000d144_phys_0",
+      "pid": null,
+      "object": "GPU Adapter Memory",
+      "counter": "dedicated usage"
+    },
+    "\\gpu adapter memory(luid_0x00000000_0x0000faa6_phys_0)\\dedicated usage": {
+      "localized_path": "\\\\PC\\GPU Adapter Memory(luid_0x00000000_0x0000FAA6_phys_0)\\Dedicated Usage",
+      "instance": "luid_0x00000000_0x0000faa6_phys_0",
+      "pid": null,
+      "object": "GPU Adapter Memory",
+      "counter": "dedicated usage"
+    }
+  },
+  "discovery_duration_s": 1.3324219999999514,
+  "discovery_finished_utc": "2026-11-27T12:50:25.680674+00:00",
+  "inventory_after": {
+    "owned": [
+      {
+        "pid": 13356,
+        "parent": 27220,
+        "name": "python.exe",
+        "created_filetime": 134402571762041095,
+        "started_unix": 1795783576.2041097,
+        "executable": "C:\\Users\\Ian\\cosmos2\\.tooling\\python\\Scripts\\python.exe",
+        "scope_root": true
+      },
+      {
+        "pid": 14132,
+        "parent": 13356,
+        "name": "python.exe",
+        "created_filetime": 134402571762518117,
+        "started_unix": 1795783576.2518115,
+        "executable": "C:\\Users\\Ian\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "scope_root": false,
+        "parent_created_filetime": 134402571762041095
+      },
+      {
+        "pid": 19184,
+        "parent": 31712,
+        "name": "OpenSpace_Helper.exe",
+        "created_filetime": 134402571939196987,
+        "started_unix": 1795783593.9196987,
+        "executable": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace_Helper.exe",
+        "scope_root": false,
+        "parent_created_filetime": 134402571880552637
+      },
+      {
+        "pid": 24456,
+        "parent": 27572,
+        "name": "python.exe",
+        "created_filetime": 134402571991805708,
+        "started_unix": 1795783599.1805708,
+        "executable": "C:\\Users\\Ian\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "scope_root": false,
+        "parent_created_filetime": 134402571991002405
+      },
+      {
+        "pid": 27572,
+        "parent": 14132,
+        "name": "python.exe",
+        "created_filetime": 134402571991002405,
+        "started_unix": 1795783599.1002405,
+        "executable": "C:\\Users\\Ian\\cosmos2\\.tooling\\python\\Scripts\\python.exe",
+        "scope_root": false,
+        "parent_created_filetime": 134402571762518117
+      },
+      {
+        "pid": 28280,
+        "parent": 31712,
+        "name": "OpenSpace_Helper.exe",
+        "created_filetime": 134402571931217834,
+        "started_unix": 1795783593.1217835,
+        "executable": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace_Helper.exe",
+        "scope_root": false,
+        "parent_created_filetime": 134402571880552637
+      },
+      {
+        "pid": 31712,
+        "parent": 27220,
+        "name": "OpenSpace.exe",
+        "created_filetime": 134402571880552637,
+        "started_unix": 1795783588.0552635,
+        "executable": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace.exe",
+        "scope_root": true
+      },
+      {
+        "pid": 31948,
+        "parent": 31712,
+        "name": "OpenSpace_Helper.exe",
+        "created_filetime": 134402571926650616,
+        "started_unix": 1795783592.6650617,
+        "executable": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace_Helper.exe",
+        "scope_root": false,
+        "parent_created_filetime": 134402571880552637
+      },
+      {
+        "pid": 33540,
+        "parent": 31712,
+        "name": "OpenSpace_Helper.exe",
+        "created_filetime": 134402571938182015,
+        "started_unix": 1795783593.8182015,
+        "executable": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace_Helper.exe",
+        "scope_root": false,
+        "parent_created_filetime": 134402571880552637
+      },
+      {
+        "pid": 33856,
+        "parent": 31712,
+        "name": "OpenSpace_Helper.exe",
+        "created_filetime": 134402571930315961,
+        "started_unix": 1795783593.031596,
+        "executable": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace_Helper.exe",
+        "scope_root": false,
+        "parent_created_filetime": 134402571880552637
+      }
+    ],
+    "excluded_completed": [],
+    "excluded_old_parent_links": [],
+    "started_filetime": 134402574256815448,
+    "finished_filetime": 134402574256919074,
+    "generation": {
+      "id": "cosmos2:retained-native-history-maps-v1",
+      "version": "0.2.0",
+      "source_sha256": {
+        "scripts/owned_process_history.py": "f8cf2556cc1e1d305684e005f50c80f41cf535cafe36cd0d1c6c721dcfd2fddc",
+        "scripts/owned_process_snapshot.py": "0d30c69abc52fcaff693493a75fb88bb3a315cb5b973c787c6b6f4854804dfb8",
+        "IS-6-PERCURSO-AMPLIADO16-RESIDENCIA-REVISAO-D.md": "70ea7e0a87d6fd6a6900e0af123e1ca3394bb1a6347b7ff9861956edcbff6a77",
+        "scripts/owned_process_history_maps_v1.py": "68f9e1d3285ea1d63b4c85eef25609162de0b2779651851a934c4f65dd6842b0",
+        "C2-14-MAPAS-PERFIL-REVISAO-B-20261126.md": "e054a00f7476d8771ec90b5e5c464bb667591daf89d1cb5f9d54139acb2fde11"
+      }
+    }
+  },
+  "phase_after": {
+    "schema": 1,
+    "id": "001-prepare",
+    "kind": "prepare",
+    "window": "static-curvature",
+    "recipe": {
+      "name": "static-curvature",
+      "view": "maps",
+      "orbit": true,
+      "orbit_kind": "eccentric",
+      "quantity": "curvature",
+      "sampling": "internal"
+    },
+    "expected_scenario": {
+      "map_lengths": {
+        "static": 36,
+        "internal": 2250,
+        "grid": 1025
+      },
+      "map_sha256": "78f1df9393577b1bdda77b3ee2d88a26a0a53213779f46d8e057a08fa6aa18eb",
+      "job_id": "863b4b624e6e40dbb9cc8ab4a5849786",
+      "edit_token": "4d864e0236c64df4b6eec0cd877ce63f",
+      "revision": 4,
+      "body_sha256": "3142205204dd719227943b5d48742d77f5058df23b8db9383ab2ef58aa780ce0",
+      "configuration": {
+        "scenario": "timelike-orbits",
+        "controls": {
+          "gravity": {
+            "acting": true,
+            "visible": true,
+            "effects": {
+              "orbital_acceleration": true,
+              "ray_bending": true,
+              "static_clock_rate": true,
+              "primary_attraction": true,
+              "secondary_attraction": true,
+              "proper_clock_rate": true
+            }
+          },
+          "electromagnetic": {
+            "acting": true,
+            "visible": true,
+            "effects": {
+              "electric_acceleration": true,
+              "magnetic_deflection": true,
+              "stellar_radiative_capture": true,
+              "cno_radiative_capture": true,
+              "fusion_radiative_capture": true
+            }
+          },
+          "strong": {
+            "acting": true,
+            "visible": true,
+            "effects": {
+              "dt_fusion": true,
+              "dp_capture": true,
+              "he3_fusion": true,
+              "cno_c12_capture": true,
+              "cno_c13_capture": true,
+              "cno_n14_capture": true,
+              "cno_n15_alpha": true,
+              "fusion_dt": true,
+              "fusion_ddn": true,
+              "fusion_ddp": true,
+              "fusion_dp": true,
+              "fusion_he3he3": true,
+              "fusion_li7p": true,
+              "fusion_c12alpha": true
+            }
+          },
+          "weak": {
+            "acting": true,
+            "visible": true,
+            "effects": {
+              "beta_decay": true,
+              "pp_fusion": true,
+              "electron_capture": true,
+              "cno_n13_beta": true,
+              "cno_o15_beta": true,
+              "decay_n_beta_minus_0": true,
+              "decay_t_beta_minus_0": true,
+              "decay_c14_beta_minus_0": true,
+              "decay_be7_electron_capture_0": true,
+              "decay_be7_electron_capture_1": true,
+              "decay_n13_beta_plus_0": true,
+              "decay_n13_electron_capture_0": true,
+              "decay_o15_beta_plus_0": true,
+              "decay_o15_electron_capture_0": true,
+              "decay_f18_beta_plus_0": true,
+              "decay_f18_electron_capture_0": true,
+              "decay_na22_beta_plus_0": true,
+              "decay_na22_electron_capture_0": true,
+              "decay_na22_beta_plus_1": true,
+              "decay_na22_electron_capture_1": true,
+              "decay_sr90_beta_minus_0": true,
+              "decay_y90_beta_minus_0": true,
+              "decay_y90_beta_minus_1": true,
+              "decay_y90_beta_minus_3": true
+            }
+          }
+        },
+        "parameters": {
+          "mass_solar": 10,
+          "semi_latus_rectum_rs": 1000,
+          "orbit_kind": "eccentric",
+          "eccentricity": 0.6,
+          "radial_cycles": 16,
+          "orientation": "positive"
+        }
+      },
+      "configuration_sha256": "dc419405d366eca4ef7f0260f0ffeae1fab467c498396a338fff04e8db3c0063",
+      "physics_sha256": "56c7884b1eafd86e09cbaebc4f0f010eb7705c2c458b2c22b8a7ca3ec7e9bd08",
+      "kernel_configuration": {
+        "mu_m3_s2": 1.3271244e+21,
+        "semi_latus_rectum_rs": 1000.0,
+        "eccentricity": 0.6,
+        "source_radius_rs": 1.0,
+        "radial_cycles": 16,
+        "output_samples": 1025,
+        "orientation": 1
+      },
+      "orbit_effect_applied": true,
+      "clock_effect_applied": true
+    }
+  },
+  "scenario_after": {
+    "mode": "atlas",
+    "renderer_confirmed": true,
+    "anchor": "Earth",
+    "et": 844992069.1823514
+  },
+  "native_history": {
+    "records": [
+      {
+        "identity": {
+          "pid": 13356,
+          "parent": 27220,
+          "name": "python.exe",
+          "created_filetime": 134402571762041095,
+          "started_unix": 1795783576.2041097,
+          "executable": "C:\\Users\\Ian\\cosmos2\\.tooling\\python\\Scripts\\python.exe",
+          "scope_root": true
+        },
+        "first_observed_filetime": 134402574242769735,
+        "exit": null,
+        "last_native": {
+          "created_filetime": 134402571762041095,
+          "exited_filetime": 0,
+          "code": 259,
+          "wait": 258,
+          "observed_filetime": 134402574257369088
+        },
+        "command_line": null,
+        "command_line_policy": "Not collected by the high-frequency native observer; host checks root launch arguments separately."
+      },
+      {
+        "identity": {
+          "pid": 14132,
+          "parent": 13356,
+          "name": "python.exe",
+          "created_filetime": 134402571762518117,
+          "started_unix": 1795783576.2518115,
+          "executable": "C:\\Users\\Ian\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+          "scope_root": false,
+          "parent_created_filetime": 134402571762041095
+        },
+        "first_observed_filetime": 134402574242771638,
+        "exit": null,
+        "last_native": {
+          "created_filetime": 134402571762518117,
+          "exited_filetime": 0,
+          "code": 259,
+          "wait": 258,
+          "observed_filetime": 134402574257369160
+        },
+        "command_line": null,
+        "command_line_policy": "Not collected by the high-frequency native observer; host checks root launch arguments separately."
+      },
+      {
+        "identity": {
+          "pid": 19184,
+          "parent": 31712,
+          "name": "OpenSpace_Helper.exe",
+          "created_filetime": 134402571939196987,
+          "started_unix": 1795783593.9196987,
+          "executable": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace_Helper.exe",
+          "scope_root": false,
+          "parent_created_filetime": 134402571880552637
+        },
+        "first_observed_filetime": 134402574242781509,
+        "exit": null,
+        "last_native": {
+          "created_filetime": 134402571939196987,
+          "exited_filetime": 0,
+          "code": 259,
+          "wait": 258,
+          "observed_filetime": 134402574257369623
+        },
+        "command_line": null,
+        "command_line_policy": "Not collected by the high-frequency native observer; host checks root launch arguments separately."
+      },
+      {
+        "identity": {
+          "pid": 24456,
+          "parent": 27572,
+          "name": "python.exe",
+          "created_filetime": 134402571991805708,
+          "started_unix": 1795783599.1805708,
+          "executable": "C:\\Users\\Ian\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+          "scope_root": false,
+          "parent_created_filetime": 134402571991002405
+        },
+        "first_observed_filetime": 134402574242774628,
+        "exit": null,
+        "last_native": {
+          "created_filetime": 134402571991805708,
+          "exited_filetime": 0,
+          "code": 259,
+          "wait": 258,
+          "observed_filetime": 134402574257369292
+        },
+        "command_line": null,
+        "command_line_policy": "Not collected by the high-frequency native observer; host checks root launch arguments separately."
+      },
+      {
+        "identity": {
+          "pid": 27572,
+          "parent": 14132,
+          "name": "python.exe",
+          "created_filetime": 134402571991002405,
+          "started_unix": 1795783599.1002405,
+          "executable": "C:\\Users\\Ian\\cosmos2\\.tooling\\python\\Scripts\\python.exe",
+          "scope_root": false,
+          "parent_created_filetime": 134402571762518117
+        },
+        "first_observed_filetime": 134402574242773211,
+        "exit": null,
+        "last_native": {
+          "created_filetime": 134402571991002405,
+          "exited_filetime": 0,
+          "code": 259,
+          "wait": 258,
+          "observed_filetime": 134402574257369221
+        },
+        "command_line": null,
+        "command_line_policy": "Not collected by the high-frequency native observer; host checks root launch arguments separately."
+      },
+      {
+        "identity": {
+          "pid": 28280,
+          "parent": 31712,
+          "name": "OpenSpace_Helper.exe",
+          "created_filetime": 134402571931217834,
+          "started_unix": 1795783593.1217835,
+          "executable": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace_Helper.exe",
+          "scope_root": false,
+          "parent_created_filetime": 134402571880552637
+        },
+        "first_observed_filetime": 134402574242779172,
+        "exit": null,
+        "last_native": {
+          "created_filetime": 134402571931217834,
+          "exited_filetime": 0,
+          "code": 259,
+          "wait": 258,
+          "observed_filetime": 134402574257369491
+        },
+        "command_line": null,
+        "command_line_policy": "Not collected by the high-frequency native observer; host checks root launch arguments separately."
+      },
+      {
+        "identity": {
+          "pid": 31712,
+          "parent": 27220,
+          "name": "OpenSpace.exe",
+          "created_filetime": 134402571880552637,
+          "started_unix": 1795783588.0552635,
+          "executable": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace.exe",
+          "scope_root": true
+        },
+        "first_observed_filetime": 134402574242765386,
+        "exit": null,
+        "last_native": {
+          "created_filetime": 134402571880552637,
+          "exited_filetime": 0,
+          "code": 259,
+          "wait": 258,
+          "observed_filetime": 134402574257369024
+        },
+        "command_line": null,
+        "command_line_policy": "Not collected by the high-frequency native observer; host checks root launch arguments separately."
+      },
+      {
+        "identity": {
+          "pid": 31948,
+          "parent": 31712,
+          "name": "OpenSpace_Helper.exe",
+          "created_filetime": 134402571926650616,
+          "started_unix": 1795783592.6650617,
+          "executable": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace_Helper.exe",
+          "scope_root": false,
+          "parent_created_filetime": 134402571880552637
+        },
+        "first_observed_filetime": 134402574242776310,
+        "exit": null,
+        "last_native": {
+          "created_filetime": 134402571926650616,
+          "exited_filetime": 0,
+          "code": 259,
+          "wait": 258,
+          "observed_filetime": 134402574257369361
+        },
+        "command_line": null,
+        "command_line_policy": "Not collected by the high-frequency native observer; host checks root launch arguments separately."
+      },
+      {
+        "identity": {
+          "pid": 33540,
+          "parent": 31712,
+          "name": "OpenSpace_Helper.exe",
+          "created_filetime": 134402571938182015,
+          "started_unix": 1795783593.8182015,
+          "executable": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace_Helper.exe",
+          "scope_root": false,
+          "parent_created_filetime": 134402571880552637
+        },
+        "first_observed_filetime": 134402574242780351,
+        "exit": null,
+        "last_native": {
+          "created_filetime": 134402571938182015,
+          "exited_filetime": 0,
+          "code": 259,
+          "wait": 258,
+          "observed_filetime": 134402574257369555
+        },
+        "command_line": null,
+        "command_line_policy": "Not collected by the high-frequency native observer; host checks root launch arguments separately."
+      },
+      {
+        "identity": {
+          "pid": 33856,
+          "parent": 31712,
+          "name": "OpenSpace_Helper.exe",
+          "created_filetime": 134402571930315961,
+          "started_unix": 1795783593.031596,
+          "executable": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace_Helper.exe",
+          "scope_root": false,
+          "parent_created_filetime": 134402571880552637
+        },
+        "first_observed_filetime": 134402574242777908,
+        "exit": null,
+        "last_native": {
+          "created_filetime": 134402571930315961,
+          "exited_filetime": 0,
+          "code": 259,
+          "wait": 258,
+          "observed_filetime": 134402574257369428
+        },
+        "command_line": null,
+        "command_line_policy": "Not collected by the high-frequency native observer; host checks root launch arguments separately."
+      }
+    ],
+    "polls": 50,
+    "maximum_poll_gap_s": 0.032250099999941995,
+    "source_sha256": {
+      "scripts/owned_process_history.py": "f8cf2556cc1e1d305684e005f50c80f41cf535cafe36cd0d1c6c721dcfd2fddc",
+      "scripts/owned_process_snapshot.py": "0d30c69abc52fcaff693493a75fb88bb3a315cb5b973c787c6b6f4854804dfb8",
+      "IS-6-PERCURSO-AMPLIADO16-RESIDENCIA-REVISAO-D.md": "70ea7e0a87d6fd6a6900e0af123e1ca3394bb1a6347b7ff9861956edcbff6a77",
+      "scripts/owned_process_history_maps_v1.py": "68f9e1d3285ea1d63b4c85eef25609162de0b2779651851a934c4f65dd6842b0",
+      "C2-14-MAPAS-PERFIL-REVISAO-B-20261126.md": "e054a00f7476d8771ec90b5e5c464bb667591daf89d1cb5f9d54139acb2fde11"
+    }
+  },
+  "finished_utc": "2026-11-27T12:50:25.736500+00:00",
+  "duration_s": 1.4584517999999207
+}

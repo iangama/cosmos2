@@ -1,0 +1,6 @@
+{
+  "accepted": false,
+  "completed": false,
+  "label": "20261127b",
+  "failure": "Traceback (most recent call last):\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\audit-c214-maps-profile-v1.py\", line 125, in main\n    answer['raw_poll_admission']=native_polls.admit(polls,collected['native_history'],collected['initialization'],rows)\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\c214_profile_history_v3.py\", line 18, in admit\n    require(abs((finish-start)/1e7-duration)<.01,'Native poll clocks disagree')\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\expanded_residency_contract_v4.py\", line 29, in require\n    raise ValueError(message)\nValueError: Native poll clocks disagree\n"
+}
