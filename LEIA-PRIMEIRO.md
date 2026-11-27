@@ -62,22 +62,22 @@ EsquemaTAP e source-admission27a ACEITOS33colunas/IDs64/unidades/eco exato do
 job. Texto32no primeiro recibo de esquema é erro descritivo preservado; dado
 e critério reais são33. Nada disso aceita100mil fontes nem jornada nativa.
 
-Aquisição em andamento — conferir antes de iniciar qualquer outra
+Aquisição bloqueada — conferir o job existente antes de qualquer outra
 27a síncrona recusada por timeout180s/zero bytes.27b assíncrona usa UM job:
 https://gaia.ari.uni-heidelberg.de/tap/async/1795785527584
 Cliente27b encerrou sem dados por prazo de acompanhamento; não está mais
 ativo. ConferênciaGET13:31UTC:HTTP200/QUEUED, recibo c204-stars-queue-check-
 20261127a. Zero bytes. Ler C2-04-ESTRELAS-ESTADO-20261127.md. Não criar job
 duplicado; consultar o existente e usar resumerGET-only quando houver resultado.
-Se completar: .tooling/python/Scripts/python.exe -Xutf8
-scripts/build-c204-stars-index-v1.py --label20261127a --acquisition-label20261127b;
-depois scripts/audit-c204-stars-index-v1.py --label20261127a. Não alterar
-adaptador/fontes após executar/selar. Auditor exige100mil linhas, todos os
-campos/IDs e64comparações80dps, limite CSV+SQLite256MiB.
-Se cliente finalizar sem adquirir e job ainda existir, resumer GET-only
-scripts/resume-c204-stars-acquisition-v1.py --label20261127c
---previous-label20261127b preparado, NÃO EXECUTADO. Exige recibo final anterior
-para não competir; consulta/baixa o MESMO job, sem novo POST/reinício.
+Próximo passo exato: consultar /phase do job acima. SeQUEUED, não criar outro;
+seCOMPLETED, baixar o resultado pelo resumerGET-only:
+.tooling/python/Scripts/python.exe -Xutf8 scripts/resume-c204-stars-acquisition-v1.py
+--label20261127c --previous-label20261127b. Preparado, NÃO EXECUTADO.
+Após aquisição27c COMPLETA, executar builder com --label20261127a
+--acquisition-label20261127c, depois auditor com --label20261127a. O recibo27b
+é final/recusado e não se tornará completo. SeERROR/ABORTED, preservar erro
+antes de decidir nova consulta. Adaptador/fontes não mudam após selar/executar.
+Auditor exige100mil linhas/campos/IDs,64comparações80dps eCSV+SQLite≤256MiB.
 
 Cota e backup
 Telemetria real2026-11-27T13:31:16.716Z:8%5h/54%semana restantes.
@@ -85,9 +85,10 @@ Checkpoint local salvo; nunca inferir por contexto/tempo. Não tratar checkpoint
 ≤8% como parada. Prosseguir até esgotamento, conclusão ou bloqueio real.
 Agora há dois bloqueios concretos: janela estável do perfil indisponível e
 job da fonte aindaQUEUED após o prazo. Nenhum dado/gráfico novo aceito.
-Backup-v41 ACEITO15884arquivos,49blobs/7232081bytes, commit129a3e82033407cfb9d90aeb813e7f7022d804e3,
-recibo github-source-local-20261127c. Backup-v42 preparado para os estados
-finais/recibo27b de aquisição e correção do resumer; executar --label20261127d.
+Backup-v42 ACEITO15890arquivos,8blobs/3133441bytes,
+commitb63b3980d4280d114915112b1a7e67c941eea169, recibo github-source-local-20261127d.
+Backup incremental final desta passagem: script-v43/recibo
+ evidence/github-source-local-20261127e.json; conferir accepted/completed.
 Sem push. Retomada preserva recusas e não cria novo job enquanto pendente.
 Snapshot /mnt/c/Users/Ian/cosmos2-github-snapshot-20261103, Ian,
 113548582+iangama@users.noreply.github.com, hooks ativos. Remoto republicado

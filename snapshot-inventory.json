@@ -1593,8 +1593,8 @@
     },
     {
       "path": "LEIA-PRIMEIRO.md",
-      "bytes": 6196,
-      "sha256": "8ef57053c97841711801272c36f251b23fe767d4aea452b379a0a9fb0cdaf357"
+      "bytes": 6258,
+      "sha256": "42f5232c3ca7e49dc97b6fc5009590586ed64952e6ee182c13992b145a925bb0"
     },
     {
       "path": "MARES-EQUILIBRIO.md",
@@ -1698,8 +1698,8 @@
     },
     {
       "path": "PASSAGEM-MAPAS-20261127.txt",
-      "bytes": 6196,
-      "sha256": "8ef57053c97841711801272c36f251b23fe767d4aea452b379a0a9fb0cdaf357"
+      "bytes": 6258,
+      "sha256": "42f5232c3ca7e49dc97b6fc5009590586ed64952e6ee182c13992b145a925bb0"
     },
     {
       "path": "PASSAGEM.txt",
@@ -3460,6 +3460,11 @@
       "path": "evidence/github-source-local-20261127c.json",
       "bytes": 627,
       "sha256": "5f9c6244a2e95c4e2f3f5e566ac08cf67c6a3d770a5d135c1e7d98428f5f9a31"
+    },
+    {
+      "path": "evidence/github-source-local-20261127d.json",
+      "bytes": 625,
+      "sha256": "60c69d3819e5a05747aaec21ed223e134bb85e4e633303af909812f205318d21"
     },
     {
       "path": "evidence/github-source-local-refusal-20261127a.json",
@@ -76650,6 +76655,11 @@
       "path": "scripts/sync-github-source-snapshot-v42.py",
       "bytes": 10295,
       "sha256": "471f3e6c7a60b1d9f4769701814122c2a54f06da6e17b9fe30ed76df7c9fb958"
+    },
+    {
+      "path": "scripts/sync-github-source-snapshot-v43.py",
+      "bytes": 4635,
+      "sha256": "4f4e927a357e90192c901c0f8ca7473409c528aa01e134d8c35cd6858a394bb6"
     },
     {
       "path": "scripts/sync-github-source-snapshot-v5.py",
