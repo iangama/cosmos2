@@ -1,0 +1,110 @@
+{
+  "accepted": true,
+  "completed": true,
+  "entries": [
+    {
+      "name": "Abrir-Planetas.cmd",
+      "sha256": "7c43738cf78f4cd1af4cae05d0e1284112ac6558cccdd81143d378195a3dfee4",
+      "same_session": true,
+      "engine_pids": [
+        16604
+      ]
+    },
+    {
+      "name": "Abrir-Planetas-e-Luas.cmd",
+      "sha256": "7c43738cf78f4cd1af4cae05d0e1284112ac6558cccdd81143d378195a3dfee4",
+      "same_session": true,
+      "engine_pids": [
+        16604
+      ]
+    }
+  ],
+  "scope": "Windows shell opens original cmd files; header navigation and UI scale use genuine Windows input. Read-only DOM and process observation.",
+  "session": {
+    "app": 16604,
+    "server": 19696,
+    "launcher": 26156,
+    "runtime": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream",
+    "runtimeVariant": "is4-stream",
+    "runtimeSelectionReason": "Local-working-product-0.30.0-functional-review",
+    "serverScript": "C:\\Users\\Ian\\cosmos2\\output\\original-flow-hotfix-product0.30.0\\app\\server.py",
+    "storage": "C:\\Users\\Ian\\cosmos2\\output\\original-flow-hotfix-product0.30.0\\gravity-sessions",
+    "started": "2026-11-27T00:16:53Z",
+    "launcher_script": "C:\\Users\\Ian\\cosmos2\\scripts\\launch-working-cosmos2-v5.py",
+    "localWorkingProduct": true,
+    "localProductVersion": "0.30.0",
+    "is6ExpandedJourneyCandidate": true,
+    "is6LayersCandidate": true,
+    "is6SpatialImportCandidate": true,
+    "is6LayerImportCandidate": true,
+    "is6PlanetNavigationCandidate": true,
+    "is6PrincipalMoonsCandidate": true,
+    "is6Dynamics16Candidate": true,
+    "promoted": false,
+    "offline": false,
+    "coldCache": false,
+    "cache": null
+  },
+  "app": {
+    "pid": 16604,
+    "exe": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace.exe",
+    "cmdline": [
+      "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace.exe",
+      "--file",
+      "cosmos2.cfg",
+      "--bypassLauncher"
+    ],
+    "created": 1795738612.7598271
+  },
+  "server": {
+    "pid": 19696,
+    "exe": "C:\\Users\\Ian\\cosmos2\\.tooling\\python\\Scripts\\python.exe",
+    "cmdline": [
+      "C:\\Users\\Ian\\cosmos2\\.tooling\\python\\Scripts\\python.exe",
+      "-u",
+      "-Xutf8",
+      "C:\\Users\\Ian\\cosmos2\\output\\original-flow-hotfix-product0.30.0\\app\\server.py"
+    ],
+    "created": 1795738600.2880373
+  },
+  "launcher": {
+    "pid": 26156,
+    "exe": "C:\\Users\\Ian\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "cmdline": [
+      "C:\\Users\\Ian\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-u",
+      "-Xutf8",
+      "C:\\Users\\Ian\\cosmos2\\scripts\\launch-working-cosmos2-v5.py",
+      "--record",
+      "C:\\Users\\Ian\\cosmos2\\output\\local-product-launches\\1795738599562906400"
+    ],
+    "created": 1795738599.6197991
+  },
+  "capture": {
+    "path": "C:\\Users\\Ian\\cosmos2\\output\\working-maps-entry-20261126a\\original-cmd-atlas.png",
+    "size": [
+      1440,
+      900
+    ],
+    "method": "Unedited Windows client-area capture",
+    "sha256": "9d5e77d402d191aaf0e8139dc0e10fd6b13d2f3c8aed10cbe62b948b4841a00a"
+  },
+  "actions": [
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#ui-scale-choice",
+      "x": 1240,
+      "y": 849
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"1\"][aria-disabled=\"false\"]",
+      "x": 1321,
+      "y": 730
+    }
+  ],
+  "manifest_sha256": "1b1c7cd437c49316974cb8c7ed08ef19d8500b1a277480a977789467666279af",
+  "script_sha256": "01a9a1a567509c3561894a3fb931e79473576bcf515b1d7bc1b92611feec586d"
+}

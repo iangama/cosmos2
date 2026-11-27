@@ -1,0 +1,230 @@
+{
+  "accepted": true,
+  "completed": true,
+  "receipts": {
+    "is6-spatial-20261101c": {
+      "path": "evidence/is6-spatial-20261101c.json",
+      "sha256": "f5ae012d6f8d4575cabd14ab923084569d14922e3ff42e474a51a75cc8f9e2ab",
+      "scope": "Isolated spatial Schwarzschild model only; no body binding, HTTP, CEF, native scene, visual, profile or orbital acceptance."
+    },
+    "is6-body-source-20261101a": {
+      "path": "evidence/is6-body-source-20261101a.json",
+      "sha256": "762e4d9ff48b8bcee044d77e609d1dc4efc9a151291370ccd04f182a81ce8e3e",
+      "scope": "Headless body/source/PCK/epoch binding only; no mesh artifact, HTTP, CEF, native view, visual or profile acceptance."
+    },
+    "is6-spatial-artifact-20261101a": {
+      "path": "evidence/is6-spatial-artifact-20261101a.json",
+      "sha256": "8aa4185ef53d9ad8b1a2b10a45778f2327c3ccb29489437528d4440616ccb6da",
+      "scope": "Headless spatial artifact/probes/persistence/Windows locks only; no native, UI, visual or profile acceptance."
+    },
+    "is6-product-native-20261102f": {
+      "path": "evidence/is6-product-native-20261102f.json",
+      "sha256": "c5ab23c34e9b1f29876b5b19e44d08830a7fbc084dc0e0609e56dc39ffa3d147",
+      "scope": "Real spatial HTTP/CEF/native journeys and product scene protocol only; screenshots require separate visual review; no profile or promotion acceptance."
+    },
+    "is6-product-visual-review-20261102f": {
+      "path": "evidence/is6-product-visual-review-20261102f.json",
+      "sha256": "43c34534d214e03515f41614007c9b2d1406abbbfc80469f4529abaac37221b0",
+      "scope": "Visual acceptance of nine freshly inspected0.18.2 screenshots. Fresh-host persistence supplement/source/storage controls, performance and promotion remain separate."
+    },
+    "native-spatial-roundtrip-20261121b": {
+      "path": "evidence/native-spatial-roundtrip-20261121b.json",
+      "sha256": "eca46ad680e6a626f75f539ded9ed2f4168097a24c1dccda256606a34befe1f3",
+      "scope": "Original Iniciar-Cosmos2.cmd, header/panels and genuine Windows file picker: export saved spatial reference, import that exact file as a new branch, restore, export/reimport its nested origin, route schema2 from Layers, cancel preview and return to Atlas. Ordinary mouse/keyboard feature actions; DOM/HTTP observe only. Existing paused experiment and original files preserved. No broader workflow or scientific milestone acceptance."
+    },
+    "spatial-roundtrip-delivery-20261121a": {
+      "path": "evidence/spatial-roundtrip-delivery-20261121a.json",
+      "sha256": "c4d7c1d1b1d89f5fb1266a81567666c44c05ac51c6eac5bf9a5c53432c63fb69",
+      "scope": "Local current-format spatial roundtrip accepted through the original launcher at100%: export, exact source preview and import, mouse branch restore, export/reimport nested origin, Layers handoff, cancel preview, saved restore and Atlas return. Three versioned import/persistence modules added; all137 pre-existing non-server scientific modules preserved. Original data and paused orbit intact. No new150% run, calculation-cancellation, performance or scientific milestone acceptance."
+    },
+    "c214-orbits-numerics-20261114a": {
+      "path": "evidence/c214-orbits-numerics-20261114a.json",
+      "sha256": "80a499c0dfa0816137b08bdd249c27507859d80a60d9505b2d70e67aeedd53cb",
+      "scope": "Native CPU science only. No service, UI, persistence or scene/performance acceptance."
+    },
+    "c214-orbits-service-20261114a": {
+      "path": "evidence/c214-orbits-service-20261114a.json",
+      "sha256": "ae23f34b955b68d6e3723c9aff64f662159473724353bc87ca5a3af90de03a52",
+      "scope": "Native CPU/service controls and persistence only, no HTTP, native UI or residency acceptance."
+    },
+    "native-working-orbits-20261121b": {
+      "path": "evidence/native-working-orbits-20261121b.json",
+      "sha256": "c06a5c73bebbfff0549601eb45ee7a3b749c8bbf88fe026be13f2d1cd7a00e0f",
+      "scope": "Original launcher/header, ordinary Windows clicks/typing and visible option lists at100%/150%. Discover and use timelike orbits, circular choice, clock view, playback, clock operator, invalid conditions and recovery, return to saved owner experiment/Atlas. DOM/HTTP observe only. No transferred0.28.2 performance or whole C2-14 acceptance; no claim of native calculation-cancellation timing."
+    },
+    "c214-point-lens-offline-20261121b": {
+      "path": "evidence/c214-point-lens-offline-20261121b.json",
+      "sha256": "8500e26006f031dc1e21e736433376634f7e8d028090f09302c97837088b38e2",
+      "scope": "CPU composition only: six original successful groups plus corrected in-domain scaling/translation fixture. Original refused receipt untouched. No change to kernel/contract/tolerances or service/UI/performance/C2-14 promotion."
+    },
+    "c214-point-lens-http-20261121a": {
+      "path": "evidence/c214-point-lens-http-20261121a.json",
+      "sha256": "00bd1c9f37493a4b4a7c84ca05503e4edf2b1aef43fbfcd4b66b49592599e982",
+      "scope": "Two actual separate loopback server lifetimes. Unit conversion, moving observer/lens/source, effect/visibility semantics, alignment, export/save/restore and restart. No commands sent to live4700 or renderer; no native/performance/C2-14 promotion."
+    },
+    "native-point-lens-20261121a": {
+      "path": "evidence/native-point-lens-20261121a.json",
+      "sha256": "a0a75e03da1b1105d75247c5809d98ab3a1457a6ee913717c31165f2548d046c",
+      "scope": "Original Iniciar-Cosmos2.cmd/header/scenario and genuine Windows mouse/keyboard at100/150%. Visible options, sky picking, ray probes, three positions, aligned limit, actuation/visibility, real error/recovery, confirmed save/export/restore and return. DOM/HTTP observe only. Previous force-save bytes are archived and restored separately; no performance or whole C2-14 promotion."
+    },
+    "c214-orbit-maps-offline-20261126a": {
+      "path": "evidence/c214-orbit-maps-offline-20261126a.json",
+      "sha256": "def843fe2ce41845a81b97940b07df2f77f37f1a6ab1e6a7a4fa771237ad1318",
+      "scope": "CPU diagnostics only; no service/UI/native/performance/milestone or original-launcher delivery acceptance."
+    },
+    "c214-orbit-maps-http-20261126a": {
+      "path": "evidence/c214-orbit-maps-http-20261126a.json",
+      "sha256": "f1df7c3a0741707b0d2beda37cfb92978c16ae77d9605e4d90e46d25cfc658e1",
+      "scope": "Separate loopback HTTP and private save/export/restart only; no original owner commands/UI/performance acceptance."
+    },
+    "native-working-maps-20261126c": {
+      "path": "evidence/native-working-maps-20261126c.json",
+      "sha256": "b7ffc90d3709acdb23398189ca141d8de48c7ef9de11ebb0b4f8b1cfd5072444",
+      "scope": "Original cmd delivery and original Forças fundamentais header; Windows option-list clicks, typing, picking, dragging and wheel at100/150%. DOM/HTTP observe only. No performance, integrated-panel or complete C2-14 acceptance."
+    },
+    "native-working-maps-visual-20261126b": {
+      "path": "evidence/native-working-maps-visual-20261126b.json",
+      "sha256": "ebb473fb390737677692d2686466ab78f2aef99c990b88e252951d142428812c",
+      "scope": "Agent review of changed error states and actual Atlas return; reuse only unchanged map visuals from prior11-capture review, whose overall refusal remains intact. No performance or milestone acceptance."
+    },
+    "orbit-maps-delivery-20261126a": {
+      "path": "evidence/orbit-maps-delivery-20261126a.json",
+      "sha256": "06f8ee97a596c320af7a0790ea7e8eb1638e23020aa839aa046060c8f669f76d",
+      "scope": "Local map delivery through the three original Windows entries and original Forças header. Quantitative palettes, picking, nodes/grid, time, view, intervention/visibility, explicit visible error/recovery, save/export and original return accepted100/150%. No performance profile transfer, final unified panel, IS6/K5A or complete C2-14 promotion."
+    }
+  },
+  "bindings": [
+    {
+      "path": "output/is6-spatial-staging-b/is6_spatial.py",
+      "receipt": "is6-spatial-20261101c",
+      "source": "output/is6-spatial-staging-b/is6_spatial.py",
+      "sha256": "3827a18b86e4dfe6f5b78e55ac8802c2ce971c9a012d9f7ec0f78dc5031e41de"
+    },
+    {
+      "path": "output/is6-body-binding-staging/is6_body_source.py",
+      "receipt": "is6-body-source-20261101a",
+      "source": "output/is6-body-binding-staging/is6_body_source.py",
+      "sha256": "1d73f86f969444a0049005a687b5ab863f23e5cd86a0a8a4b7edc221e99b9b54"
+    },
+    {
+      "path": "output/is6-spatial-artifact-staging/is6_spatial_artifact.py",
+      "receipt": "is6-spatial-artifact-20261101a",
+      "source": "output/is6-spatial-artifact-staging/is6_spatial_artifact.py",
+      "sha256": "c4c2106eaf808b6518bfd146e7d68325fee8c3ab01a9993c8a02564ef7acab51"
+    },
+    {
+      "path": "output/original-flow-hotfix-product0.30.1/app/timelike_orbits.py",
+      "receipt": "c214-orbits-numerics-20261114a",
+      "source": "output/c214-orbits-staging/timelike_orbits.py",
+      "sha256": "fb742a77da5ea3c111987a8ebecad3c8a047aa7309a7b1c0e2707856405a8270"
+    }
+  ],
+  "coverage": [
+    {
+      "requirement": "Newton/GR same coordinate initial state, precession and moving proper clocks",
+      "evidence": [
+        "c214-orbits-numerics-20261114a",
+        "c214-orbits-service-20261114a",
+        "native-working-orbits-20261121b"
+      ],
+      "boundary": "Exact exterior Schwarzschild test orbit in adopted weak-field domain; no backreaction or multiple-source relativistic dynamics."
+    },
+    {
+      "requirement": "Static observer frequency shift, spatial metric, radial proper lengths and flat limit",
+      "evidence": [
+        "is6-spatial-20261101c",
+        "is6-body-source-20261101a",
+        "is6-spatial-artifact-20261101a",
+        "is6-product-native-20261102f",
+        "native-spatial-roundtrip-20261121b"
+      ],
+      "boundary": "Supported static emitter/receiver on source-relative rings; no moving-observer spectroscopic transport, and a planet in orbit is not a static observer."
+    },
+    {
+      "requirement": "Editable source/lens/observer and quantitative weak point lens",
+      "evidence": [
+        "c214-point-lens-offline-20261121b",
+        "c214-point-lens-http-20261121a",
+        "native-point-lens-20261121a"
+      ],
+      "boundary": "Static Euclidean thin-lens geometry in declared weak-deflection domain, not a full relativistic image."
+    },
+    {
+      "requirement": "Spatial quantities, common-time physical difference and signed numerical residual maps",
+      "evidence": [
+        "c214-orbit-maps-offline-20261126a",
+        "c214-orbit-maps-http-20261126a",
+        "native-working-maps-20261126c",
+        "orbit-maps-delivery-20261126a"
+      ],
+      "boundary": "Residuals belong to solution nodes/grid; no volumetric residual field or proper distance inferred from drawn coordinates."
+    }
+  ],
+  "scope": "Read-only evidence and source lineage reconciliation; no new numerical, native, image or performance measurements and no milestone promotion.",
+  "actual_spatial_import_chain": [
+    "output\\original-flow-hotfix-product0.30.1\\app\\is6_product_scene.py",
+    "output\\is6-spatial-bridge-staging\\is6_scene_transaction.py",
+    "output\\is6-spatial-scene-staging\\is6_spatial_scene.py",
+    "output\\is6-spatial-artifact-staging\\is6_spatial_artifact.py",
+    "output\\is6-body-binding-staging\\is6_body_source.py",
+    "output\\is6-spatial-staging-b\\is6_spatial.py"
+  ],
+  "clock_adapter_extension": {
+    "parent_sha256": "319e21317d4c8f3443cbc6db155b5df4438f2770c849901c4d7820633c6ea81a",
+    "selected_sha256": "eed1542fc06e4256b73587253c16417ffcf78f18b804df94d08e4e0413ddae54",
+    "exact_only_addition": "    from orbit_maps import build_maps\n    result['timelike']['diagnostic_maps'] = build_maps(baseline, probes,\n        context=dict(orbit_effect_applied=orbit_on, clock_effect_applied=clock_on))\n    check()\n",
+    "old_fields_http_check": {
+      "name": "diagnostics-equal-pure-adapter-and-old-scientific-fields-unchanged"
+    }
+  },
+  "reused_spatial_results": {
+    "comparisons": 1900,
+    "maxima": {
+      "schwarzschild_radius_m": 6.051824314496366e-17,
+      "compactness": 1.4428469105958559e-16,
+      "metric_ct_ct": 9.892816409669745e-15,
+      "metric_rr": 9.928343546457847e-15,
+      "metric_theta_theta_m2": 5.3907737428439356e-17,
+      "metric_phi_phi_m2": 5.3907737428439356e-17,
+      "static_clock_ratio": 4.918652629219256e-15,
+      "static_clock_deficit": 5.002576661094279e-16,
+      "radial_stretch_excess": 5.397322625405443e-15,
+      "circumference_m": 1.296635890319161e-16,
+      "embedding_gradient": 2.2195975382238016e-15,
+      "embedding_metric_identity": 5.542233338928786e-15,
+      "Kretschmann_tensor": 2.5765564347377505e-16,
+      "tensor_guard_digits_control": 5.985100729025609e-81,
+      "proper_length_quadrature": 2.000721397169815e-15,
+      "proper_excess_quadrature": 2.2217986292198822e-15,
+      "clock_frequency_ratio": 2.302066294062549e-15,
+      "clock_fractional_shift": 4.514084315959851e-15,
+      "azimuth_polygon": 1.1628864802371446e-16,
+      "rotation_vector_norm": 1.0006695230599542e-16,
+      "rotation_inverse_vector": 1.0407701444341526e-17,
+      "graphical_amplification": 1.2636875444335136e-17
+    },
+    "limits_before_execution": {
+      "metric_relative": 3e-13,
+      "small_clock_relative": 3e-12,
+      "length_relative": 3e-12,
+      "curvature_relative": 3e-11,
+      "zero_absolute": 1e-30,
+      "embedding_relative": 3e-13,
+      "final_radial_polyline_relative": 0.0002,
+      "rotation_relative": 3e-13
+    },
+    "reference": {
+      "mpmath": "1.3.0",
+      "dps": 80,
+      "tensor_work_dps": 120,
+      "python": "3.12.10"
+    }
+  },
+  "remaining": [
+    "Reconcile the general velocity/potential observer requirement against these explicitly static frequency and moving proper-time domains; do not claim arbitrary moving-observer received frequencies.",
+    "The selected0.30.1 map has functional/visual evidence only. Old0.28.2 orbit profiles and residenceF are not performance evidence for its new map drawing.",
+    "Final unified visualization remains C2-16/17. IS6 and K5A are not closed by this C2-14 evidence audit."
+  ],
+  "script_sha256": "315b1a150785aa28df84386f4851a87e9826e595ef6cdec41f78afb9b1392d2a",
+  "manifest_sha256": "91c8876786f16d5557de6506724ef568775de128c1d5f93358b847c22fdd96b6"
+}

@@ -1,0 +1,27 @@
+{
+  "accepted": true,
+  "completed": true,
+  "functional_receipt_sha256": "b7ffc90d3709acdb23398189ca141d8de48c7ef9de11ebb0b4f8b1cfd5072444",
+  "reviewed_captures": [
+    {
+      "path": "output/native-working-maps-20261126c/1-real-error-preserves-result.png",
+      "sha256": "788636607e6bb8ad28947b3e983996959bddf809db57ea8411be44ae75fa4211"
+    },
+    {
+      "path": "output/native-working-maps-20261126c/1-5-real-error-preserves-result.png",
+      "sha256": "92bd39f8f3315559c88cefb96b8743b5689e78d541d71de478ae5b92158777f8"
+    },
+    {
+      "path": "output/native-working-maps-20261126c/1-owner-atlas-return.png",
+      "sha256": "bab4562f58b41c1606301fb7b85a9086a8ff11336f5ff68fb80ed2167f98d41a"
+    }
+  ],
+  "reused_map_review": "evidence/native-working-maps-visual-20261126a.json",
+  "reused_map_review_sha256": "480d88a30fd4ca690e51736225a6702c82d47eca1c7bbc81cba6b8f13693d143",
+  "findings": [
+    "Both100/150% rejection captures now expose the integer-cycle reason and the full recovery button immediately below the original header.",
+    "The actual result remains confirmed; the recovery button worked in both native journeys. Atlas return is visible at100%.",
+    "Quantitative map drawing/legends/readings reviewed in the previous native cut are unchanged: the sole0.30.1 difference is the error branch in forces.js. The new full18-group journey passed."
+  ],
+  "scope": "Agent review of changed error states and actual Atlas return; reuse only unchanged map visuals from prior11-capture review, whose overall refusal remains intact. No performance or milestone acceptance."
+}

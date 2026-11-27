@@ -49,21 +49,32 @@ revela a leitura solicitada. Não somar as tentativas como entregas distintas.
 Nenhum processo desses servidores isolados permanece ativo.
 
 Próximo passo exato
-Candidata0.30.0 PREPARADA E NÃO SELECIONADA, por prepare-working-product-v11.py,
-manifesto4; backend idêntico ao HTTP aceito. Launchers novos
-open-working-cosmos2-v5.py/launch-working-cosmos2-v5.py preparados. Readiness
-working-maps-readiness-20261126a aceita leitura de0.29/0.30 e recusa versão/
-caminho inválidos, sem mudar seleção/atalhos. Linhagem145 Python herdados,
-143 iguais,2estendidos,1novo. Próximo: implementar preservação/troca e driver
-nativo conforme C2-14-MAPAS-NATIVO-CONTRATO-20261126.md. Não selecionar produto
-novo antes de preservação e preparo integral. Depois curadoria nativa pelo
-mesmo.cmd/cabeçalho/controles do dono em100/150%, inclusive medir e ver a
-leitura, recuperar erro e retornar. Não alegar entrega pela prova isolada.
-Após mapa entregue, reconciliar recibos de malha/observador/frequências de
-C2-14-PENDENCIAS-20261121.md antes de fechar o marco.
+Mapas ENTREGUES0.30.1: orbit-maps-delivery-20261126a,18grupos nativos em
+100/150%, visual26b aceita erro/recuperação agora visíveis. Três.cmd usam
+open-working-cosmos2-v6.py; app26448/server35800/launcher35028, Atlas100%,
+fase4corpos t16.333333333333332/revision3 intacta. Conferir processos antes
+nova troca. Preservações idle26a543arquivos e viva26b546arquivos; switch26c
+copiou143 após app/servidor0. Recusas driver26a, visual26a e switch26b mantidas.
+C2-14-MAPAS-ENTREGA-20261126.md descreve entrega e limites;146Python iguais
+à0.30.0, só forces.js muda no ramo de erro. Manifestos/fontes executados intactos.
+Auditoria c214-evidence-reconciliation-20261126a ACEITA: imports reais e hashes
+ligam malha/relógios/frequência estática/comprimentos aos recibos anteriores.
+C2-14-RECONCILIACAO-20261126.md distingue observadores estáticos e tempo
+próprio móvel; não comprova frequência recebida por movimento arbitrário.
+Próximo: perfil próprio só do desenho novo, contrato C2-14-MAPAS-PERFIL-
+CONTRATO-20261126.md. Scripts *_c214_maps*, c214_maps_profile_contract_v1.py,
+prepare-c214-maps-profile-plan-v1.py, profile-c214-maps-v1.py e
+ audit-c214-maps-profile-v1.py PREPARADOS E NÃO EXECUTADOS. Duas janelas
+(curvatura36sondas e todos os nós internos radiais),16ciclos,1440x900,30s
+warmup/60s úteis,66amostras1Hz. Rodar preparação da receita, depois coletor
+pelo executor e auditor. Permanecer na sessão atual, retornar pelo cabeçalho,
+conferir fase/câmera/época/favoritos/arquivos; nenhuma edição durante a coleta.
+Não repetir perfis antigos de órbitas/residênciaF nem transferir seus números.
+C2-14/IS6/K5A parciais; painel final paraC2-16/17; sem promoção nesta entrega.
+Backup-v37 preparado, executar antes da coleta. Sem push.
 
 Cota e backup
-Leitura real2026-11-26T17:59:15.522Z:5.0%5h/85.0%semanal restantes. Reconsultar
+Leitura real2026-11-27T00:34:31.613Z:33%5h/74%semanal restantes. Reconsultar
 telemetria da sessão; em8% salvar checkpoint e continuar até limite efetivo.
 Backupv35 local concluído15123arquivos,355blobs/38179465bytes verificados,
 commit348ff26f839b7ef20dca0a0f34ff99c102de991b; recibo github-source-local-20261126a.

@@ -1,0 +1,30 @@
+{
+  "source_sha256": {
+    "scripts/open-working-cosmos2-v6.py": "4b8553d19e1acba2f2e878113e01104abfa5f7a6045e0c08a13707712cf476aa",
+    "scripts/launch-working-cosmos2-v6.py": "18dc9bcbf66c6ac3db3b9698b530d653e2346ddb4155abc4010d430975f620d8",
+    "scripts/verify-working-maps-readiness-v2.py": "c353844bc8479481a5e6ab4d9285ab72fb20c1d1ea0be3919a1689a7e670bef6",
+    "scripts/prepare-working-product-v12.py": "6efa787da8193eb01e553ee845b2a9df3d3c915a39b5dcb17853c67d1606f6ed",
+    "output/original-flow-hotfix-product0.30.1/build-manifest.json": "91c8876786f16d5557de6506724ef568775de128c1d5f93358b847c22fdd96b6",
+    "output/original-flow-hotfix-product0.30.0/build-manifest.json": "1b1c7cd437c49316974cb8c7ed08ef19d8500b1a277480a977789467666279af"
+  },
+  "protected_sha256": {
+    "config/local-working-product.json": "431c56098243eb2e1548be8fbc65b488dea5fa1c8591a6d665f4e62749ab316e",
+    "Iniciar-Cosmos2.cmd": "7c43738cf78f4cd1af4cae05d0e1284112ac6558cccdd81143d378195a3dfee4",
+    "Abrir-Planetas.cmd": "7c43738cf78f4cd1af4cae05d0e1284112ac6558cccdd81143d378195a3dfee4",
+    "Abrir-Planetas-e-Luas.cmd": "7c43738cf78f4cd1af4cae05d0e1284112ac6558cccdd81143d378195a3dfee4",
+    "output/session.json": "4d19d128d45c56cad39bcb1da73acf0786049fd8d6060a443d5cc483b26ced6d"
+  },
+  "candidate": {
+    "schema": 1,
+    "product": "output/original-flow-hotfix-product0.30.1",
+    "runtime": ".runtime-is4-stream",
+    "candidate": "0.30.1",
+    "scope": "Quantitative orbit maps and numerical residuals; local native owner-path review pending, no milestone promotion."
+  },
+  "checks": [
+    "current-selected-generation",
+    "new-unselected-generation",
+    "wrong-version-refused",
+    "outside-product-refused"
+  ]
+}

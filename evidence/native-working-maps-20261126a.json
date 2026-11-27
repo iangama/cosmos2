@@ -1,0 +1,2810 @@
+{
+  "accepted": false,
+  "completed": false,
+  "visual_accepted": false,
+  "checks": [
+    {
+      "name": "discover-clock-map-and-measurement-brought-fully-into-view",
+      "scale": 1
+    },
+    {
+      "name": "visible-curvature-option-and-native-scene-picking",
+      "scale": 1
+    },
+    {
+      "name": "radial-and-metric-options-original-nodes-public-grid-and-signed-legend",
+      "scale": 1
+    },
+    {
+      "name": "physical-model-difference-time-control-and-independent-measurement",
+      "scale": 1,
+      "time_index": "510"
+    },
+    {
+      "name": "native-drag-wheel-and-restore-keep-time-and-confirmed-physics",
+      "scale": 1
+    },
+    {
+      "name": "visibility-and-reference-intervention-explain-state-and-recover",
+      "scale": 1
+    },
+    {
+      "name": "fractional-cycle-error-preserves-confirmed-map-and-restores-conditions",
+      "scale": 1
+    },
+    {
+      "name": "constant-circular-map-has-explicit-legend-and-uniform-color",
+      "scale": 1
+    }
+  ],
+  "captures": [
+    {
+      "path": "C:\\Users\\Ian\\cosmos2\\output\\native-working-maps-20261126a\\1-clock-map-measurement.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "d97ce1dc973c5a6458e08ff6da96b6f01f39e6d0702a020d4b09938d18e64a27"
+    },
+    {
+      "path": "C:\\Users\\Ian\\cosmos2\\output\\native-working-maps-20261126a\\1-curvature-picking.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "1f4af1b448f81d6a6959c146839d8a51a5ed238812180a452dfcd3387236762b"
+    },
+    {
+      "path": "C:\\Users\\Ian\\cosmos2\\output\\native-working-maps-20261126a\\1-signed-residual-grid.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "d6537a3e49ae61384286213431fc68d9696046eb3b0a522b275327bbaab4b142"
+    },
+    {
+      "path": "C:\\Users\\Ian\\cosmos2\\output\\native-working-maps-20261126a\\1-real-error-preserves-result.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "d5b6ad8cdffb0ef1315412888ef52b1a6e68a1473ef6df7c5768a6658126252a"
+    },
+    {
+      "path": "C:\\Users\\Ian\\cosmos2\\output\\native-working-maps-20261126a\\1-constant-legend-and-reading.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "80ba0baf29881092aef2738ec6ebb1f77fab6cf269456fe9a5aff2baa03a4a72"
+    },
+    {
+      "path": "C:\\Users\\Ian\\cosmos2\\output\\native-working-maps-20261126a\\1-failure.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "029b89444aebcc89e99ff0fc80a059667dfe8da160fcd649dd088c42b78e1c1a"
+    }
+  ],
+  "actions": [
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#experiment",
+      "x": 321,
+      "y": 62
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#load",
+      "x": 244,
+      "y": 770
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#atlas",
+      "x": 240,
+      "y": 62
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#ui-scale-choice",
+      "x": 1240,
+      "y": 849
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"1\"][aria-disabled=\"false\"]",
+      "x": 1321,
+      "y": 730
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#forces",
+      "x": 435,
+      "y": 62
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "[data-scenario=\"timelike-orbits\"]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "[data-scenario=\"timelike-orbits\"]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "[data-scenario=\"timelike-orbits\"]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[data-scenario=\"timelike-orbits\"]",
+      "x": 164,
+      "y": 804
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#parameters [name=radial_cycles]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#parameters [name=radial_cycles]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#parameters [name=radial_cycles]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#parameters [name=radial_cycles]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#parameters [name=radial_cycles]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#parameters [name=radial_cycles]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#parameters [name=radial_cycles]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#parameters [name=radial_cycles]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#parameters [name=radial_cycles]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#parameters [name=radial_cycles]",
+      "x": 164,
+      "y": 788
+    },
+    {
+      "input": "Windows keyboard",
+      "key": 65,
+      "ctrl": true,
+      "alt": false,
+      "scancode": 30,
+      "extended": false
+    },
+    {
+      "input": "Windows keyboard",
+      "action": "type",
+      "characters": 1
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#calculate"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#calculate",
+      "x": 164,
+      "y": 776
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#timelike-view-choice",
+      "x": 531,
+      "y": 203
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"maps\"][aria-disabled=\"false\"]",
+      "x": 550,
+      "y": 330
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#orbit-map-index",
+      "x": 687,
+      "y": 304
+    },
+    {
+      "input": "Windows keyboard",
+      "key": 65,
+      "ctrl": true,
+      "alt": false,
+      "scancode": 30,
+      "extended": false
+    },
+    {
+      "input": "Windows keyboard",
+      "action": "type",
+      "characters": 2
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#orbit-map-measure",
+      "x": 819,
+      "y": 304
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#orbit-map-quantity-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#orbit-map-quantity-choice",
+      "x": 508,
+      "y": 136
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"curvature\"][aria-disabled=\"false\"]",
+      "x": 508,
+      "y": 242
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#science-view",
+      "x": 884,
+      "y": 494
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "visible curvature probe",
+      "x": 900,
+      "y": 354
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#orbit-map-quantity-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#orbit-map-quantity-choice",
+      "x": 508,
+      "y": 136
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"radial\"][aria-disabled=\"false\"]",
+      "x": 508,
+      "y": 318
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#orbit-map-index",
+      "x": 930,
+      "y": 136
+    },
+    {
+      "input": "Windows keyboard",
+      "key": 65,
+      "ctrl": true,
+      "alt": false,
+      "scancode": 30,
+      "extended": false
+    },
+    {
+      "input": "Windows keyboard",
+      "action": "type",
+      "characters": 1
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#orbit-map-measure",
+      "x": 1062,
+      "y": 136
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#orbit-map-sampling-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#orbit-map-sampling-choice",
+      "x": 758,
+      "y": 136
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"grid\"][aria-disabled=\"false\"]",
+      "x": 758,
+      "y": 234
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#orbit-map-quantity-choice",
+      "x": 508,
+      "y": 136
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"metric\"][aria-disabled=\"false\"]",
+      "x": 508,
+      "y": 365
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#orbit-map-index",
+      "x": 930,
+      "y": 136
+    },
+    {
+      "input": "Windows keyboard",
+      "key": 65,
+      "ctrl": true,
+      "alt": false,
+      "scancode": 30,
+      "extended": false
+    },
+    {
+      "input": "Windows keyboard",
+      "action": "type",
+      "characters": 2
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#orbit-map-measure",
+      "x": 1062,
+      "y": 136
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#orbit-map-quantity-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#orbit-map-quantity-choice",
+      "x": 508,
+      "y": 136
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"difference\"][aria-disabled=\"false\"]",
+      "x": 508,
+      "y": 280
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#time-index"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#time-index"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#time-index",
+      "x": 817,
+      "y": 779
+    },
+    {
+      "input": "Windows keyboard",
+      "key": 37,
+      "ctrl": false,
+      "alt": false,
+      "scancode": 75,
+      "extended": true
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#orbit-map-index"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#orbit-map-index"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#orbit-map-index",
+      "x": 687,
+      "y": 136
+    },
+    {
+      "input": "Windows keyboard",
+      "key": 65,
+      "ctrl": true,
+      "alt": false,
+      "scancode": 30,
+      "extended": false
+    },
+    {
+      "input": "Windows keyboard",
+      "action": "type",
+      "characters": 2
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#orbit-map-measure",
+      "x": 819,
+      "y": 136
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#science-view",
+      "x": 884,
+      "y": 390
+    },
+    {
+      "input": "Windows mouse",
+      "action": "drag",
+      "target": "#science-view",
+      "dx": 55,
+      "dy": 22
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "target": "#science-view",
+      "delta": 360
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#orbit-map-restore-view"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#orbit-map-restore-view",
+      "x": 943,
+      "y": 158
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "[data-force=gravity][data-control=visible]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "[data-force=gravity][data-control=visible]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "[data-force=gravity][data-control=visible]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[data-force=gravity][data-control=visible]",
+      "x": 224,
+      "y": 175
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[data-force=gravity][data-control=visible]",
+      "x": 224,
+      "y": 175
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[data-force=gravity][data-control=acting]",
+      "x": 50,
+      "y": 175
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[data-force=gravity][data-control=acting]",
+      "x": 50,
+      "y": 175
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#parameters [name=radial_cycles]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#parameters [name=radial_cycles]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#parameters [name=radial_cycles]",
+      "x": 164,
+      "y": 788
+    },
+    {
+      "input": "Windows keyboard",
+      "key": 65,
+      "ctrl": true,
+      "alt": false,
+      "scancode": 30,
+      "extended": false
+    },
+    {
+      "input": "Windows keyboard",
+      "action": "type",
+      "characters": 3
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#calculate"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#calculate",
+      "x": 164,
+      "y": 776
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#restore-result-conditions"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#restore-result-conditions"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#restore-result-conditions",
+      "x": 478,
+      "y": 159
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#choice-19-choice",
+      "x": 93,
+      "y": 517
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"circular\"][aria-disabled=\"false\"]",
+      "x": 136,
+      "y": 604
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#calculate",
+      "x": 164,
+      "y": 703
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#orbit-map-quantity-choice",
+      "x": 508,
+      "y": 304
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"clock\"][aria-disabled=\"false\"]",
+      "x": 508,
+      "y": 364
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#orbit-map-index",
+      "x": 687,
+      "y": 304
+    },
+    {
+      "input": "Windows keyboard",
+      "key": 65,
+      "ctrl": true,
+      "alt": false,
+      "scancode": 30,
+      "extended": false
+    },
+    {
+      "input": "Windows keyboard",
+      "action": "type",
+      "characters": 1
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#orbit-map-measure",
+      "x": 819,
+      "y": 304
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#save-forces",
+      "x": 70,
+      "y": 772
+    }
+  ],
+  "javascript_errors": [],
+  "session": {
+    "app": 16604,
+    "server": 19696,
+    "launcher": 26156,
+    "runtime": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream",
+    "runtimeVariant": "is4-stream",
+    "runtimeSelectionReason": "Local-working-product-0.30.0-functional-review",
+    "serverScript": "C:\\Users\\Ian\\cosmos2\\output\\original-flow-hotfix-product0.30.0\\app\\server.py",
+    "storage": "C:\\Users\\Ian\\cosmos2\\output\\original-flow-hotfix-product0.30.0\\gravity-sessions",
+    "started": "2026-11-27T00:16:53Z",
+    "launcher_script": "C:\\Users\\Ian\\cosmos2\\scripts\\launch-working-cosmos2-v5.py",
+    "localWorkingProduct": true,
+    "localProductVersion": "0.30.0",
+    "is6ExpandedJourneyCandidate": true,
+    "is6LayersCandidate": true,
+    "is6SpatialImportCandidate": true,
+    "is6LayerImportCandidate": true,
+    "is6PlanetNavigationCandidate": true,
+    "is6PrincipalMoonsCandidate": true,
+    "is6Dynamics16Candidate": true,
+    "promoted": false,
+    "offline": false,
+    "coldCache": false,
+    "cache": null
+  },
+  "source_sha256": {
+    "output/original-flow-hotfix-product0.30.0/app/artifacts.py": "6e2afbc58f7102b6c23af44503e5db6a53c655fca81eb8f9bcc8d4dabc525328",
+    "output/original-flow-hotfix-product0.30.0/app/atlas.py": "218fac6e9aad5aa71bf589ea86b8ef6af91fb1e8d56af0402972cada2d60f1c2",
+    "output/original-flow-hotfix-product0.30.0/app/atlas_import.py": "5cd4e78d7976b292ceb0ed637d7a255687abb16e7d907313e11c9e42c719b6cf",
+    "output/original-flow-hotfix-product0.30.0/app/atlas_properties.py": "c7748a866e5be67326e776a8b0805cb8b80fc1fff8b8566f7b095bb97963a900",
+    "output/original-flow-hotfix-product0.30.0/app/binary_gravity.py": "cf5a4c3f29141fb64fc1c20ad1e53375ea465765c9f403e600adae6bbcd41936",
+    "output/original-flow-hotfix-product0.30.0/app/body_attributes.py": "134a810a50c6e780d71c7129b33284971edc38dd29e9b857c2256030bc5d5649",
+    "output/original-flow-hotfix-product0.30.0/app/body_field_geometry.py": "17a257fe18708f640e3f79e43dac6d78c498dd2844a4633757498ebabfe1afc4",
+    "output/original-flow-hotfix-product0.30.0/app/body_field_layer.py": "a56118896a743d904312f8bfe466bdc98c19675694e3a17ef7a07ee0df8de3a2",
+    "output/original-flow-hotfix-product0.30.0/app/body_field_lines.py": "ddd0e266f6cc96a4cba64db773a3b801ed5e8ca8cd9b07b88efd92088c93f8f3",
+    "output/original-flow-hotfix-product0.30.0/app/body_field_maps.py": "8988d3c437b88c2a6c0db5210dd8710c5ccc7e35b8e2be9b693fe57216e8630f",
+    "output/original-flow-hotfix-product0.30.0/app/body_field_map_geometry.py": "cfa807924eed8c8a06e1ee25f8eb8a759ce37b900bffe7e7a3f58fc619c560bd",
+    "output/original-flow-hotfix-product0.30.0/app/body_field_map_layer.py": "17640635bf80047d537df0be650871d463b5802fb4818a3020210aadcfb7b154",
+    "output/original-flow-hotfix-product0.30.0/app/body_field_points.py": "d054c5c72ef76cabe5cacfc6b78cb67f5b51387a60e2152ee3107127fbe8f169",
+    "output/original-flow-hotfix-product0.30.0/app/body_field_scene.py": "2beab5db013726069fb5228baa7d3be6d28d151f30211736972f2b8118a2f805",
+    "output/original-flow-hotfix-product0.30.0/app/body_field_view.py": "274a3916769331b4518c0aa543acc00fe5f0531b380e76473fbfc101ebdd6933",
+    "output/original-flow-hotfix-product0.30.0/app/body_registry.py": "e763b3340338d94d5c1288e49951ed8f0b64c8fb50c95494093ca98afadb014d",
+    "output/original-flow-hotfix-product0.30.0/app/branch_store.py": "e631e29d9e52ca8188d0f313f2e80819c8aa45f1afe84e42a62557edcbf663e4",
+    "output/original-flow-hotfix-product0.30.0/app/cloud_bridge.py": "cfa4b8b7bda7ad44bdb8ed27b024a4a52a3c7bf8381a23f98f5a83a695a7ef9c",
+    "output/original-flow-hotfix-product0.30.0/app/cloud_driver.py": "7037243e6bd7aec4bbedce9db83875b7848177d328e4553720d6f370ca03caeb",
+    "output/original-flow-hotfix-product0.30.0/app/cloud_scene.py": "f372b7542e05ca19500482401f98b5cb0f566203994482400eb451acd0235b3f",
+    "output/original-flow-hotfix-product0.30.0/app/cloud_transport.py": "ba7220a28fbcc818e717c69ca819e78767bec143a8047f56fee0b5a91008e690",
+    "output/original-flow-hotfix-product0.30.0/app/cno.py": "1ffe541ea8b182154dad3359960d2e5ad80c8a9b40477fb6061659759a4f56b7",
+    "output/original-flow-hotfix-product0.30.0/app/constants.json": "642b0cf9f09d72408b7bfc2e0a256b681a85ba0afc4ff251555f0d31facec0da",
+    "output/original-flow-hotfix-product0.30.0/app/decays.py": "cfaad568c3f8493f6ec9a8da3fa69ab83c1188f278939fd30701c9457f550c21",
+    "output/original-flow-hotfix-product0.30.0/app/dipole.py": "df2149713070beb150d3da755e2118efd2238b84fee097d157e124f3bac0b231",
+    "output/original-flow-hotfix-product0.30.0/app/dynamics16_runtime.py": "e3d8738bcf00424bbad29b48840145f88f890897ee2a8e76a421476fb2554d90",
+    "output/original-flow-hotfix-product0.30.0/app/earth_magnetism.py": "589de1989dcced277cb00c6b5e55c2e4e15640d95afa5892b17aee158b7b8e00",
+    "output/original-flow-hotfix-product0.30.0/app/equilibrium_tide.py": "7da769b50190de5e15540b46fa1fde79d9a74bfc6295f32e598635c826940c06",
+    "output/original-flow-hotfix-product0.30.0/app/field_geometry.py": "b737be0e9adaa6548c7fca45dd81305450cc6132d6a7ae89ddd5131075f97b55",
+    "output/original-flow-hotfix-product0.30.0/app/field_layers.py": "379934e9829aeb7c07e55142fc4643a8c976f7b108b01e932ad58dce5c147349",
+    "output/original-flow-hotfix-product0.30.0/app/field_scene.py": "f055b600cd015733e72414692902f171dcd275343923f6b361eb0d0659afac27",
+    "output/original-flow-hotfix-product0.30.0/app/field_sections.py": "c6bef4db13430b7fb1493c6ea81817a15f80dde843b946625d6a084e44f4bc7e",
+    "output/original-flow-hotfix-product0.30.0/app/forces.py": "0d53ed4495b246935279833c7097ad0fbc2e7d1ac525b5a7f11c00f4c3aa7602",
+    "output/original-flow-hotfix-product0.30.0/app/fusion.py": "c44fcae2f1ee24dcc2b7c762898c5832df70986df655e5abd1165eb46df5070d",
+    "output/original-flow-hotfix-product0.30.0/app/geomagnetism.py": "e4434255ffa4977a72ed48ff806907108b590316f67e23a19931d1e383a049e2",
+    "output/original-flow-hotfix-product0.30.0/app/gravity_experiments.py": "2e5278662bfc06d7ddfeb2a90e17ca8b5d1018ef21420283b6dd5bafa3754474",
+    "output/original-flow-hotfix-product0.30.0/app/gravity_field.py": "308e4222043753fe06876e8bef5118dd3e0621bd081c2ce28800e4f02112f9a5",
+    "output/original-flow-hotfix-product0.30.0/app/gravity_harmonics.py": "40b2633b62662b8631d954c0913c8baf47c98a569df90c12b52790ecf37a61ae",
+    "output/original-flow-hotfix-product0.30.0/app/gravity_instruments.py": "49bff9506c4e049baf91687ebb7c0ec81f2f8abea58afb17575e0ecf6eb169b7",
+    "output/original-flow-hotfix-product0.30.0/app/import_dispatch.py": "16a9e09ab1ee63faec8033064be6bbea9af7859fc8e145b32f505d1b43c6cdd3",
+    "output/original-flow-hotfix-product0.30.0/app/instrument_history.py": "a4f6cf14311de61215449cea918419ff85b20e687efa051bf6cc125a796660a3",
+    "output/original-flow-hotfix-product0.30.0/app/instrument_scene.py": "3f5450ba5c78987c8f0d504e437e46a0c15ac36c1d8967fc988e53b4d130638b",
+    "output/original-flow-hotfix-product0.30.0/app/is4_body_snapshot.py": "43338578a784579b19cc032888ac8fb516322b5bebf0fd9c4346e2375ee1e1d0",
+    "output/original-flow-hotfix-product0.30.0/app/is4_client.py": "4dba32d86ffa0d98e1576d756c7b58b8bda7edc0e0ee6bd1f42b2b0540b0b24f",
+    "output/original-flow-hotfix-product0.30.0/app/is4_domains.py": "aee58f0313741fec29b65d55d2bead0343976e20e4aef27bc5eaf93ca46751f0",
+    "output/original-flow-hotfix-product0.30.0/app/is4_experiment.py": "5905195365284b5f83294b5c7e416870cc852f3b33585deb6dcaf13f5291ffd5",
+    "output/original-flow-hotfix-product0.30.0/app/is4_laboratory.py": "659789a013cc08b412de67f2b9afa065924567dcf51cc2a1d03bbf8f377edc2d",
+    "output/original-flow-hotfix-product0.30.0/app/is4_particles.py": "0eebc49fae538ac9211024ba554fe33ab8ccf4eaa7850eb771345b07d663e56b",
+    "output/original-flow-hotfix-product0.30.0/app/is4_particle_scene.py": "912df8d5265079c4bb997af27b36849ca54aa63fe5047f2ecbea6ae53f68dd3a",
+    "output/original-flow-hotfix-product0.30.0/app/is4_product_store.py": "82885d6e7e211ea3342a6b738ed54d9badeb5382d786a2dcc52c5b4dd07429c6",
+    "output/original-flow-hotfix-product0.30.0/app/is4_stream_scene.py": "123ed9308fe42fbef7790004976d5be86df3ebceff22bf6b5258ab3a9c5dc712",
+    "output/original-flow-hotfix-product0.30.0/app/is4_trajectory_transport.py": "913c18d2bf2c84d998803fb078853fc385f6e5da009759076788981a33d39b72",
+    "output/original-flow-hotfix-product0.30.0/app/is4_values.py": "3f0c824510506a0a4e23e3b85cbda9aa5d642b67b7f13058faef623890bd155c",
+    "output/original-flow-hotfix-product0.30.0/app/is4_wind_diagnostics.py": "a1de7ae2b0ea389f59728799e7134c6759087b3dba802ec7630fc800beae7e1f",
+    "output/original-flow-hotfix-product0.30.0/app/is4_wind_field.py": "187a5946ef60e41e2b31de28464c43c6eb5e6327e15e37019316cb367d14b2d1",
+    "output/original-flow-hotfix-product0.30.0/app/is4_wind_reading.py": "e6854954aafe280b109689b7174e6bed20ba4a2cc7ef61bd8c9ae879e9d57628",
+    "output/original-flow-hotfix-product0.30.0/app/is4_wind_snapshot.py": "5e34940f911212757cf55e91ea5200e1be2d44150dbabd7fb03a28573ffb30ae",
+    "output/original-flow-hotfix-product0.30.0/app/is4_worker.py": "966d66d2a0b52e05790f521f653d3ec65b8a48c8ed763ed723cb092da5bcf51a",
+    "output/original-flow-hotfix-product0.30.0/app/is5_artifact.py": "85713e1ed1249af3a1577987e34734409cdee4b2c637564d307b13e202b1588e",
+    "output/original-flow-hotfix-product0.30.0/app/is5_client.py": "0b0a90356a31ab298862a11e31aad127b35a2fff11802a1c553c8ceac4f070cd",
+    "output/original-flow-hotfix-product0.30.0/app/is5_cno2_artifact.py": "61f66deddf6140e27bcc94993acd002ecb8773adf0512f4b5d81b27f9e2be0c7",
+    "output/original-flow-hotfix-product0.30.0/app/is5_cno2_client.py": "10843570c3d7a368e50bf6b1e017b2270bd375f89e72b85e4dc00aff7e5856e8",
+    "output/original-flow-hotfix-product0.30.0/app/is5_cno2_worker.py": "dbbc2a94119073742af707d8c3d5a323fd2f15e3d56247a8f61e27b31b743a7c",
+    "output/original-flow-hotfix-product0.30.0/app/is5_compression_artifact.py": "3950d2dbdf2f257af30f9c31447cedd800ba9061b209c19d62226727a419b517",
+    "output/original-flow-hotfix-product0.30.0/app/is5_compression_calculate.py": "bd0744851892fcec7d8c168111c29a1a8329d64d97ea6b53d1329805e17199ad",
+    "output/original-flow-hotfix-product0.30.0/app/is5_compression_client.py": "1c3776a824a64e68891cec758eb062fb25755f1ab65178cc9dfbcdc1cdd3a2e6",
+    "output/original-flow-hotfix-product0.30.0/app/is5_compression_process.py": "7cf90c82a75459e5383c45163932aea4d83213a572c8a79be3830eb4e8bbabb8",
+    "output/original-flow-hotfix-product0.30.0/app/is5_compression_worker.py": "d55fbf0e489284d974f6c944c7d2ea7e627e3058e8f61b78b2baef9cfabc548e",
+    "output/original-flow-hotfix-product0.30.0/app/is5_core.py": "d0f2e96496f902c3b9ccbfb859fecab77f41d9a9e74897dabccfafd9aa01dd29",
+    "output/original-flow-hotfix-product0.30.0/app/is5_coulomb_artifact.py": "ca921a0b2434143b67b3eccea82a864360a457d62362f04e3a5723a9b443cc5b",
+    "output/original-flow-hotfix-product0.30.0/app/is5_coulomb_calculate.py": "5c39b3c95c7a6cdd458e778092bb361a901f4a251e21f5fcb5fd4355186b2114",
+    "output/original-flow-hotfix-product0.30.0/app/is5_coulomb_client.py": "5761b775c5eb75e71cad3f5ec59d8ba0566ee7dc967fd4fb6b2e47f696914490",
+    "output/original-flow-hotfix-product0.30.0/app/is5_coulomb_process.py": "7cf90c82a75459e5383c45163932aea4d83213a572c8a79be3830eb4e8bbabb8",
+    "output/original-flow-hotfix-product0.30.0/app/is5_coulomb_worker.py": "6ee49110f005f4602d76d85b10da2e27696786190f4755b963b3854f2cc18f3e",
+    "output/original-flow-hotfix-product0.30.0/app/is5_laboratory.py": "be542ea69943e28f899aba8edee7d5443115823e939cbffca7f42aeb7318b5a2",
+    "output/original-flow-hotfix-product0.30.0/app/is5_pp2_artifact.py": "7ff6af08f000abda872ae005571a787794c15aec74d98a536deaf6a5888f48a1",
+    "output/original-flow-hotfix-product0.30.0/app/is5_pp2_client.py": "8134a47c22aff5f31ed1298513326142fdd1d6240ff0c49ec87a91999b74485e",
+    "output/original-flow-hotfix-product0.30.0/app/is5_pp2_worker.py": "881f58ca79b6077de2a10af1a490f763e0cc69e19090026d16bfeceac5f2f2bd",
+    "output/original-flow-hotfix-product0.30.0/app/is5_pp3_artifact.py": "4ecafa39037becfa676c6ec9156b8c7ff8e1abc77e04cd14c08113e2a4c857e0",
+    "output/original-flow-hotfix-product0.30.0/app/is5_pp3_client.py": "d60f2b9c6436c3ff5f9001e1b834659d043973000ea284dae04290c7f21789d0",
+    "output/original-flow-hotfix-product0.30.0/app/is5_pp3_worker.py": "b1915a1a2739207d28644d8a91b5eeac6dc207c99cafbbbbe06b2f0a5b930691",
+    "output/original-flow-hotfix-product0.30.0/app/is5_reference_browser.py": "63b77f1713e08e460ab82db3bf755092e874c3c836046351fdb9d67da406b746",
+    "output/original-flow-hotfix-product0.30.0/app/is5_reference_cno.py": "00d409e2b649e41c1f03d66edc6c744b7c2eff9132273b82408e4ca2b83dc41c",
+    "output/original-flow-hotfix-product0.30.0/app/is5_reference_manifest.py": "b11dfef5443e2e43531489dabb61302e55d976310dfe633534494504cb14a035",
+    "output/original-flow-hotfix-product0.30.0/app/is5_reference_pp.py": "9ac515e8c40b3b8bf23b548d7cc585c4b7b2ab2b55c6f25a02a249956921fd84",
+    "output/original-flow-hotfix-product0.30.0/app/is5_solar_source.py": "44114fd4f946a6ac91c62723899be497a1587412232ee30cfc3a0e26abc4ed02",
+    "output/original-flow-hotfix-product0.30.0/app/is5_thermal_artifact.py": "57a084cf52af93d69e9bf487b66c42c9f9432667fe9fc73d637ea90c348d160c",
+    "output/original-flow-hotfix-product0.30.0/app/is5_thermal_client.py": "ef5f36afc6c54a3f57c7fff244ea5d707818fb534ad8b7d5cf98cb02b146273a",
+    "output/original-flow-hotfix-product0.30.0/app/is5_thermal_worker.py": "6b5c138f20c690ffe88012dd1eebf1cfefde5d8b5831b41e351942366e959630",
+    "output/original-flow-hotfix-product0.30.0/app/is5_worker.py": "55bd92c7c45c946f43d89f649db5042c524742189254f3d214d9fffa21fd51ee",
+    "output/original-flow-hotfix-product0.30.0/app/is6_laboratory.py": "696d75341a301fd34a7fd6a54cf5a09e106defe701a54c4de5f9a66fa3420e2d",
+    "output/original-flow-hotfix-product0.30.0/app/is6_layers_checkpoint_v2.py": "8d05595b50b47971c7f953109baf0d8dc9a7016602d9140434c0966f26db25ab",
+    "output/original-flow-hotfix-product0.30.0/app/is6_layers_import_store_v2.py": "4e13e0f4c4e12ddb40cf108797f103f50dc5589a7cf247c10e9ecf0f1e74ccea",
+    "output/original-flow-hotfix-product0.30.0/app/is6_layers_laboratory.py": "6d1ff837e0a45842c290be70bc3069029825de1a3fe25f47e6065e638d460527",
+    "output/original-flow-hotfix-product0.30.0/app/is6_layers_migration.py": "e510751b7a79ccb1e7a73c3e5ef53bfa114dd91d8e128d9f884ca1b29f396a4d",
+    "output/original-flow-hotfix-product0.30.0/app/is6_layers_saved_scene.py": "2f682d1db0349905f391de69efef3d1b9b20cd5621d13b3ed284ab793b8a195a",
+    "output/original-flow-hotfix-product0.30.0/app/is6_layers_scene.py": "dec60d7ac7bd33cd8f4435e5915d6590357f0bcb517c752cfdf39eed0165712a",
+    "output/original-flow-hotfix-product0.30.0/app/is6_layers_store.py": "44cfd158824b5d545e8f1d5ea1823d086119745946a3be69c3f0bf526a9ee631",
+    "output/original-flow-hotfix-product0.30.0/app/is6_layer_contract.py": "f721b43a55a5e4dd2bfedce262bba85ce099573cc039736a62b677cb9b5f1ce2",
+    "output/original-flow-hotfix-product0.30.0/app/is6_planet_catalog.py": "8543d08ed528bdfbe40943ba046bd70235444f74ccd455c503fab8c6505798db",
+    "output/original-flow-hotfix-product0.30.0/app/is6_planet_catalog_v2.py": "9fa3ebef663402dc076daacdbe0249a13e684fe76ad8cf3f98b2842471a38aca",
+    "output/original-flow-hotfix-product0.30.0/app/is6_principal_moons_catalog.py": "de3c37996011f197bd92210bc4ee3a15daf8833ece471043ed00eb6238083c93",
+    "output/original-flow-hotfix-product0.30.0/app/is6_product_scene.py": "9facb179adad2699c198821d3e4f936b4241deb4bcf650d86b73593e528e25e6",
+    "output/original-flow-hotfix-product0.30.0/app/is6_spatial_import.py": "632ec6a3221df0dca3f7c22acabccf0b51209852347156611d7a51ac5b886086",
+    "output/original-flow-hotfix-product0.30.0/app/is6_spatial_import_laboratory.py": "5a68f68a5da56d057cd7632dfce495de67e47b157a2df4bc16121dc54b619dea",
+    "output/original-flow-hotfix-product0.30.0/app/is6_spatial_import_laboratory_v2.py": "372a7bcac785ef3c6d483a9503e11f18551a396dff0090890637bde8fcae097f",
+    "output/original-flow-hotfix-product0.30.0/app/is6_spatial_import_scene.py": "5fd201379a07028ac03b5692e406221aa8996a151fee96fa42bf11876acb20c1",
+    "output/original-flow-hotfix-product0.30.0/app/is6_spatial_import_store.py": "91aa6b9855db546e8fe408d3bdba907d63ff5b5fb9fd0ec3755eb6907170cefe",
+    "output/original-flow-hotfix-product0.30.0/app/is6_spatial_import_store_v2.py": "acf9fc13bab965121bd9c070bb3ec90df32bf6b31c3f2b096415518ba2fe060e",
+    "output/original-flow-hotfix-product0.30.0/app/is6_spatial_import_v2.py": "8fc454ff040c89c16ec9a7be26fa1ee2b1629fa673c4894ce233ae7bb880ac39",
+    "output/original-flow-hotfix-product0.30.0/app/j2_field.py": "3ff1695ff46d0bea49822b4ff88c7ac90e516913b90631273b31ff30f23be9a7",
+    "output/original-flow-hotfix-product0.30.0/app/jrm33-coefficients.json": "71ce7abeaa4d35f261a14de4816699496a8f7ed86ee8c83f043ceb8f46e024b8",
+    "output/original-flow-hotfix-product0.30.0/app/jrm33.py": "5690abf7f7beee6c969805899f4efccd4d596e719371fc9dd7f30293f7548f28",
+    "output/original-flow-hotfix-product0.30.0/app/jupiter_magnetism.py": "19e3928b1ccc2320759ce90ad388e6ba0befe3c2e3a2aaaaacd805d790729f17",
+    "output/original-flow-hotfix-product0.30.0/app/laboratory.py": "886fd556413bd24689e785a768c8ab5efbe621a9f84d80fd155fa59c85fcc711",
+    "output/original-flow-hotfix-product0.30.0/app/material_driver.py": "669cb6d0cf077039163658671763e9d1bb63107eb9e04ab7b48542ce4bf4fdc9",
+    "output/original-flow-hotfix-product0.30.0/app/material_tides.py": "b13380a2a3f6b6d27e990f1e483c5876d3d9334f2f05ccfccd70e3a3039e00bb",
+    "output/original-flow-hotfix-product0.30.0/app/moon_atlas.py": "1d4a93597d2925977656a27d63f43885966cabd81d1678fe02c78d37502884e7",
+    "output/original-flow-hotfix-product0.30.0/app/moon_navigation.py": "810cfd68d5c4c621873e4316d1824a3c2b0213d8270da1f002e4cd8c6e065ae2",
+    "output/original-flow-hotfix-product0.30.0/app/navigation.py": "fefa696249d460e5b966a436eb68bc6007f48a7496d5ee3622b24e402865ae51",
+    "output/original-flow-hotfix-product0.30.0/app/nuclear_energies.py": "5b850fedba33905c6e7ba3ba5b05d40704285eeea00f0db077c30341eeac2d5c",
+    "output/original-flow-hotfix-product0.30.0/app/nuclei.py": "10ad5c228582bb6c59384ec05dd7533584afcdd50d9d316e8f47d322aa94ac3e",
+    "output/original-flow-hotfix-product0.30.0/app/orbital_diagnostics.py": "bd6c9eb744f5bf4f9b537562536169a603a972b67bd24f8f941c902a5e6f5b59",
+    "output/original-flow-hotfix-product0.30.0/app/orbital_instruments.py": "0f2748dc0fcd482100ac4f71ed84ab8b863ef26f36927d654f212e381472d2c5",
+    "output/original-flow-hotfix-product0.30.0/app/orbit_maps.py": "3a5dfa64f5d493b4e512066ae7381ab0b691c1c662f5d4c6f6349b1e0241a224",
+    "output/original-flow-hotfix-product0.30.0/app/orbit_scene.py": "f382a770e4de1a575cf882d281ae7591f10727ff7bb225bf748729ba37d3de9d",
+    "output/original-flow-hotfix-product0.30.0/app/packages.py": "289267c353687f0ba5c6df53dedae90a084264e3669e7d3314784f54ed9e87aa",
+    "output/original-flow-hotfix-product0.30.0/app/physics.py": "486ec751e0691a09ca1f966f4280fd7563c46ec9eafd1ef9037608755180a49c",
+    "output/original-flow-hotfix-product0.30.0/app/planet_atlas.py": "65f764fe663165c8efa84d66edc1c30fd13ce1a759dff6c6f5a1efae1dcb458a",
+    "output/original-flow-hotfix-product0.30.0/app/planet_navigation.py": "00797d36ca7cbda9874692e8d2a1ac08ba80e99922cd91f1e7e55cec7623a899",
+    "output/original-flow-hotfix-product0.30.0/app/planet_scene.json": "988dabae2a6053750eea096a20bd5c4bd99401f1229545e32bad38b5d0c00d1c",
+    "output/original-flow-hotfix-product0.30.0/app/point_lens.py": "66b016e0f49e69be4c9e10613677a48f2bc7517b467b7d7d9fcd73de3380639c",
+    "output/original-flow-hotfix-product0.30.0/app/point_lens_force_adapter.py": "98e70236a849d8fe47bc43cc3c14d914924d94cbf11f5444434cf986cb924f36",
+    "output/original-flow-hotfix-product0.30.0/app/probe_comparison.py": "b499531b9d6414e8115b6081273d49d2911999505c70baf42399bba05e03d6bb",
+    "output/original-flow-hotfix-product0.30.0/app/reference-manifest.json": "5ee84d0068e4a4877cb9a897a032812d541de1c8ec16582e8197307baf39af19",
+    "output/original-flow-hotfix-product0.30.0/app/relativity.py": "50637a4e9c02e2c70341423eb4ec1fcb8dd6bc4cbb719baff6061bcae12373bf",
+    "output/original-flow-hotfix-product0.30.0/app/resonant_angles.py": "6179428f32c2b977c7e791706371724616e13df3c575f59e484eca463a2bc0a0",
+    "output/original-flow-hotfix-product0.30.0/app/science_contracts.py": "2e21dd45ca28d5568ea72729d21e721d1cf36da701fe456dc08f8c9cf0d362d4",
+    "output/original-flow-hotfix-product0.30.0/app/server.py": "7eaabc031d565a943b1afcde42c17950050bc6fc1b0e8eab3694c00e689df03e",
+    "output/original-flow-hotfix-product0.30.0/app/session.py": "f842e6c55d838b4b091d38761101127a2f8b40f2c08f4476fa72af9624ea5f52",
+    "output/original-flow-hotfix-product0.30.0/app/solar_catalog.py": "a60dd2b73dbe9432039d3a618ea92e4bb878ba4c6ed998ca188c4b6e70057f22",
+    "output/original-flow-hotfix-product0.30.0/app/solar_contract.py": "775b0d6c1c952d022a2938909926be8c9b3ae7e189ebc1e8816d2b0816146d62",
+    "output/original-flow-hotfix-product0.30.0/app/solar_import.py": "bf2d50ea9958dcf157f17911c18792602041219b4f6a3cc6451b1ee2879e1348",
+    "output/original-flow-hotfix-product0.30.0/app/solar_tides.py": "a45f143132114f884dbfdeaef4728d6c4201b85ee3f10fa641c45cd5167e925b",
+    "output/original-flow-hotfix-product0.30.0/app/stellar.py": "c5e4ce10987fb6935785cbf0d44967a28df6e5a7d4c3a0d138866f8a51b8f166",
+    "output/original-flow-hotfix-product0.30.0/app/system16_frames.py": "2bd6d6e8545b5e9231c9c7e608ceacd46386ef75ef6b9185a6cd206d835f19d6",
+    "output/original-flow-hotfix-product0.30.0/app/system16_import.py": "5c396785955b0d3500d5c99d99c994c8d3c2ddff1020bd870753f4afdfda4421",
+    "output/original-flow-hotfix-product0.30.0/app/test_cloud.py": "de148003a3cb645faf82524f59dc13ff841f3c9d7099341f3d7a9cd9a1df1826",
+    "output/original-flow-hotfix-product0.30.0/app/timelike_force_adapter.py": "eed1542fc06e4256b73587253c16417ffcf78f18b804df94d08e4e0413ddae54",
+    "output/original-flow-hotfix-product0.30.0/app/timelike_orbits.py": "fb742a77da5ea3c111987a8ebecad3c8a047aa7309a7b1c0e2707856405a8270",
+    "output/original-flow-hotfix-product0.30.0/app/timelike_service.py": "581d705058b2852e7db41455bbfd0544caff1822ada256cb7873d4e12a2cb7da",
+    "output/original-flow-hotfix-product0.30.0/app/worker.py": "e992347907ab68eb981712db379a7a99de1eb3bb67e29af2876c457e511abe66",
+    "output/original-flow-hotfix-product0.30.0/app/references/AAG21.json": "d0df2fb698f3cd1bcded07fd0238d84fb91deee632152d50af9af361d9bf8fad",
+    "output/original-flow-hotfix-product0.30.0/app/references/AGSS09-ideal-EOS-Age1.json": "5ffa4972b0e52fbf56796f710c9d7ed99d19b162eb1db5a2501c54b97c6aa142",
+    "output/original-flow-hotfix-product0.30.0/app/references/AGSS09.json": "27249fde184ba8f5fbbeebfd944be33afbad1beedf77eb648144012c28c2deae",
+    "output/original-flow-hotfix-product0.30.0/app/references/B23-metadata-original.json": "bff47fd4295c07c1da0a255beadd61a049a88aaa6e21b9b5a6ee74212abed15f",
+    "output/original-flow-hotfix-product0.30.0/app/references/C11.json": "1fc77007ac474289021b0262b09d76f6ab2b09c038e95fb025e0fff32d4b97dc",
+    "output/original-flow-hotfix-product0.30.0/app/references/GS98-ideal-EOS-Age1.json": "d692f63e45297828e3e2e35aaab00174a468e1d3fae3792ccc3540d91a3ae0c0",
+    "output/original-flow-hotfix-product0.30.0/app/references/GS98.json": "8b4205361e0420411c81c394bec2a102848910987b5e8cbfc5f129053e9df895",
+    "output/original-flow-hotfix-product0.30.0/app/references/MB22m.json": "31f25f8b9ba3fd66cecaee032acfdb8b05c577647eb54ba815514db5dccdaf4e",
+    "output/original-flow-hotfix-product0.30.0/app/references/MB22p.json": "f827f7f96277f7ed0a50d4d74e15a554571a3d24d8f34ff87ade1f999837efca",
+    "output/original-flow-hotfix-product0.30.0/app/references/README-B23-original.txt": "6a7131a68db7e5753b77b7ddf61b833894a1603130c3734fa029e3a6133d5e4f",
+    "output/original-flow-hotfix-product0.30.0/app/ui/app.js": "4ab22e3e6b831032e9aa6fc136f93df49c5c31dcd6a87cb67375ce27446d5fae",
+    "output/original-flow-hotfix-product0.30.0/app/ui/body-attributes.js": "e2a6d3b2596c43386438a705ff3b177df12f296cffc47c414cfc69e9f0e2e3c0",
+    "output/original-flow-hotfix-product0.30.0/app/ui/body-editor.js": "047a8b8a6593ab70723b66383d2edc09e95f439afec6f1693635789b59933364",
+    "output/original-flow-hotfix-product0.30.0/app/ui/body-field-map.js": "4f3e28018da5e03409b22964f20bdfefad03672b7f7f7b315c625fc1e672c57f",
+    "output/original-flow-hotfix-product0.30.0/app/ui/body-field-vector.js": "6111db1df2e3aeda9707570e84422e91edc8c6903cfa2300eff0c34d5f07ca27",
+    "output/original-flow-hotfix-product0.30.0/app/ui/branches.js": "054286ff6a7b20cf793e14644df8254544d1b56235aadbb251990a9ca28ea997",
+    "output/original-flow-hotfix-product0.30.0/app/ui/content.css": "f9879319e0f7ae78a44591f9ab5ece5a73d624dc8d24d591b92a86c90475681b",
+    "output/original-flow-hotfix-product0.30.0/app/ui/content.html": "0b8e356e83f1d8c70db68d907d11cb300acab6e777a6b545588ebbe3eb7e97c7",
+    "output/original-flow-hotfix-product0.30.0/app/ui/content.js": "e23ce95d39e66b6a32a65b25b1fd2bcf80d302392f42fd0668f842588ef41643",
+    "output/original-flow-hotfix-product0.30.0/app/ui/decays.js": "d9d29e3e2af599a4e636f59cae95d14924ca267c409d9cccd52d4a020209f8d8",
+    "output/original-flow-hotfix-product0.30.0/app/ui/earth-field.js": "ad7994a929eed6870c47a18ddce97350496117795b059172fae065cddd96e06c",
+    "output/original-flow-hotfix-product0.30.0/app/ui/editable-options.css": "0e86da2e7d8ff334f35ad453cd915ccf044f64a9e963379aeeb23084880b11bf",
+    "output/original-flow-hotfix-product0.30.0/app/ui/editable-options.js": "fedbb3cc537dcdbf3ad48aa8b81493af2f9951fa67569c5c0ba4d6096af50a7d",
+    "output/original-flow-hotfix-product0.30.0/app/ui/forces.css": "d45d00f1db78db812311f1a7185c9ed76fddd3d34bda1f20ca581d772a437c2e",
+    "output/original-flow-hotfix-product0.30.0/app/ui/forces.html": "81995909d7df08ef07fb5a04643f5918d4c0d5a580f1a03670eaa192958e3d08",
+    "output/original-flow-hotfix-product0.30.0/app/ui/forces.js": "64d146c70f25570b6d29a599cafb13a8ec22d56cd6455b8c0f85ae48859cc568",
+    "output/original-flow-hotfix-product0.30.0/app/ui/fusion.js": "32ab742c9f90c7b29809122cd47ef01983770aff1108f16ba0d2e2fd26734b1d",
+    "output/original-flow-hotfix-product0.30.0/app/ui/geomagnetism.js": "598bae70fed268ae923b50b55086941403312e8500fd71a22787e951c12ccc9f",
+    "output/original-flow-hotfix-product0.30.0/app/ui/gravity-experiences.js": "6ac356af3e98f95dd6d2d61e5c595ba792c5e8be9fc8585076694d7f36975398",
+    "output/original-flow-hotfix-product0.30.0/app/ui/gravity-fields.js": "8b6b2d2f1a64ec782c557d58164e2f4b159e0895124a95bbd7851ec5c4dac97e",
+    "output/original-flow-hotfix-product0.30.0/app/ui/gravity-harmonics.js": "837e3b4eb2997e9b130155674c90e80cc92fa779e2bd1a426844daccaa0f45cc",
+    "output/original-flow-hotfix-product0.30.0/app/ui/gravity-instruments.js": "0ec9022849bfe78ee2570b17ecc0c105b44d8d4ef9baf5774d167fec686ae7f3",
+    "output/original-flow-hotfix-product0.30.0/app/ui/gravity-probe.js": "2a79aef0f81a0130ff7d4cb7de3d78a15339432e07788456cba3820c95ea0484",
+    "output/original-flow-hotfix-product0.30.0/app/ui/index.html": "ee25faec857370966b4e386ab5970f66035787cfc73c1c121d53b3e69f374df7",
+    "output/original-flow-hotfix-product0.30.0/app/ui/instrument-history.js": "d9368a341afe7b2738f27c2050b3ff177ecef2ca55397ed338e18089f7d9fe9c",
+    "output/original-flow-hotfix-product0.30.0/app/ui/is4-panel.fragment.html": "5402619b772dac20adf19e06ca4422bb28fbfeddd97367a21295369769bee9f9",
+    "output/original-flow-hotfix-product0.30.0/app/ui/is4-particle.css": "a1f832c1a2b7395863846520e08ddfb8e464428c5d1a4e7787a8aaa824b55792",
+    "output/original-flow-hotfix-product0.30.0/app/ui/is4-particle.js": "7adcf6b0b20a28e31e2604f36ba889c4e76ee6b761446234f3027cf360cd4522",
+    "output/original-flow-hotfix-product0.30.0/app/ui/is4-setup.fragment.html": "e05d9e71b578ffb0e3b20ac84c533e2501e995f151c106ba6275b35c89d77b5e",
+    "output/original-flow-hotfix-product0.30.0/app/ui/is4-wind-setup.fragment.html": "99758cde5721a6513f20bba5c0448034ffbef600b21bf7e3907b0762b4bf8ce8",
+    "output/original-flow-hotfix-product0.30.0/app/ui/is5-zone-panel.html": "160c44a738147e5a894dfc91ee066db73fb056c9523f46b7d5f9c68e39bebf95",
+    "output/original-flow-hotfix-product0.30.0/app/ui/is5-zone.css": "97a7a8ee5c1aab3527b622f5bd678a6947baf7c23f526c328e585cb38ca7122b",
+    "output/original-flow-hotfix-product0.30.0/app/ui/is5-zone.js": "46a1f748db43e04a8ef895c06842d66663f83bc30f9e5fbe2c64e3b995e5a1a2",
+    "output/original-flow-hotfix-product0.30.0/app/ui/is6-layers-panel.html": "2088161edcd39d9bcd43e8cf40b1238e7f78e3dca03c252d03f96818a34db602",
+    "output/original-flow-hotfix-product0.30.0/app/ui/is6-layers.css": "cb6f01fa1b9b8b7baf889723132c532329033099d6392e7b723d99d432dfa1b7",
+    "output/original-flow-hotfix-product0.30.0/app/ui/is6-layers.js": "20de4bd52795960fbef010b73b272a81c29808129f5c2781581ec61f39161cad",
+    "output/original-flow-hotfix-product0.30.0/app/ui/is6-spatial-panel.html": "aacfaa5485504a3556512707342a58f77e85f66baf1d1f4ce84f3c41be2d0ce5",
+    "output/original-flow-hotfix-product0.30.0/app/ui/is6-spatial.css": "07937492945de7225e0d593b8ac9bdc21c3da647f9310d76eb6218411fdaceef",
+    "output/original-flow-hotfix-product0.30.0/app/ui/is6-spatial.js": "0fe52918c8461fb161098533e4d4bf1894364e2366b9c8d74cbb8e614454706d",
+    "output/original-flow-hotfix-product0.30.0/app/ui/jupiter-field.js": "a60901311af45084ebdeaa0668ad25af9d419c04a7a40fcf75b87ff35e2b4aee",
+    "output/original-flow-hotfix-product0.30.0/app/ui/material-tides.js": "1b287b9bb54fe50f1764d91463b694be2f9c3a7d5baac85a792a6324abf7c701",
+    "output/original-flow-hotfix-product0.30.0/app/ui/navigation.js": "046a87430936e92f15ea1231324fea809efa4a2b3759ad058f47b6bb48f5666e",
+    "output/original-flow-hotfix-product0.30.0/app/ui/nuclear-energy.css": "0111d41f7aa4069d6b770038e8065af1e322825703bc0625d758a33cd857e7d2",
+    "output/original-flow-hotfix-product0.30.0/app/ui/nuclear-energy.html": "c603e1b97bf70103f4b39aa0ecb1796d2f6d56a596f7e4298f9b139c722c6f93",
+    "output/original-flow-hotfix-product0.30.0/app/ui/nuclear-energy.js": "068d86f6b70875533674026c90f9da030da7475aef6a5f2f43cb3e36bc36e27f",
+    "output/original-flow-hotfix-product0.30.0/app/ui/nuclei.css": "3b79851b22aa981e38354ec4a4ece469fc4dbbee8f338aff5ea040d6b07c2547",
+    "output/original-flow-hotfix-product0.30.0/app/ui/nuclei.html": "2617409c5cc26813508c8ff6fe1c260c0743ac50d7f1a71e119f1d31bf679bee",
+    "output/original-flow-hotfix-product0.30.0/app/ui/nuclei.js": "66f80c499117e28f1bce18612260a1cf5fc690d7598008b63e2002bd99712cdd",
+    "output/original-flow-hotfix-product0.30.0/app/ui/option-controls.css": "5f497f6332c2efcc909393ebe43ef5d9add9f63cbc2e473921f4577a4a72a938",
+    "output/original-flow-hotfix-product0.30.0/app/ui/option-controls.js": "5da97aa96e18f08c01fde7e5754adcf0832aa1dde2b71d5a4eb5bdd0e7e19050",
+    "output/original-flow-hotfix-product0.30.0/app/ui/orbit-editor.js": "43003e3c442d3dc61cd1c5ed19ec151913bbcd6bbee16240cc1a0e98808a6776",
+    "output/original-flow-hotfix-product0.30.0/app/ui/orbit-map-view.css": "1a6c2f77f961d56df647f054b6bfc36f9afcdadab9b5864b817898a7746181cf",
+    "output/original-flow-hotfix-product0.30.0/app/ui/orbit-map-view.js": "1844788a2517b704330d396644f6822d977b98b5d66f8317614182610bd7683c",
+    "output/original-flow-hotfix-product0.30.0/app/ui/orbital-instruments.js": "1c8cd58875423234b0b8e066b217dc90cbe45a81b463a9475344413526a813bc",
+    "output/original-flow-hotfix-product0.30.0/app/ui/planet-catalog.html": "d8b07dfdba7961b129650589a4b629c1d7d59d0572bbcaa5f0ac53770bfda48b",
+    "output/original-flow-hotfix-product0.30.0/app/ui/planet-catalog.js": "70aabedd3729a98f4b705780e4a4d5da2d684afed52cd62303c47c05c83772e3",
+    "output/original-flow-hotfix-product0.30.0/app/ui/planet-definitions.js": "e366e8b380bd29692dacf621377bee8d88218348e00c1368315530114ccc5c35",
+    "output/original-flow-hotfix-product0.30.0/app/ui/point-lens-view.js": "791220819076d4a5557c6ce9b149f69e9f8ee80127f023234e7851c418fc576f",
+    "output/original-flow-hotfix-product0.30.0/app/ui/reference-panels.js": "4dd6c3337b0d7d37b6bcb284db59a6a33bb1cd22d6c81fa45c7b4b4d1d0d3c91",
+    "output/original-flow-hotfix-product0.30.0/app/ui/solar-tide.js": "a47ab6a75f64a382ad711939cf3c8c70166dc9a56dec4f66e79b74fe86c98e03",
+    "output/original-flow-hotfix-product0.30.0/app/ui/solar.js": "0990ee5dc0d4f3624576702fbae34e7d60d7d6b15b90c1ff17548b57bc527831",
+    "output/original-flow-hotfix-product0.30.0/app/ui/stellar-reference-panel.html": "03e5cd370255d795157314f1774257f4c253be1bc2ff2d3736a2e0c922daaac2",
+    "output/original-flow-hotfix-product0.30.0/app/ui/stellar-reference.css": "846af8965445a164fa2bbb5e6ebb898a6733634d0f3e6c51a21747dc77267563",
+    "output/original-flow-hotfix-product0.30.0/app/ui/stellar-reference.js": "899fdfcc099889bd005da0aa388210d2a516b5b70a16e9e27174430cb4a11a5e",
+    "output/original-flow-hotfix-product0.30.0/app/ui/style.css": "d6e31cde789bcc781e241ed95d02c2a15556d5e4e23d01756445e0ce7ba0281e",
+    "output/original-flow-hotfix-product0.30.0/app/ui/test-cloud.js": "1f3611ac8304d49351d975316f90a627530de849ef3f2cab9aef4a0873655740",
+    "output/original-flow-hotfix-product0.30.0/app/ui/timelike-view.js": "79de95358354429ac81ba545aa634a09eb57780613498cfd3d9117ed23b7eece",
+    "output/original-flow-hotfix-product0.30.0/data/science/ame2020-mass-original.txt": "e8599c6d7f724fac91934e59f1b9de8fb8f63e820f4b39456b790665ed2a3307",
+    "output/original-flow-hotfix-product0.30.0/data/science/canonical-units.json": "27ab7a2bd37a7394e07a1249d5aec4ef6b501f40f985238d4d2cb3f118a5f648",
+    "output/original-flow-hotfix-product0.30.0/data/science/cno1-c12pg-reaclib.txt": "1b8653d0404b230dddb913aefbe07a7745912e1d27b91891b36b430939b43cf3",
+    "output/original-flow-hotfix-product0.30.0/data/science/cno1-c13pg-reaclib.txt": "91f2274b622f134ab03e879b390e295f5c1d4388093d0b168c3d549e70565011",
+    "output/original-flow-hotfix-product0.30.0/data/science/cno1-n13beta-reaclib.txt": "297ccb6ee49a60eb66589f40371baa80b00cd9ff77e5e64bc363c5f3af03b024",
+    "output/original-flow-hotfix-product0.30.0/data/science/cno1-n14pg-reaclib.txt": "7517209a1f423a8aad9f8082a6754e12c162b49373f21388aa60b499eb8a7e37",
+    "output/original-flow-hotfix-product0.30.0/data/science/cno1-n15pa-reaclib.txt": "bc5e0dc2fe22dccb86a5bf89dd1564361bf734c532fe04d823f6309a5f51adc2",
+    "output/original-flow-hotfix-product0.30.0/data/science/cno1-o15beta-reaclib.txt": "422675859e49a881aac9ab576cd8509b45ec591279dd14ed962d833feb4cefa4",
+    "output/original-flow-hotfix-product0.30.0/data/science/cno1.json": "9f1128b084328fd11161a9b7a5fc8ae52bd2eddb56bd6eff0c7d8da78d103f11",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-13n-bp.csv": "eed3d83f7f73fe1d89be5abcf6588474b93efcc0a49602324b249be4c7b26ba7",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-13n-gs.csv": "e2449f0cf8757820576173a537592b7e631841439bca367c8891823cf064fc83",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-14c-bm.csv": "42c4762c2e72d71670288977cc455d4e012d061d6207ef4c5fd8d4e6de29566c",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-14c-gs.csv": "7617f37b60752706b594cf31668ad85cdc53b317c8e345a89edd7d337267c20b",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-15o-bp.csv": "ec962bb1bfb43ba5d9f8b310e5b9c92ecc98943cb9bc0526e6b77e9908dbef4d",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-15o-gs.csv": "7afe42680c3b9d0817863f33ba4009647632c81fa9536bea50796d475b622348",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-18f-bp.csv": "2bcdf804d0b58a0102f1b3b678e95834528e84decc765d8070e92455231d6bd7",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-18f-gs.csv": "923ec92ca9d04fc5898c9d66fee0028406eb726aa9d1cdeeb46152786420544e",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-1n-bm.csv": "6071dce80497b3f908e1919085946df1577697c540329b7640beb6bc65272b9d",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-1n-gs.csv": "6e1d57b8752e70bd3cc99d1487e2dad98fcfc028fb151211a2c0740b26ae7a10",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-22na-bp.csv": "3040e179ec61a4c9cb633821ca570416b258dc73bea1e0a71406e00d1e5f067f",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-22na-gs.csv": "ef43610b52ef1a449eac38c014ae80c6b058422c1e20ef9165b99e19b324556d",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-3h-bm.csv": "aad02af2043cd2df96c1a7fbb6401e4f62f57c742306756d66b6eec4c2752e62",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-3h-gs.csv": "c76d03f95f46375331f5db8b04c8260459e1945f4b3f9ec4c66eb7ffdec8549c",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-7be-bp.csv": "e3f2a20317c7537427b0b62a3d2429aeb21e03af58564153cd2e912c87061f64",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-7be-gs.csv": "a655b45f4251ce358549ca6482e75edae6f00b848661bf3d6efbdfca8e4a5eea",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-90sr-bm.csv": "91e265fd8d43cc4f82df5e6d2b0f2a69ff704b8846d7d996c8288bb5f93d6d09",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-90sr-gs.csv": "9c8b75275d7ecfed0b91c34cb96425e4f33c6a33bb238ba8c6bec9fb7e605490",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-90y-bm.csv": "31afd13eaaf02329f9e541cfe22a09ddfc495ea54f4778d67d7f280c1134e017",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-90y-gs.csv": "27a773eaa900107b175d8e7c352f0289e23de47a6a0050add915cb7117584fda",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays-nubase-original.txt": "1585a5eea86c5e17e90307c7e6e786d060049c4039e392a261ff6db977df9859",
+    "output/original-flow-hotfix-product0.30.0/data/science/decays.json": "bc482a4f24effed8d97b253f3e985a93e25a8298f941b9146ff4bc2d71dcceeb",
+    "output/original-flow-hotfix-product0.30.0/data/science/dt-reaclib.txt": "d0dbc02a2f455b43596c797fa713d0f5165b043e1d0c89e598b359e8450afad8",
+    "output/original-flow-hotfix-product0.30.0/data/science/fusion-c12alpha-reaclib.txt": "6b1b37047cd65ba4c5aff075c08d1e3a356034ab99314efd8247548e616a0715",
+    "output/original-flow-hotfix-product0.30.0/data/science/fusion-ddn-reaclib.txt": "87c3d546358065ebfcce055fd497a9d9aa92d5b965e8f9cbc0305fa3cdfdd69f",
+    "output/original-flow-hotfix-product0.30.0/data/science/fusion-ddp-reaclib.txt": "71142119dc6aa04d425882071aee82d5ab1015c2f0eaf567bf0c5162f79b4d39",
+    "output/original-flow-hotfix-product0.30.0/data/science/fusion-dp-reaclib.txt": "de8914f7c69bc8f497218f4ec10d3994f37e4bfa4b64eb711e57820e52d45d69",
+    "output/original-flow-hotfix-product0.30.0/data/science/fusion-dt-reaclib.txt": "d0dbc02a2f455b43596c797fa713d0f5165b043e1d0c89e598b359e8450afad8",
+    "output/original-flow-hotfix-product0.30.0/data/science/fusion-he3he3-reaclib.txt": "5ad0b4435fb8602aa5c97e756e788b5d63032368dbfe8d5ba1e2d5ac6d634100",
+    "output/original-flow-hotfix-product0.30.0/data/science/fusion-li7p-reaclib.txt": "2ecb11b32cb486b0590a1b6aa974ac16f1736335bcfd9913f6b78d6348d10894",
+    "output/original-flow-hotfix-product0.30.0/data/science/fusion.json": "ba5cc7c4b046a5c8daed014af25b1bf30dc07ba854004ec5150b582f0f7005fb",
+    "output/original-flow-hotfix-product0.30.0/data/science/gravity-experiments.json": "98ddf2234b0b4b7703accdf264dde60bd95b43c1240557419cd38688e7c5dafd",
+    "output/original-flow-hotfix-product0.30.0/data/science/igrf14coeffs.txt": "8f8d88403028fc4ee92c4f38d97b46e0a87e2cfc496045b43c9e26c1d6b0903c",
+    "output/original-flow-hotfix-product0.30.0/data/science/nuclear.json": "521e474ba45ac50d62bfbeb1f2eec48868e1dea461e05c2d3e9972d4299864d5",
+    "output/original-flow-hotfix-product0.30.0/data/science/pp1-dp-reaclib.txt": "de8914f7c69bc8f497218f4ec10d3994f37e4bfa4b64eb711e57820e52d45d69",
+    "output/original-flow-hotfix-product0.30.0/data/science/pp1-he3he3-reaclib.txt": "5ad0b4435fb8602aa5c97e756e788b5d63032368dbfe8d5ba1e2d5ac6d634100",
+    "output/original-flow-hotfix-product0.30.0/data/science/pp1-pp-reaclib.txt": "a2798d4cece8678eaf19ec464678e0d993f057b3c531c38c3656df133af21628",
+    "output/original-flow-hotfix-product0.30.0/data/science/pp1.json": "15ac0b52a6af9cd2fcc7254336e8f0f7a8d8c3ae5ebcca5dc811bf4e406b83b0",
+    "output/original-flow-hotfix-product0.30.0/data/textures/earth.jpg": "a9f0088972dee0254610af851c4d6838ca3f2cf79176987e0a5713e2c15ec042",
+    "scripts/verify-native-working-maps-v1.py": "97d21eb23fd8d7f9742684fba75409b88352b22bbc8f907fc7dd7d0418e6f0a4",
+    "scripts/ordinary_option_input_v3.py": "73751efcdd47eb4a36cc1110a39a6fb2626277086f0dd8fe0dfb74f2936e2858",
+    "scripts/ordinary_native_input_v9.py": "1875847942957a7aca1e30f95500875b29234211107e8b45fc27219da06110b1",
+    "scripts/cef_page_v2.py": "6e6899c8d557ca9b444aeebfd454a5a9ed43eb9b7abc371a871ddd1f94f41cbe",
+    "C2-14-MAPAS-NATIVO-CONTRATO-20261126.md": "f616a49d006d3f9517767235bbfbf086b285790c30076acb377d62831fbe78f8"
+  },
+  "protected_sha256": {
+    "output/original-flow-hotfix-product0.29.0/build-manifest.json": "d3aa7aa71f7f9a09fc0f4e6ad9b5650f7e3889e7640615bf873e9f4e39c23874",
+    "output/original-flow-hotfix-product0.29.0/gravity-sessions/27fbb4cfea5d495cb86e3fbf16215fcc.bin": "1d0c7ec8537c5bc52095833ee00602253560e9f78ca12585098aafffa2a6c562",
+    "output/original-flow-hotfix-product0.29.0/gravity-sessions/4dabc5f3f2134eb394eb85da16aef32e.bin": "067aae1b6bf6f16504ce801b65528e088611734239dcd61c754009e5709550b9",
+    "output/original-flow-hotfix-product0.29.0/gravity-sessions/b83b87307c454796ada009668416ba59.bin": "f2678a9729a13aa6ba4c2bd254232f6f65a873345333871c04fc80f9344af41c",
+    "output/original-flow-hotfix-product0.29.0/gravity-sessions/bfd32550d5334bc1b8c27d19b8a5b541.bin": "9dddf19b475641c9cfd463836b0ebac7ffa458dbbd2f8d921ea39ecc11cf1f94",
+    "output/original-flow-hotfix-product0.29.0/gravity-sessions/ce44ba90f8b045c8b433624431dfbd02.bin": "cba5dfda2668067a0f68dab23cd20ed160116a7bd0482060b1f0e1270e7daa0c",
+    "output/original-flow-hotfix-product0.29.0/gravity-sessions/cee7384de6ed45bc82c496a954e5b92c.bin": "405f89eb107917a81bb51ca62ecc3251efecf698b7c248d9797f1d3dcde97d04",
+    "output/original-flow-hotfix-product0.29.0/gravity-sessions/d11fd3ded4f3421eb754ca71eb117479.bin": "625b5a56b880b413faafcd7d8f3bc0fd07516cdd382a05a8353233cb43968fd9",
+    "output/original-flow-hotfix-product0.29.0/gravity-sessions/d3636f942cfc4c3fae03eadfb4b4e64a.bin": "16a66e8f2f8254806375b6e21c08064c459d3e115d20a4b341586f5d33a4da09",
+    "output/original-flow-hotfix-product0.29.0/gravity-sessions/e4fffb4bb5d24c058a357bb42cc73872.bin": "d1536c178dda1d5d497c4a4dabd3f66c35a2cb47d7bcf38de5fe0ee7cceb4d69",
+    "output/original-flow-hotfix-product0.29.0/gravity-sessions/latest.json": "0d3d93a655a308ec7b956dc529234f1973fad385fba37de1657a0bf13f8c93e4",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/saved.json": "842e9d76340b2b656a9838d1d529ed63de46053bca56b8358b453ebcd3ae5985",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/writer.lock": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+    "output/original-flow-hotfix-product0.29.0/layer-checkpoints/latest.json": "c95cb70f0610f5f57a3772ed7867e7e11bb39deb74e0a17fb931996f867c7fa5",
+    "output/original-flow-hotfix-product0.29.0/navigation/favorites.json": "ae655fc73c34d0682ba651db5cc3ea4c3238ad43994cac3e14a60cdc6b25d209",
+    "output/original-flow-hotfix-product0.29.0/particle-checkpoints/saved.json": "803ca08ad8158e1067551eadf8b373cb9544f0e3e9918a1b53c6c773479a2d16",
+    "output/original-flow-hotfix-product0.29.0/solar-zone-checkpoints/saved.json": "a7e3a96fb55889b6a1d903b5f2533b2a402c98294f48329e5998353902b4c678",
+    "output/original-flow-hotfix-product0.29.0/gravity-sessions/branches/66b6e6c958bc4b54ae4984a40e79ebbd/118f49e4043249c18399885f06f17a31.bin": "4bf770d8cc9c0ed1467864391421bd69d19dfd44086e176521e55391721bc86a",
+    "output/original-flow-hotfix-product0.29.0/gravity-sessions/branches/66b6e6c958bc4b54ae4984a40e79ebbd/branch.json": "9136a71ce685f9db4ac8825517122de0910f0fc56bf73b1563db067a25f71506",
+    "output/original-flow-hotfix-product0.29.0/gravity-sessions/branches/66b6e6c958bc4b54ae4984a40e79ebbd/latest.json": "c17d1445842efe76b3ebd2505eff104106e7fae5b4c8e0d03c0b62bebea6e315",
+    "output/original-flow-hotfix-product0.29.0/gravity-sessions/branches/71b55f4e5f3c47adbe59ad17e3079746/1011378199274b588c2e0614d3460aca.bin": "9195be01b504e35696200e996e891cf62ababd8088c296521160ddef7004b3d1",
+    "output/original-flow-hotfix-product0.29.0/gravity-sessions/branches/71b55f4e5f3c47adbe59ad17e3079746/branch.json": "4524384fc43da24011573758a56a2e350b1cc7e9b95a45604624ff945e69ba7e",
+    "output/original-flow-hotfix-product0.29.0/gravity-sessions/branches/71b55f4e5f3c47adbe59ad17e3079746/latest.json": "6161761a649ae5078c776b6264e551f34c020fb35c72daf373feead59ee061b1",
+    "output/original-flow-hotfix-product0.29.0/gravity-sessions/branches/be496cb08b424c83b50c17858b29dcbf/9464f433a70f48ed9bcf74693b8d6d31.bin": "d1536c178dda1d5d497c4a4dabd3f66c35a2cb47d7bcf38de5fe0ee7cceb4d69",
+    "output/original-flow-hotfix-product0.29.0/gravity-sessions/branches/be496cb08b424c83b50c17858b29dcbf/branch.json": "882edc1c38b43a5c22e0541f6fe1f42eba0b0510129aa03bc1d987b005f32f31",
+    "output/original-flow-hotfix-product0.29.0/gravity-sessions/branches/be496cb08b424c83b50c17858b29dcbf/latest.json": "2476c507043ad5807a6e646e30119006eceac433dfe2d5bf226bab75dd229fe2",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/branches/0cbf9749451b4871b1603093072c0251.json": "fd230973bd4c7e2c7d1a3b28c40f9c80a42447589c592cd3dfc040244c999226",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/branches/9bb173b8cb734817bfa22ba114634ef3.json": "afb9d841fbd6d5e1dd774ffbcd374d46f778039db6de574c6ee959feaf7f3be4",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/exports/04b96ab941534f7ab61eace9fc97a907.json": "24fa2647e2ad1d77694fb3aaafbfc334192f81ad28709b3c6b16e12bd27b16fc",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/exports/089e05948dba4b688d95927f71bfc84f.json": "6c3cc8df1e1d2f4c4a43ca3d210100c6a506d63c468c16151ca7cdb858693c5c",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/exports/0db7a8400d4d4922ab62c4e1ff68abdf.json": "842e9d76340b2b656a9838d1d529ed63de46053bca56b8358b453ebcd3ae5985",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/exports/0fc6b39c528c4fc587d0d1313c63e2d6.json": "b84ec74a0b55de7f0eeeaf3034a819e23680ff4f3e48e09a528687fa7ce09fe4",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/exports/3579c564081b4b19b55b7778a8681f8b.json": "e973d1a1d6e0f5a490db84eae44434a522070f4e93000b5e4a8ff31340cd63a9",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/exports/834c4caa4eaa4112a9d30a9cc6514e53.json": "492926e53131a55d96bd094bc8718e47287247697be3342e35ffcf56870bfe83",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/exports/c301b9efcab2452c8704efab13081cd1.json": "9944c3ebe3315be5fcbbd953652520544947fc139eec96edb0b434501b54b0d5",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/exports/e051ffd4c6e448bdb9b9626d3108649c.json": "842e9d76340b2b656a9838d1d529ed63de46053bca56b8358b453ebcd3ae5985",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/exports/f6dee22dbd064d8686fe05629cc07092.json": "842e9d76340b2b656a9838d1d529ed63de46053bca56b8358b453ebcd3ae5985",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/2ddcf94f70544a46a4b88404a336b596/binding.json": "d8275f496afce097f89e2202db3d22848fd07802deb4c22064e40b629bab3781",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/2ddcf94f70544a46a4b88404a336b596/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/2ddcf94f70544a46a4b88404a336b596/wire.speck": "3e5326f2cc09c928379891dc3b9adc5ef4f4bd3f9cbdd00482db8861e519b6ab",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/30029ed651e34547b0a30f83b8b9ac47/binding.json": "d8275f496afce097f89e2202db3d22848fd07802deb4c22064e40b629bab3781",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/30029ed651e34547b0a30f83b8b9ac47/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/30029ed651e34547b0a30f83b8b9ac47/wire.speck": "3e5326f2cc09c928379891dc3b9adc5ef4f4bd3f9cbdd00482db8861e519b6ab",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/352534b3c12e4ca291de61c0d83f77d2/binding.json": "d8275f496afce097f89e2202db3d22848fd07802deb4c22064e40b629bab3781",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/352534b3c12e4ca291de61c0d83f77d2/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/352534b3c12e4ca291de61c0d83f77d2/wire.speck": "3e5326f2cc09c928379891dc3b9adc5ef4f4bd3f9cbdd00482db8861e519b6ab",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/420b0c10c287487db23ef22a0a163c63/binding.json": "aacf0eb5bf332cc4e33140b1c8a90a693e850cb0491c3767a81fee55a75386e5",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/420b0c10c287487db23ef22a0a163c63/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/420b0c10c287487db23ef22a0a163c63/wire.speck": "3e5326f2cc09c928379891dc3b9adc5ef4f4bd3f9cbdd00482db8861e519b6ab",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/423eb2f8d4f14eb09ff464373d9274f4/binding.json": "c0f328cc7732d83b150972b507e19a9aabfd19cce188b9e34a545cd0f775397a",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/423eb2f8d4f14eb09ff464373d9274f4/wire.names": "82a384ebd474afa8e987e8863abfe357ea253ce5516cc9d26b3b03fd68c9f4b9",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/423eb2f8d4f14eb09ff464373d9274f4/wire.speck": "6642a2c87da5312f45e5134b00df21c92239364196095e7f553e342a980a3179",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/5df09ea3522b46518b98516bf75a04a1/binding.json": "b29b19e438b9237c03ad871c946cd1c1ca0193b06f067b89ba0b92699e845853",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/5df09ea3522b46518b98516bf75a04a1/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/5df09ea3522b46518b98516bf75a04a1/wire.speck": "3e5326f2cc09c928379891dc3b9adc5ef4f4bd3f9cbdd00482db8861e519b6ab",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/657e6de232c14d9cb46e9e8bada87173/binding.json": "2a833c51ac537601866044440c35231a49bfb30daa28fc604c5e4b49696ccde0",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/657e6de232c14d9cb46e9e8bada87173/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/657e6de232c14d9cb46e9e8bada87173/wire.speck": "3e5326f2cc09c928379891dc3b9adc5ef4f4bd3f9cbdd00482db8861e519b6ab",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/66bb29a2b81f49abb00757936df0604a/binding.json": "5deec17c889f751c0d53d7e9026aa0b49aff22e8882c9760e4cd0bf42cdff462",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/66bb29a2b81f49abb00757936df0604a/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/66bb29a2b81f49abb00757936df0604a/wire.speck": "3e5326f2cc09c928379891dc3b9adc5ef4f4bd3f9cbdd00482db8861e519b6ab",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/7a727e38474f4be68b0d8551cf9255f8/binding.json": "d8275f496afce097f89e2202db3d22848fd07802deb4c22064e40b629bab3781",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/7a727e38474f4be68b0d8551cf9255f8/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/7a727e38474f4be68b0d8551cf9255f8/wire.speck": "3e5326f2cc09c928379891dc3b9adc5ef4f4bd3f9cbdd00482db8861e519b6ab",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/a35162fdce2043a9acc13703be3b8886/binding.json": "1b8487fe496938f2ac57f28284fd778a26772d5c5f07eafea89a9387a2615cf7",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/a35162fdce2043a9acc13703be3b8886/wire.names": "82a384ebd474afa8e987e8863abfe357ea253ce5516cc9d26b3b03fd68c9f4b9",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/a35162fdce2043a9acc13703be3b8886/wire.speck": "6642a2c87da5312f45e5134b00df21c92239364196095e7f553e342a980a3179",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/b7f3cacd9005491a90990b6f15abd76f/binding.json": "260864dd04b2ed318df4273ea4a6794dccc66f6404f75f05a1f734260008abf0",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/b7f3cacd9005491a90990b6f15abd76f/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/b7f3cacd9005491a90990b6f15abd76f/wire.speck": "3e5326f2cc09c928379891dc3b9adc5ef4f4bd3f9cbdd00482db8861e519b6ab",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/b9f43138d8774035ab0530b2626e60dd/binding.json": "33e4b1b6ffd0285773c3aadbb77a5d82da515d9aeed6165b983d053525c619ff",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/b9f43138d8774035ab0530b2626e60dd/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/b9f43138d8774035ab0530b2626e60dd/wire.speck": "3e5326f2cc09c928379891dc3b9adc5ef4f4bd3f9cbdd00482db8861e519b6ab",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/cd0c46c682014bfeb118b57d70d9ad75/binding.json": "d8275f496afce097f89e2202db3d22848fd07802deb4c22064e40b629bab3781",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/cd0c46c682014bfeb118b57d70d9ad75/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/cd0c46c682014bfeb118b57d70d9ad75/wire.speck": "3e5326f2cc09c928379891dc3b9adc5ef4f4bd3f9cbdd00482db8861e519b6ab",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/d1b2f3534ea3404fb7cee0aa931d0976/binding.json": "d8275f496afce097f89e2202db3d22848fd07802deb4c22064e40b629bab3781",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/d1b2f3534ea3404fb7cee0aa931d0976/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/is6-spatial-import-service-records/previews/d1b2f3534ea3404fb7cee0aa931d0976/wire.speck": "3e5326f2cc09c928379891dc3b9adc5ef4f4bd3f9cbdd00482db8861e519b6ab",
+    "output/original-flow-hotfix-product0.29.0/layer-checkpoints/branches/1aecd25eb473477d9eab82da8829f0aa.json": "949a22866a259920e91a564937a35b025274acfc44dbefd0af054a5795469d18",
+    "output/original-flow-hotfix-product0.29.0/layer-checkpoints/branches/3e41e18bc73f40f5b81e98baee4a294b.json": "aaeb245b5a03b46a9e959daa3bf8153f2780c911b4d1fe03a14995e703301e25",
+    "output/original-flow-hotfix-product0.29.0/layer-checkpoints/branches/a571d0aa834b4c87a6b00e72840b66d5.json": "d0cda60473733bc29a32cacc2c4ec4ad76f6f3cd8c989f4be58afb2615e4e6b9",
+    "output/original-flow-hotfix-product0.29.0/layer-checkpoints/exports/074696b5dc8141e1915156576f922b70.json": "68b42dd3a070889242eb0a8752cfe2c755d6926bc0c2288fe15adaf6169ba383",
+    "output/original-flow-hotfix-product0.29.0/layer-checkpoints/exports/40fdb9138f714b088ff75dbef9a02cb8.json": "482c4465ef043dea816d7bcd5f0b7e695fd9dfbf8b61cd162a2c0121bc75522b",
+    "output/original-flow-hotfix-product0.29.0/layer-checkpoints/exports/64af0f5f95934640af8f0c74cdc033a3.json": "c0b9a951ac363b658ee389c440502744faac6be2292b1a6563e57aac7228f7a8",
+    "output/original-flow-hotfix-product0.29.0/layer-checkpoints/exports/73c06dcfa44b4e15a224f8f0a47c05fd.json": "0a10ce8bf1131328687967f5ebe315b51a472c1a8a0ec4acf4e09f9b1c211a17",
+    "output/original-flow-hotfix-product0.29.0/layer-checkpoints/exports/7a966d797b5b4aab85411e564e07e66d.json": "09adbd4f1adb2c2bbc98a209a3426c2b71e8045e3df73c959bccfcc3aecf287c",
+    "output/original-flow-hotfix-product0.29.0/layer-checkpoints/exports/9fd00dd025414da7a13858b43d554ff9.json": "77c32ed59b81fe391051ba476906e8554a8052fc63afacb302d4ea495e73ac51",
+    "output/original-flow-hotfix-product0.29.0/layer-checkpoints/exports/a77d47756bb444eda42d2c43140fe66e.json": "a526753d86c4f4c9280f3a3b59d1e6edc1940672f6e4a5b931506ba86d6ac456",
+    "output/original-flow-hotfix-product0.29.0/layer-checkpoints/exports/c4fe2707543a4494864b79d9e3e4a54c.json": "b02bb3f7af081f5e280c98b2858200ee0e13c3e8d523b80fc3d0fd7c7cb328a8",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/1fc545419e6d4d078d454b848aefb4da/binding.json": "02c3290ddfc72f7e1fa36482ce3dd72bfb78b9a9c8aa51ae8e49178bd8d199ea",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/1fc545419e6d4d078d454b848aefb4da/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/1fc545419e6d4d078d454b848aefb4da/wire.speck": "efa3015f94ddbc36c5417c8cea3750e8266f978b5606b04722f712dd124a0bd4",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/570cfda2ce6a4863afcfefe65d54555e/binding.json": "1ce04d6c174bbf836cf71eda588865b74b48748adeb53dfe2540d2a9b244948b",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/570cfda2ce6a4863afcfefe65d54555e/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/570cfda2ce6a4863afcfefe65d54555e/wire.speck": "efa3015f94ddbc36c5417c8cea3750e8266f978b5606b04722f712dd124a0bd4",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/6d9d8b99fb1345c7839852ab5422ee53/binding.json": "22d53ba744e6b578ac4ea39585eb3d48a3ec54c9b68ead0e538b54da314aca43",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/6d9d8b99fb1345c7839852ab5422ee53/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/6d9d8b99fb1345c7839852ab5422ee53/wire.speck": "175ffa1c97053ed9a26cb14ead6fa98aaddb27ebc3c0fbe64c7f6957377be44b",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/93fce4bf0b414002bdd9919fa8f90ff2/binding.json": "aa503653deb7a26f5896f2e4def66a8a24361355d4e6b9e361208342a21d5b39",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/93fce4bf0b414002bdd9919fa8f90ff2/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/93fce4bf0b414002bdd9919fa8f90ff2/wire.speck": "efa3015f94ddbc36c5417c8cea3750e8266f978b5606b04722f712dd124a0bd4",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/a2fab3ef842f47808fe688e1021bc073/binding.json": "9072f2aeec772a8c1a2d19bbfb3540dcfb4ad373eec9f79e18c490903d5590a4",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/a2fab3ef842f47808fe688e1021bc073/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/a2fab3ef842f47808fe688e1021bc073/wire.speck": "175ffa1c97053ed9a26cb14ead6fa98aaddb27ebc3c0fbe64c7f6957377be44b",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/b789a86ceebb4a78a5a55b612a310003/binding.json": "c42d8a1c46e9b2aebc83adae1ebbbce1b85183252788242581edf55501301d88",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/b789a86ceebb4a78a5a55b612a310003/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/b789a86ceebb4a78a5a55b612a310003/wire.speck": "efa3015f94ddbc36c5417c8cea3750e8266f978b5606b04722f712dd124a0bd4",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/bd78b9cf70fe4b16abfb5ef9abe4f4d3/binding.json": "ade5a3ed6256774b20a7f807c2c23e2b7c409845481db65faecb646d38e9e27d",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/bd78b9cf70fe4b16abfb5ef9abe4f4d3/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/bd78b9cf70fe4b16abfb5ef9abe4f4d3/wire.speck": "175ffa1c97053ed9a26cb14ead6fa98aaddb27ebc3c0fbe64c7f6957377be44b",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/bdc2fda5b2a146f4bfd53f5445bdaf04/binding.json": "c42d8a1c46e9b2aebc83adae1ebbbce1b85183252788242581edf55501301d88",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/bdc2fda5b2a146f4bfd53f5445bdaf04/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/bdc2fda5b2a146f4bfd53f5445bdaf04/wire.speck": "efa3015f94ddbc36c5417c8cea3750e8266f978b5606b04722f712dd124a0bd4",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/c0380748a0d24da6ac20c7d50b3ef7e0/binding.json": "56c664b879cffb8d66f4c1e4e0a6c99b715cb99d09a8d6be497dce80d4a86d70",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/c0380748a0d24da6ac20c7d50b3ef7e0/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/c0380748a0d24da6ac20c7d50b3ef7e0/wire.speck": "175ffa1c97053ed9a26cb14ead6fa98aaddb27ebc3c0fbe64c7f6957377be44b",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/cc42e1f46b0044069cf61d9e69799786/binding.json": "39d132b6f059416f2fe51a9b582e890a07875d61f6427cdc9f3f01a7bd0d52ef",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/cc42e1f46b0044069cf61d9e69799786/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/cc42e1f46b0044069cf61d9e69799786/wire.speck": "efa3015f94ddbc36c5417c8cea3750e8266f978b5606b04722f712dd124a0bd4",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/cd83fb48cc29448ba22d55fee6dafe4a/binding.json": "68eb1a2a135f76a654a0debd6ac0cfb888c2a854b37fe01978ceae7faf6976b0",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/cd83fb48cc29448ba22d55fee6dafe4a/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/cd83fb48cc29448ba22d55fee6dafe4a/wire.speck": "efa3015f94ddbc36c5417c8cea3750e8266f978b5606b04722f712dd124a0bd4",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/d078e64eb0064f3995938fa090021d74/binding.json": "02c3290ddfc72f7e1fa36482ce3dd72bfb78b9a9c8aa51ae8e49178bd8d199ea",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/d078e64eb0064f3995938fa090021d74/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/d078e64eb0064f3995938fa090021d74/wire.speck": "efa3015f94ddbc36c5417c8cea3750e8266f978b5606b04722f712dd124a0bd4",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/eaed756948a94dffa9921c677a245d85/binding.json": "416ec04783ea3111e0b4f3cfcc7bbf97178735abf781836893533c47c4b20cb1",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/eaed756948a94dffa9921c677a245d85/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/eaed756948a94dffa9921c677a245d85/wire.speck": "efa3015f94ddbc36c5417c8cea3750e8266f978b5606b04722f712dd124a0bd4",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/f4e8387338e44e96ae370b7a88f38210/binding.json": "02c3290ddfc72f7e1fa36482ce3dd72bfb78b9a9c8aa51ae8e49178bd8d199ea",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/f4e8387338e44e96ae370b7a88f38210/wire.names": "f3c5fa3abc519e8bcf4853b222950122c45f6194a4e8f4d5c1d01042d51ab0be",
+    "output/original-flow-hotfix-product0.29.0/layer-previews/f4e8387338e44e96ae370b7a88f38210/wire.speck": "efa3015f94ddbc36c5417c8cea3750e8266f978b5606b04722f712dd124a0bd4",
+    "output/original-flow-hotfix-product0.29.0/particle-checkpoints/branches/3ea8665c689048aa9e1fa7c2d06c5449.json": "852b8c6391a56cec6fd9d56c44b338cac34ccf3cb6c83d666847dab313177a23",
+    "output/original-flow-hotfix-product0.29.0/particle-checkpoints/branches/b9c53b8d220648bc996aabcf566ed169.json": "e4630346e9c3efa927337d34d625a240ea16af0fbccbace7f8313a0b2d0083bf",
+    "output/original-flow-hotfix-product0.29.0/solar-zone-checkpoints/branches/0cfbd5275a0f499f807ae94a378f6512.json": "74f0044287d374991f3f59ed5c08cc700746963fa5209ad4c5bafce34444d908",
+    "output/original-flow-hotfix-product0.29.0/solar-zone-checkpoints/exports/3b6ff33f48d84e148eb765af36e8378b.json": "0b9cd711b67b196d0e3c31b6136b0260c5233d368c10511a980fa2fac7ef2e47",
+    "output/original-flow-hotfix-product0.29.0/user/exports/cosmos2-forces-gravity-20261120T202934Z-6fa3f66c.json": "cdd3f071a59578e4fd5d1f12e6cdff012ba0483d148077a9fc09883d22b87dc0",
+    "output/original-flow-hotfix-product0.29.0/user/exports/cosmos2-forces-gravity-20261120T202948Z-a2e2ecb1.json": "40f4412a038a2fcfa5e20b763f565d57535d54702a18a30d202b249fea8a1dd0",
+    "output/original-flow-hotfix-product0.29.0/user/exports/cosmos2-forces-point-lens-20261121T192548Z-b60daf9f.json": "12a039eb23bbfa9699379931fc7ff4dbebe750fc86cebb6ce56cd3bf46482d84",
+    "output/original-flow-hotfix-product0.29.0/user/exports/cosmos2-forces-strong-20261120T195919Z-f9d093b6.json": "b8ebc4329a2562e5d5709ab3541d5f4d495a613bffaf2fb3f790c0e442189831",
+    "output/original-flow-hotfix-product0.29.0/user/forces/latest.json": "902a90b8eb6399cf68a0419f19920213d6bbbc5980c332ef2fbe392c70596eaf",
+    "user/exports/cosmos2-ame2020-20261013T201039-7ee760aea0de.json": "851ecf069da6b0ecfd994069d60caf659ef5c79f33f3338a7fb9bf7d5dc7cb75",
+    "user/exports/cosmos2-ame2020-20261013T201107-4a8ae1ebd52f.json": "73cba91a485e2d4b3c39e16445c53912af38a435575b4472c6d47873e28d655c",
+    "user/exports/cosmos2-atlas-20261013T205108Z-33ec2bf8.json": "892ebdaef6b4576621ff72ab434298437c0d0f76a48e44d4044ec63f399ee501",
+    "user/exports/cosmos2-atlas-20261013T205108Z-48b5e837.json": "4722be2a06d0f6a9e2c0b0e44ce14fde337a2b924c0402dfe1aec04569bd3275",
+    "user/exports/cosmos2-atlas-20261013T205222Z-0614e72a.json": "717ee830a77dfa28ff52d31c7f6166619caa2e5e4247bb1d8841646a591ee0f5",
+    "user/exports/cosmos2-atlas-20261013T205334Z-e3b8b617.json": "b0f0d3604c8448db2136fd64d6403c4340c5688ca87a49948a824dfced0d2a30",
+    "user/exports/cosmos2-atlas-20261013T205337Z-522935d8.json": "c3f913f1637491ff4e0fbbe1c832da1edb6355635312e6dfd0a7b200589d5387",
+    "user/exports/cosmos2-atlas-20261013T205818Z-a55e63e6.json": "cd2471c294fd0f9a4d81ca8498299cf77fca8e9449383a380bc24f92f1b53d16",
+    "user/exports/cosmos2-atlas-20261013T205819Z-04e8cc25.json": "f75d35e9ec7e6ef2a09742633087b6b08eac37f519aea1f4770aa286977070e7",
+    "user/exports/cosmos2-atlas-20261013T205821Z-0a8cf11a.json": "fd44f657b08bab822ffeec485b9b702698f86c8f61e4abdc20f9d927eb11ac7e",
+    "user/exports/cosmos2-atlas-20261013T205824Z-586115b8.json": "95c4dc18b0e4bcce2627981dbe2076894cfafda201407768876590ccc3634f84",
+    "user/exports/cosmos2-atlas-20261014T010446Z-16d22e90.json": "25ce8e13e358916f6d6f11784f41e43de0e0173f985392e7a1fd2eb6c7f03c3b",
+    "user/exports/cosmos2-atlas-20261014T010448Z-abf36688.json": "8b42d1cf83566431971d7c0229a1d43aa0e256f01175a5263a09be19e900ddc6",
+    "user/exports/cosmos2-atlas-20261014T020846Z-e1dbf566.json": "efc062d5530a278b8834e2d555669f66548c17f07f0fcfdfc7125f6ab487a62a",
+    "user/exports/cosmos2-atlas-20261014T020847Z-6388e0d0.json": "04412ad3e52d4792008cbe82ccf4152691673a6733fe59314b24684ab44a4f75",
+    "user/exports/cosmos2-atlas-20261111T163243Z-05ae62e5.json": "5bad1862f55de44a9d9bebbb1dac9c10d75669a3450220d6d996d382d7cecadd",
+    "user/exports/cosmos2-atlas-20261111T215535Z-ab3fa829.json": "6ea4ea6c7f31c53121450c2a99cb1ffbca2a981cf1ed42e3031f98f862ee518a",
+    "user/exports/cosmos2-body-magnetic-field-20261024T114841Z-42ad0e99.json": "2a83ef3eb5eb833564eefc2652f0a9b50c2f414d5be9f8c9828a10b4548d7178",
+    "user/exports/cosmos2-body-magnetic-field-20261024T215105Z-666cdb12.json": "10223858efd6c1ca6d2f92cdaed9e902b678f7547fe534f8127d8d8a68789514",
+    "user/exports/cosmos2-branch-comparison-20261015T023323Z-5a77ae62.json": "69f633e4a3b51c6a0ba6074c1c2e5b9d0576285d7427a44e8cb17f78e49904d2",
+    "user/exports/cosmos2-branch-comparison-20261015T023336Z-477f61f1.json": "5893203d30668819f7bb384288d32c305c8f504a5e61f1d54254562a7fcdaa64",
+    "user/exports/cosmos2-branch-comparison-20261015T023540Z-0648bcc3.json": "b714d1c643c9c85ee66b8cb3311580e3d27ab77f17bc708787db0c68f6f3c5fb",
+    "user/exports/cosmos2-branch-comparison-20261015T023552Z-d4cf8799.json": "fb58d499734b44225fd044b31e286fe0f5e710c76d2baccbe77a8ef88e9ee194",
+    "user/exports/cosmos2-branch-comparison-20261015T024509Z-73071972.json": "27097ff0a3356554ae9f992bfdf709c40226b8c2ea4b43d3a86aaa1d110c10a6",
+    "user/exports/cosmos2-branch-comparison-20261015T192623Z-c75441b7.json": "da47eebe9970f5f4c4e5dc68cbf6cfdfc38fdddf6345734e63653a486e0dc379",
+    "user/exports/cosmos2-branch-comparison-20261113T121103Z-b478dc83.json": "71c6c3af0a7ef8edf2f8cb0be318be3eab7fd64cd3c2dc389909386c515a100a",
+    "user/exports/cosmos2-forces-decays-20261014T012141Z-c7ff86cb.json": "22c361a8a1dbe32bf2c978efffd575cccf3c2ead70d67abb86d30893bfc8b74e",
+    "user/exports/cosmos2-forces-decays-20261014T012220Z-e926b491.json": "d20ef1749adf6ba464e21099ef13265958345d78c22c60979cbb34809e59fdc1",
+    "user/exports/cosmos2-forces-decays-20261014T012337Z-0a79174f.json": "d28492eb937a25327c736bcd52cd38fe300fad6fdfbca28798ee63efd666390a",
+    "user/exports/cosmos2-forces-decays-20261014T012358Z-85255352.json": "8b8e377ce6a748bcd041ac48024e7834531354fdc2475034b2872590bada9df9",
+    "user/exports/cosmos2-forces-fusion-20261014T010118Z-966016b0.json": "2287dbc99f7f14827f28194de829bac27268e83a26d2cf0ee5f7ef5b80cab6db",
+    "user/exports/cosmos2-forces-fusion-20261014T010150Z-9e457556.json": "aa86b404ecb9ca48dbb2962ac47d024131817f92f6a84db20a29fb34e30a8b4e",
+    "user/exports/cosmos2-forces-fusion-20261014T010214Z-fc6033a8.json": "75ca59cd2ba1564f5cd4ae07807760aa3a0aa2115d20bf8ad3ae4ec0d3482063",
+    "user/exports/cosmos2-forces-fusion-20261014T010304Z-879f1548.json": "4a6de7d1c5aceffd609a70974b4700ecbba3d423b4a689a1b1cfede711e31353",
+    "user/exports/cosmos2-forces-fusion-20261014T010318Z-f2188127.json": "31caddf80dbd195db04ffb6525c331ae1c0a3d1042770b4306971cb5e0e95118",
+    "user/exports/cosmos2-gravity-fields-20261014T210339Z-517c80c6.json": "b29404dd7d1369ca6120b3183c64fef48a600450f45c38cadd87b69b01308bc1",
+    "user/exports/cosmos2-gravity-fields-20261014T210344Z-5f2b2141.json": "7247e5e80753ea6f9bcecc71be2419b52e72408aae2b69a66e1de7a4d86b39e8",
+    "user/exports/cosmos2-gravity-fields-20261014T210348Z-6e60eb1b.json": "0d9629d8065477747dce7a8ca83f65b278009a9fa2f5d18097cafe29a349256f",
+    "user/exports/cosmos2-gravity-fields-20261014T210353Z-59f45b72.json": "693c04ebb19ccd4d3be62b8ca7658ab81b969d47e49885bcd9fc390627524f30",
+    "user/exports/cosmos2-gravity-fields-20261014T210401Z-fb9abc55.json": "c440ddd2bfd64dacc688485a3e7106ec444faa4febd9b8dc9e356c8856477404",
+    "user/exports/cosmos2-gravity-fields-20261014T210406Z-53452c13.json": "49510e907ea3382d985857d761b5585bd630ef5acd5c285795da50b6b15480bc",
+    "user/exports/cosmos2-gravity-fields-20261014T211259Z-2b53cd0d.json": "47ddd7bb3fe632612d81144bb86fcdd21db9a1030c95e64661b0648a6b5e571f",
+    "user/exports/cosmos2-gravity-fields-20261014T211304Z-3e7f9665.json": "924f6a4171603059ac5fa4277c7a4e766d19fd041530c355de7c4b4468de3920",
+    "user/exports/cosmos2-gravity-fields-20261014T211309Z-72abd58c.json": "7cf46a6087d3f0b7aacef69052882b4bd1f341a4f7bc38a2c395c1eaa3323561",
+    "user/exports/cosmos2-gravity-fields-20261014T211314Z-a24ccc70.json": "a45eebcd71439e151292e2b87b46930b28bcc65960e5e527f487c5a2cf03e255",
+    "user/exports/cosmos2-gravity-fields-20261014T211321Z-5493eedc.json": "ff2ee3f682e4468c56cc664ddae3bb184d04c7783e77d6b053ce143ad4eb2373",
+    "user/exports/cosmos2-gravity-fields-20261014T211326Z-879de459.json": "1ceb99ae1b56099f1187d5884afa8c5fc1077358bbb9f467b0d1d3cf1f3625d2",
+    "user/exports/cosmos2-gravity-fields-20261015T021916Z-938793d9.json": "050c2deb999390be498b282f98a027c7e860abddad3f7000e2be198ffc863229",
+    "user/exports/cosmos2-gravity-fields-20261015T021920Z-30515d40.json": "6defa9ab506d526b4367ea63f13759986b16ab307c7a47f088f4c72194b5bb5d",
+    "user/exports/cosmos2-gravity-fields-20261015T021925Z-456da024.json": "2687ab7482c42d95c7be703690aa1570068acfee84219905d3bfdfd7b7645073",
+    "user/exports/cosmos2-gravity-fields-20261015T021929Z-33dbb347.json": "51f240d0171880a0c986ce937a0644c6b0496839066fd0e0efd5857613256006",
+    "user/exports/cosmos2-gravity-fields-20261015T021935Z-67028f50.json": "81efb60bea7d670e021e712c9ec4b3a07493d4bc29f23ea8c40cc2b70db8866f",
+    "user/exports/cosmos2-gravity-fields-20261015T021940Z-b56bddbf.json": "24323009c54911c2632b4354ca8adc3af0ca82e908bbf4cc4861cb62a732115b",
+    "user/exports/cosmos2-gravity-instruments-20261014T205608Z-6d36ab1a.json": "60d3181a84610053903bf689ac4a81aa27700f0545601b7e90dd6f057e5a3c58",
+    "user/exports/cosmos2-gravity-instruments-20261014T205618Z-266c59e3.json": "d62eb1a7547a6767e88bfc8cffce54bc569bd6d4a2de601bd8682734502bd9c4",
+    "user/exports/cosmos2-gravity-instruments-20261014T210439Z-582deb19.json": "8517689a1c7d9925a87e37e0dba0b7ef8787b4223f4d1517d7810955a37f8273",
+    "user/exports/cosmos2-gravity-instruments-20261014T210448Z-372e03de.json": "afbc6781e9c85147f1075791153a8eb40a3ea7eee076b3e1300e521f01109aba",
+    "user/exports/cosmos2-gravity-instruments-20261014T212612Z-edeae953.json": "98ffe2928cef1e704a870c01a81b8c7f4fd7c9edddc2edd676a9bf77cd29d405",
+    "user/exports/cosmos2-gravity-instruments-20261014T212622Z-7f242edd.json": "6242e39afaa8185291634ae65926683f6d0a54f743b5aa96f163d41909b4bdb2",
+    "user/exports/cosmos2-gravity-instruments-20261015T021845Z-78661513.json": "4c72b95f79d509c46c407496c24ab663afd884bb4abdcdbd8cdfb2741f7e95a0",
+    "user/exports/cosmos2-gravity-instruments-20261015T021853Z-0477c976.json": "9f28bf05e43c1357cad14ff10cee2fa8dfc75c5c08e5718476dc6ada22892da5",
+    "user/exports/cosmos2-instrument-history-20261015T021737Z-95915a05.json": "72f61eeebfa8ee04c160a13bd82162dc611cb735487b59fdde60096e7615b273",
+    "user/exports/cosmos2-instrument-history-20261015T021750Z-98bcbe63.json": "3f626c0a72f659ada0db3aa5257f39344e85b9eba9f361ffbab58ef78c75e1e4",
+    "user/exports/cosmos2-instrument-history-20261015T021959Z-c65b00d7.json": "964bc4cd2ff5f032961bec38191bbcd82c851882d44ca0d395bd4c4cf7fecac8",
+    "user/exports/cosmos2-instrument-history-20261015T022012Z-aa6d23b5.json": "3621f6e07df89e3f62b5a66c6a8443958125be4b8da0687791eb46a6c9eaae85",
+    "user/exports/cosmos2-instrument-history-20261015T022128Z-0645173c.json": "87924a216e6d90bda073e49ad0ef5a853e907181062bceba8482c22c44aa2f25",
+    "user/exports/cosmos2-instrument-history-20261015T022141Z-bc776222.json": "6c8d3650ea74e395520b70e27b632197632ad561215f99e1cf8dcaceedea5336",
+    "user/exports/cosmos2-instrument-history-20261015T022714Z-ca4b5761.json": "c86b0c2e9801f57deb656df26cf44d5954b5c7975c9bcce813d4ff221e5c56c3",
+    "user/exports/cosmos2-instrument-history-20261015T022816Z-df98b1f1.json": "be2c33ea764cc8e93522f16f5b1d544eda42550c5587268aa7eb797d450a776e",
+    "user/exports/cosmos2-instrument-history-20261015T022829Z-436f78f6.json": "9823dc0974773c20d6625aa800fca8a42eb529b8be0cd81cd72324b2046b9f22",
+    "user/exports/cosmos2-instrument-history-20261015T023840Z-4e20287b.json": "0e0b5007e05124981788ef04a0349436b3181ea8c241dfb15b8bc3924bc0c11c",
+    "user/exports/cosmos2-instrument-history-20261015T023853Z-6d2aca20.json": "10c7159ed6c34a0d1fb2cacead3f44bc7799650bf53e04af74d865fbab90b115",
+    "user/exports/cosmos2-nuclear-energies-20261013T212725Z-edff71ce.json": "10f4b9b5385bd1799838dde82313ea10bc49dce02ab57a0a9c8f0cf599217e5d",
+    "user/exports/cosmos2-nuclear-energies-20261013T212748Z-cde9cd2d.json": "85d40829124c41ec297c4e144840b2c4b52228c14fc09bdaaaf3e6f170ed76c1",
+    "user/exports/cosmos2-orbital-instruments-20261016T163717Z-90de05a4.json": "e63a93dc9d7df877693770daaa4c665c9d037e3d8b7e81c35e7cf891fa32cfce",
+    "user/exports/cosmos2-packages-20261013T205111Z-ede6259a.json": "3d78d558146f4b3ec194947bb69868c5b3e8952ed5bc8607a9ad7a58bd123a4b",
+    "user/exports/cosmos2-packages-20261013T205223Z-e75b2bad.json": "9552512c008f56f344ba05946113498677ea56d26be0463124d10369c44325e7",
+    "user/exports/cosmos2-packages-20261013T205334Z-40ff4983.json": "e0bdaaee3313055914b99f749d578cca7ada45dc3387e046d9c285e9afba5309",
+    "user/exports/cosmos2-packages-20261013T205340Z-7e8c47e4.json": "60cbb598bcdc11c1b4570393530943db2e99ea06cab7652d0cc154e587cd707f",
+    "user/exports/cosmos2-packages-20261013T205819Z-2109f262.json": "53046ecb79c141194782d152fd4295c5982099351c16445de989a621f3823153",
+    "user/exports/cosmos2-packages-20261013T205822Z-4ac172b0.json": "6ef15d8f3c0f4258614c6ed4384959c1dd99e60c09540f7f9126a17f169c762d",
+    "user/exports/cosmos2-packages-20261014T010447Z-b6c015d4.json": "cad74983933c039da26763cb9084818d43471a6fa65229d43465319817d7c9d0",
+    "user/exports/cosmos2-packages-20261014T020846Z-5d29cbd3.json": "14e45e39f66c3761cd3d9d235e7289befe80bc1b8c365cb0c745267016b789c2",
+    "user/exports/cosmos2-planet-reference-20261111T013120Z-3db141fa.json": "5be3799a65d445cb990b0882d4be77901e20ee2ba4e59dce3e622f47e7bc4e43",
+    "user/exports/cosmos2-planet-reference-20261111T102506Z-b23bde43.json": "319aef49cb047b37692b3b42e2aae24ab0b24458ef883474ad495ef77491d05f",
+    "user/exports/cosmos2-planet-reference-20261111T215540Z-34d19528.json": "1908292ecd714e7b649df6f2caafaf8320366703007954250685724794fda65f",
+    "user/exports/cosmos2-test-particle-positions-20261017T221708Z-2c9657ce.json": "df8d0fc6d5f0dde73495a4727e3ceff3bb15acd8b166b077948d81fc6e3acc0c",
+    "user/exports/cosmos2-test-particle-positions-20261017T222753Z-842db050.json": "410192a289f467fb6f048653a1a51d98bfda3282d970bd272737287ac63140e3",
+    "user/exports/cosmos2-test-particle-reading-20261017T221707Z-5d09bc00.json": "ba241117fe9a9b1dc673bd1c81eeda3caeb377f2d4b2afa773aee5c3822084bb",
+    "user/exports/cosmos2-test-particle-reading-20261017T222753Z-10ccae0b.json": "4f047efc17e1bcb90820a89b292f2212a70284f3fbe7fb49a17d74fe7234ed17",
+    "user/navigation/favorites.json": "ae655fc73c34d0682ba651db5cc3ea4c3238ad43994cac3e14a60cdc6b25d209",
+    "user/sessions/020e53e90f124d839b9b0be91163f0be.bin": "d3521281c9f1dc9a9d9e6f5f35691518bddbee7d62bf0cf196aa14cf43961b4e",
+    "user/sessions/02320a7d3ec14bfcb301e6eca081c329.bin": "398b5634d145b1c7de7bc59f08b233c09dab85b1b08c151813321b21c092583e",
+    "user/sessions/03204bcf30fd4e5cb0bb6340b7bf4866.bin": "f6bd0231b7db8633fd76a300d37c71f75222516af04fd4e5c198e264254572da",
+    "user/sessions/0d8f8a62ca724ea7a56b7c1365b18b63.bin": "76b1802e59ef9d54c385cee7153bc536d954dfff9919bd06c042351a7cb99ebb",
+    "user/sessions/109d83c9cdab420e8ef82a8d978d5175.bin": "7774a19ba5becc6e3b06abbbf6055960c49e024ac1e0b5df65acae5c386aac58",
+    "user/sessions/12075b2657d5476aa720fc1b4b5e08c3.bin": "382af14097556e486ccf860598bcc2a066ab605042c906938d5187eb3930c236",
+    "user/sessions/145daf6af5b0416ea801eb4bd4e021c8.bin": "380db00d5e4fa6aa4f054d0e2c5f29227aa1564040490c2fb2eb09242691da55",
+    "user/sessions/19f993c701a74d85b9a383e84311cd73.bin": "bc58c0c2aaa833ca0de1b7401f6d66ac4060933d9521198bbe25e5e1e4c94865",
+    "user/sessions/1af4c6504526430abcd15121e26115d1.bin": "da48d991eccdc23d35dd562ba49f496f655428ac7728037da667c71b0ec6be46",
+    "user/sessions/1d0dc0f1544b44e29eb516202973c587.bin": "b11c83b55edbf69e5c8d573444c36b9493b6f46348ed59d8838d84a7b42d171f",
+    "user/sessions/1d488b4434214a11b26f689f0bcc5c28.bin": "f3afd5e2639b15389d39842984d656ab44ee69e7daf92d091388852ef4322010",
+    "user/sessions/20adff1513da4339b19e57c552b10683.bin": "8923dbd4b586c3c6ff43a5bbdd4b528e03503714252e861efb3882027e7a8560",
+    "user/sessions/22af74a988b84facbb8ab9905ca6b1cc.bin": "033e1e65cb16d85ae57bd6f2bbc1d267ec0680478b2afc7adf025af837caf619",
+    "user/sessions/232da819f7814703b0ee2a9282da3ca1.bin": "44e3832df3d2acb31e89d92e7806572c2f1e40bbd3eac0b59020e94f2e0d01d1",
+    "user/sessions/268e7f8913044f609c6d35913dbd98c4.bin": "0314bd79abcfa4f2a5ed1c94abc975e5005ba4d6d575f50c4754c71be37d4b7a",
+    "user/sessions/29c925d607b84f7bbbfaf36809a8fe5a.bin": "124250ce1ecdf862a6ebe35cd08f7d14307d77431dd73ae2aef8694c754784dc",
+    "user/sessions/2a50af2135354c9fa74cc71c1f75afc0.bin": "830d526de584af208f2c0816897be0a55f55fc348fb151368fef41c8e83c98d3",
+    "user/sessions/2e59ca12d3674060880577bdfcae7f50.bin": "b8125b6383feb190b59dcf468d27f92a62ed48a3d9f4569d287e91a9a2bf57e7",
+    "user/sessions/33fe7bb235b346a0bc905ac2bff346bd.bin": "9345be41f51b38de5e4f92a58fef28ab2a5c8172c235f79feae60a51858c1e7c",
+    "user/sessions/3546b338780e4b2385eb7db80a3d0bb2.bin": "ef72e5264415a81cfef17252fbef2362b5b2dce1e460b8bd5ea4ec2dc299dc61",
+    "user/sessions/35d2e7affed548ed9d903ce053a52941.bin": "6f2875d8f22070cf889fd8518ddc46914e1c35e5cd56c59609cfeb44afa89a04",
+    "user/sessions/3e3e587818a04bee977a5c548a53cad2.bin": "daeeae96d1b7776eb8b5dd6be29a78c6c82a6ade24c89161035bfda233dd0b50",
+    "user/sessions/3e6db8bb1efc4cf7ba08f1030eff8de1.bin": "fac9a3743a8768d93228d6c74093062b180d8746e95921f668625a7d5932b810",
+    "user/sessions/3f323e53b579480293906bbdb7fc340a.bin": "380fb98fa2d1f4c14ef73dc57ba84e198083c2bf718190824db819196546f449",
+    "user/sessions/3fc46e9bdda040e9a97540444719eef4.bin": "5aa4b0488a82a2581b141614fc590e9286ed7ea6aea55d0fd937939fdd72a83e",
+    "user/sessions/404d90e5db904244bcce926bb30a7653.bin": "32d52732ccd090241f8ea061be1b34db3f3db342d99196a424388f5d6ffdcd71",
+    "user/sessions/414a6f17016346fb8138712d7c80cb17.bin": "fcaff39a630337e57e549e29cce6b66e91a7bb79d38d3ddfe9fcd6a691d1437d",
+    "user/sessions/44ac2483dfa74142b3047f345c7b2829.bin": "d6b08c1541c71b4c967f498494cc1aeba13195f23758e2e3d1e886585c78c8ac",
+    "user/sessions/46a720426c544ad4a8b147276472f262.bin": "45147c914c0f9ff2fa32934289a37032936775d9e1cec28cfadd31e21337112b",
+    "user/sessions/47998bd296764a0da31ffcabde204a30.bin": "0c1394d0b52e93137f4c9c970b4c17e77cc0e190d3b1ba00295e0dacb5931ec1",
+    "user/sessions/48e6a1130f8741a49314d42b7bae8380.bin": "53b8114f96de73c2c1abddb0bdc6d8679db57f8ac1bb63026742fb4b2ccf930f",
+    "user/sessions/53b54faf62134ed4a09ae5bba2c08a7a.bin": "1132f3ded4e0d5d883d8d369e13e20dd666e800bdd2723f29365aed3b4697b6c",
+    "user/sessions/5426763d1f324582b7725d3eb099bedf.bin": "b740ff37ddc3deb189bcd7b5bc46d85032a391151201ff2c6899561d85a9647d",
+    "user/sessions/545730a249424235a41be4b9da31f325.bin": "3e8cf7e5e8d70a9c48c6f3301e453a9def04a575c0cea28ee3ed7d8d90ec63f7",
+    "user/sessions/57662c05d8e9457bb5dd3835125994a8.bin": "18c5260f93c8e976c0a327b99d70a2efc294b476441632cc347223129d28a79f",
+    "user/sessions/5c03e726d4cd48cdb587caa0f7f6212a.bin": "e59215ce24eb9651d45e4e36a81deae30f40c5fbf7ff629ca7ce24dc628208ec",
+    "user/sessions/5fe2a5a2c88d4f5baf8e13da8794dcfb.bin": "1da71c9da5a8c544bc0f5e6a8a25f202f8a4ad2142f9fa0803ddbaf785a49cf7",
+    "user/sessions/6013d8588ac14ce9b27ee44855c20e87.bin": "1c873d503c9237b17e42868c27a9bcb2fe581215d17577045045e7ba7dcaeb75",
+    "user/sessions/6277325450cb4c76a217ef082d77fd5b.bin": "9b9fb463d97e5b1052f6192b15f0de7631daafd5ae21206cf7efbc98e77d5796",
+    "user/sessions/62800cdff31a4814ade9706e6c583800.bin": "f771a5235bafa93028f074a003a1e62e51bc5ced5aa4582f2c9298ce94960e4b",
+    "user/sessions/648cc69b2c6a43d28189cfede315f31c.bin": "9b6fdefa27ae8ec3134c2ab74e9b4b20a9e1bc64ac2e48c49a31205c7779cb85",
+    "user/sessions/64f0d139505046788836bb809a6152ec.bin": "78a6f38f121bb9fccc3d40e930190dc0b78819a36e98ac43e30a54fc8847d7de",
+    "user/sessions/6b7e2a9265cd4c9fa17bab7d6894a81e.bin": "70f7f02b21fd8bf971a5267551303684379ffeee06f19a2c5ce06017bfee64c3",
+    "user/sessions/6ea9fb53ccab4996b93e4104ee1bb9d9.bin": "51d92476874288caf9ca45b4d34421d330527f629f5db053979aeec07333612c",
+    "user/sessions/7377701596a64e10b1254022333ca230.bin": "94da626af1e42da1ff9f7fe1654cd782d8402a8ddffe33dacc355eeb5242c26a",
+    "user/sessions/7551b41075274da889dbdb64ee738d15.bin": "55e898fef0cc4e5d671d74b03295a124a253e62a70adb887185f7edd47c038e8",
+    "user/sessions/76d0327f216c4fe89ac1fd3bf770a47c.bin": "7575b5f3546196843c7a6ccd6aa9dd60d24cd1e47545e34e7e6935170a87a4e0",
+    "user/sessions/76fd937c00c74e2b9bdc4611de1f02d5.bin": "c8551a7283b785c9947c069607dcecab3de9877bc65ddc7fc90e382de379de20",
+    "user/sessions/7730d253155e4b3cb0f7f8343df604df.bin": "b6dd4f2fde521190fa8ae3e9e838a930b5e6fc836f412fdbbec60b78b03e5d2b",
+    "user/sessions/77b4e689ca924ec1a4fbe67b7a681860.bin": "cb76010058a21e5cc7800a4579ff4482163084de394c513156d550b2bf6890e3",
+    "user/sessions/7a5bdd5ef87e4d99b62aff274c81791e.bin": "03615288d15c4eac14698f767096009f1c0925442ce3c238e03458bdf2173493",
+    "user/sessions/7b419bfde62a4886a1d81010530e482b.bin": "e280629ede0315d2263a526bcd7008c8d60c42d9db28c11354045c70f514f168",
+    "user/sessions/7d39b0567ad94c32a9bd12dd2f2b8389.bin": "f1e9cac2c0eb908b42505447a05b2c88c6f7cc4e08ce4738ac69063a9245032b",
+    "user/sessions/7e4e9bf3fc3b4d9d809ea0df9aa55ef4.bin": "44e98ff80cdc81674a1a7b59f0a4d4d2e117965880187b7fd442fb833a8b68ce",
+    "user/sessions/7e9dd422915d4d12bd206c57b421ec40.bin": "e490207476117aff8a9d3f19c3ffdcdfdc6894d10b742ca388c4ebc8aa810a6d",
+    "user/sessions/822c19bd09694bdca27cd097e3b602e2.bin": "852c197aa559a67f28951ca236219248b24c8e13ab342ae00c982a72b48a6dcd",
+    "user/sessions/83d7dca66be64d2dad0a153b3b7d06aa.bin": "eb3b0ee34771219502524814e8d3c3981598e37cc325ec6bf9c8d5a3df5e1bd1",
+    "user/sessions/890ee2efd5e941759f6804d1a0f5503c.bin": "9ff28c02676622d2168207132937bbc35aebaa86b6f1801e2ab54be1515cd4d9",
+    "user/sessions/89e985cbc5804726af64589f9b01559c.bin": "ba32d0d0411ccc2e62a989369ca7c30ccc97f133d8b3184d272046bfefeb5213",
+    "user/sessions/8b22763fd6cd46fc97fa0605a8028a40.bin": "5685e7a367d27902c3b53c954b158b594f334e01d33d2c977d487a41680ed7cd",
+    "user/sessions/8fb51609ee244a7092ebe2828830f71c.bin": "5abc40fc60eda5ce0653ca8ccaa7f396b1dd369566a02d956b2efde7bfb1b32f",
+    "user/sessions/9056fa6a7fdb44619cfd972758cfdf0c.bin": "510199a65542535b07e65b84fcd203aaf4ede0ac704e832c394295839544809d",
+    "user/sessions/91626c5489934cd58ca877460e4164ea.bin": "100e4b92e90916ecb20583a828617d7e2e0e406bf79d2af9d9a381f7e59d6a17",
+    "user/sessions/920ad72d72014b729c36af3d1b48d68c.bin": "5a4dd29247498e85b5a86872d54a57e11c3aa3d97a235f19eec4572410f0f7a2",
+    "user/sessions/927ca843c609434485bacb3b2e1bcff9.bin": "67f5f86365cd43c636eb6a319f78c896263e118ffeb87fc48becbee775efad80",
+    "user/sessions/92c6493d3efe4aa8b7641534cb8be563.bin": "1446c801590335c89f89b54fe8a7a17ef5ae5bae7227ce8acfdd2e04f0b7a7ad",
+    "user/sessions/94dbbf43a56f4b9cb6b2ebb356b84c74.bin": "02682bf033e94cea56947f25b4bb88417798e050a8789008ffd1ca3e610efde7",
+    "user/sessions/9542f9dea4824d52852254b29a828290.bin": "e8cb79eaed0f12a5ead37e96c6255c458d5df4e97057836d8ac9559e8d7cc81e",
+    "user/sessions/968be54d45154ac1a96fb4eae203ce3b.bin": "9194af01f8923b3b20502ee745b31029bc45fc8390f7d08ad7272360b7fa81de",
+    "user/sessions/98b1ba16bcf944b39859b9ab0e2d858a.bin": "374cfa079c5852dab47f1adb31d05a1c69a25d9de3f0b930cae7c8086fb5ed41",
+    "user/sessions/9ccea2d3a9884daebd450115d3234627.bin": "7ec3e4f081955c7defee1133cc5a4e13057171a871997afe086073429203e265",
+    "user/sessions/a0a7b5d6738f485598601fb5b3a80052.bin": "7fbe95b7b648958118372ea1b91dd1b6b3e85c946822ecf954915ff794379410",
+    "user/sessions/a3e6581bacba4972aae4c5850c9afcf7.bin": "28dbc7a1c3f90a343e1e133c5ed0058569c5d3c5d2db0270944db5b65d2290bf",
+    "user/sessions/acbc15a442ce4479b309ddee60017283.bin": "52b29be156e18eea098746860c69cec53b1c31492f4bae4c29bd9da794d77476",
+    "user/sessions/af02676c259f4b6087a19535e87e3167.bin": "0ed6b5b570bd77170dc7170d0d311c229c0bb653c094d059971d1ac6db8a4936",
+    "user/sessions/b60e35f6247c4034adf383ad05642275.bin": "0277a1bbc09a6698a522b643e62eda2670a3f0b95d73ff81fa92c4dc335e1431",
+    "user/sessions/b8518d5ec85e4202855b889642c07764.bin": "3b708f7161ec129e4d84226ba8f6efc77c8898e312d8b82820fbe834f870df20",
+    "user/sessions/b894356398d843f2b9dcb22d873ecc0a.bin": "54e7c83268fb236232d37cb85b59e6ffce6986fe1fa16ecac654b98ee08863e5",
+    "user/sessions/ba65602cd56a4e78b7fe0f540538327d.bin": "196fa3bd42e57d3896edd5928c9cdcea154a56439c3bda442fe68f01ce015ea8",
+    "user/sessions/c10d18795596479eb13c75d8daf62900.bin": "d20620cfa0dd1b160ec447ff8da0dfd7b3c07c8ce15db7aaae5999ae95c82c8d",
+    "user/sessions/c12dc57f51c44343b61f19f5e44deee2.bin": "92fa80086c705200b3eaacfc81284f00992dc428ff4e7dc59e7e763a47860fb1",
+    "user/sessions/c2693afac8834281b62fd8d54ea666a7.bin": "70a5d4435178b979d0378f8209ade313a9763eb96f3baedb00e6a2c9734e0847",
+    "user/sessions/c58c8985b4594c0fab49328d53a2038d.bin": "839f5a93e8c5ed22db272b9f3ffc3c2bd9da0cb8d45ac7bb2c8223aa71d6e818",
+    "user/sessions/c72e721284224a3c856541cf8ad6ee28.bin": "6caf0db813526683326cb9c1a383ef4663f1ac923ac7d97b6c4be11f1de7c026",
+    "user/sessions/cda55d481d2443c8a5189dc5c0e64b48.bin": "fa4ac61dad8a045645ad3e9f94a2c26fd3195f0ac96286178f808e1f5d1b921e",
+    "user/sessions/cffc63fd85064f63befd5ac30f47df61.bin": "90c70f5e1ab4f25d88d046f8fc79bc1b96d0dac60749bb8adaf47e1d86292b32",
+    "user/sessions/d0d79abd186645caa4f3866b65fd0c93.bin": "705d4b811258a3c9e80d42d205f6c80612dddb4d754efc44724697c4349624ad",
+    "user/sessions/d21fb9f996b94caea4beffe6d657dd8c.bin": "07f5f9b29e6f321dc3c73211b1459ed486ce5d1db60233990740cfa28a4bb344",
+    "user/sessions/d3bf0ceea6c84fa4aca7c605d0407a85.bin": "b2f85f4df917a5c9635d889b5bb0435131f05100733dab4f07b4b225e74e3aad",
+    "user/sessions/d4600a13b067428e9a2bf347cca9e463.bin": "4d603eb937ca2d1cc9e8589a0616bab424ebc3c82a07923e6be62d579aa5d03b",
+    "user/sessions/d48176bbc11a44a29fa3cae17993516f.bin": "e8c0c09cd29042db8f2904e16576811102c95e147d65e349c570fc1441da0bf6",
+    "user/sessions/db9d9d72190349e0a643207f9dfb25c5.bin": "87ff9cde39d9a2ef671e068c8ead032d33f752fade9b6a0abb6c425bc9e975c0",
+    "user/sessions/dd28ebdccaed45cc85a7ad38e846dfb6.bin": "2e5b06ccf33be6dad8118c4519c95a13ec44d51e960c2a7fa2f47450767d3d22",
+    "user/sessions/ddae43311c314243b983b96cdca28be6.bin": "fd8a967ea38f1922e63ba650d176cf5b834f865adea84966f2cb16371c9fe3e6",
+    "user/sessions/de9f43e50ca7417e895a1c96f8a8c5cb.bin": "46567029c2a0b0c03a3f16ff29feb19a6df5799bd75643350b79be995702824f",
+    "user/sessions/df235e601f2f4741b3133b97186baa8c.bin": "b67adaa2464e0cd8e9740b0c5a1cc18fda7becb959ff79e28ea8f87846c4a2f9",
+    "user/sessions/e04ed5637cc44e30b7c4b7d3a95fe0a1.bin": "d725766667734569dec974d6622d315e2be202ecd13d73922fac5cb996cba7ae",
+    "user/sessions/e6b8dd07470c45cbadd68afad3e7300b.bin": "7ba789562c601215a498dc55531a733baabab71759ce10bb4dff40e97bb8e688",
+    "user/sessions/ed831f66d943438eb13c98c337d17bd1.bin": "6a1c9fdd6e0777130a601d801bb3216e8b8a290d3a7518a4a3565344d8c8186f",
+    "user/sessions/eda6de5e1d724abb83320d81f9b01ef6.bin": "7ee5edf409fb095215f45022a948e75db37eded18dc4f3d5277829d2c28c44c4",
+    "user/sessions/eebde7cee27a47b1a8101cea87cfeba8.bin": "38de6b946b7407144c8049a6e9228ff93aeb4b4cc1deacdfdf105f5433afad08",
+    "user/sessions/f01ccc2b89264eb3b89e4f2221eca824.bin": "b89eaebdae947427b7c698155b17fddd317543632462db6aef32429e760f151d",
+    "user/sessions/f0d7abb4bb524a35a9ba4e89fedec30e.bin": "36f877fcae78b1cce96bc613ea5c90c1e7381f9b9655caa0e731e5386f0b36c1",
+    "user/sessions/f368d1d51ff24019aa6dcb1ac653f398.bin": "3b6af957ecfa5147faf59e28410f42cd86a6b4ea74acca93eec7c48f9f46cd2b",
+    "user/sessions/f3a02b2db7dd4f1da5d149f0b6b643bc.bin": "c5c3d9e63c53424f508139307ec74235239c0e17c931005f155a59f49352625b",
+    "user/sessions/f3e8d2e0e2734abc8b62c0f7def63bd6.bin": "a66ee4b6123512f9aebe15d64eefef6a4f8d72c008a68c2fcf77eaf3812decef",
+    "user/sessions/f55c5091659a4c518c6d28f27422eac5.bin": "d92820df721cea53bc15c883bfbca6eaf47e3702a5b4262df1daee11197f5b3e",
+    "user/sessions/f8ddc93ae224421cb131bb7279283eb9.bin": "64b0f0869fa8ed6c7be45f82172b4ff2b451299d3112aa12ba7a75ede0e301ec",
+    "user/sessions/f9d8721f1cd6460ea41250153c090ba7.bin": "479807a2686771cebe7df5a9a0ba8330e5a8a20e58befbc153f42d10a71507ae",
+    "user/sessions/fe5fb870033e4a8d9351ea1dfc0b0b8b.bin": "4df5daee6ad0fe7ac388a2b18beb6d10d42a3e5365f8ecf87377ae2e57d6b860",
+    "user/sessions/fec8a20c88424a6392e71e2f4a50a11b.bin": "7bcdb0488efdbad56c6aa556dff4cdc4b6718a9251f4a0609a89c5eae4635416",
+    "user/sessions/latest.json": "ee9c4cc86e0696afde128ec319f98f6ad5b3932f27f8b5bd6a25d57a4025b825",
+    "user/data/profiles/cosmos2.profile": "9a32ef8ae1acf01759b6c845c064eb05872c3087980be9995ef50a7269fa6026",
+    "user/data/assets/cosmos2/atlas.asset": "8324625c46e3593b887524bcce35d851408eeede598cd7303812539ee280ef1a",
+    "user/data/assets/cosmos2/atmosphere.asset": "866886541a9690ffd315214e6968c483a3ee9735fc5420c40c8c26ce0267ebf8",
+    "user/data/assets/cosmos2/galaxy.asset": "f0483d3d53ef2a1c981690978199004903fd89dbf4fee7b782522157e1cc19c0",
+    "user/screenshots/2026-10-11-17-57-36/Cosmos2 â€” Atlas_000000.png": "26dbc59fa066f585681e00fb70201df2d804d175b72676e41126c790ed1d595e",
+    "user/screenshots/2026-10-11-17-57-36/Cosmos2 â€” Atlas_000001.png": "32609d29076380357b9bc04e16117948d815f0a4163d36750f7707c1d0bbd4e7",
+    "user/screenshots/2026-10-12-20-29-25/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "e0b9310d5f0222d33c5e3dd9eaa8d69a12db26e023d1e295e5e84fa587c14113",
+    "user/screenshots/2026-10-20-13-44-15/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "2f1917caef7393edb13f84d54df84a68ad17082e24499dee0eb79cd5c42d72e4",
+    "user/screenshots/2026-10-23-18-50-54/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "7e64591a2b6c6ee5d74aa4a2308b4536e63fe055340e5eb4a146d31c047d2dd9",
+    "user/screenshots/2026-10-23-18-50-54/Cosmos2 Â· mediÃ§Ã£o 1080p_000001.png": "1899cec240f169d20af0aeb417c0dcaea8e42bc1c2cc493454391b1bd17b0c68",
+    "user/screenshots/2026-10-23-18-50-54/Cosmos2 Â· mediÃ§Ã£o 1080p_000002.png": "7e64591a2b6c6ee5d74aa4a2308b4536e63fe055340e5eb4a146d31c047d2dd9",
+    "user/screenshots/2026-10-23-18-50-54/Cosmos2 Â· mediÃ§Ã£o 1080p_000003.png": "7e64591a2b6c6ee5d74aa4a2308b4536e63fe055340e5eb4a146d31c047d2dd9",
+    "user/screenshots/2026-10-23-18-50-54/Cosmos2 Â· mediÃ§Ã£o 1080p_000004.png": "1899cec240f169d20af0aeb417c0dcaea8e42bc1c2cc493454391b1bd17b0c68",
+    "user/screenshots/2026-10-23-18-50-54/Cosmos2 Â· mediÃ§Ã£o 1080p_000005.png": "5dbbb92d69286139922582f56864daef216d357056ef1169b06a0a9cbc69351b",
+    "user/screenshots/2026-10-23-18-50-54/Cosmos2 Â· mediÃ§Ã£o 1080p_000006.png": "2240e2bcf53294a39b0c4650f1aa7d9959eb2cd7cb1b4449a3b4f0edd44c5a14",
+    "user/screenshots/2026-10-23-18-50-54/Cosmos2 Â· mediÃ§Ã£o 1080p_000007.png": "7e64591a2b6c6ee5d74aa4a2308b4536e63fe055340e5eb4a146d31c047d2dd9",
+    "user/screenshots/2026-10-23-18-50-54/Cosmos2 Â· mediÃ§Ã£o 1080p_000008.png": "5dbbb92d69286139922582f56864daef216d357056ef1169b06a0a9cbc69351b",
+    "user/screenshots/2026-10-23-18-50-54/Cosmos2 Â· mediÃ§Ã£o 1080p_000009.png": "2240e2bcf53294a39b0c4650f1aa7d9959eb2cd7cb1b4449a3b4f0edd44c5a14",
+    "user/screenshots/2026-10-23-18-50-54/Cosmos2 Â· mediÃ§Ã£o 1080p_000010.png": "a958ad2f1a6dce07f7fd89eaab49fc4a355c36a4ba6f5582a875e71608cb4a54",
+    "user/screenshots/2026-10-23-18-50-54/Cosmos2 Â· mediÃ§Ã£o 1080p_000011.png": "65a483f46069e44562964351e24355e6411443ee9c5040b7679a7ebfed2a9804",
+    "user/screenshots/2026-10-23-18-50-54/Cosmos2 Â· mediÃ§Ã£o 1080p_000012.png": "5dbbb92d69286139922582f56864daef216d357056ef1169b06a0a9cbc69351b",
+    "user/screenshots/2026-11-04-13-39-38/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "415421dd46b2de7fce176593d3525c2cc7f91aadc9ce47ca9670dc7fed33ea1d",
+    "user/screenshots/2026-11-04-13-39-38/Cosmos2 Â· mediÃ§Ã£o 1080p_000001.png": "415421dd46b2de7fce176593d3525c2cc7f91aadc9ce47ca9670dc7fed33ea1d",
+    "user/screenshots/2026-11-04-18-00-37/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "a807ce56bd7c3a99fdeaf873a7fa50b73bd03c575558a715e5212288868a3b88",
+    "user/screenshots/2026-11-04-18-00-37/Cosmos2 Â· mediÃ§Ã£o 1080p_000001.png": "7592b6a18e4d033007e1f3711313fad23668240ebaa72eba1a5ce05a7e4865fe",
+    "user/screenshots/2026-11-04-18-00-37/Cosmos2 Â· mediÃ§Ã£o 1080p_000002.png": "a983864172ce9f707c32602cf36b8eb50aef10efc291c18a028040e510ca31ce",
+    "user/screenshots/2026-11-04-18-00-37/Cosmos2 Â· mediÃ§Ã£o 1080p_000003.png": "3682aebb883e4386af287167828b703e45f86cccbc27772f5e7e8c9c6d9eb59f",
+    "user/screenshots/2026-11-04-18-00-37/Cosmos2 Â· mediÃ§Ã£o 1080p_000004.png": "a28de059e21c114a0b0fdcfcb24233f6f52fe2a1da728e14194947e8f87f5375",
+    "user/screenshots/2026-11-04-18-00-37/Cosmos2 Â· mediÃ§Ã£o 1080p_000005.png": "b7a3d4fc0fca9d50513334919a93306a66e59fdd1ce248fad4c8eb6133285cb7",
+    "user/screenshots/2026-11-04-18-00-37/Cosmos2 Â· mediÃ§Ã£o 1080p_000006.png": "e6f7222b59827289d60740be9f66320dbc7a7227c6439c6f1f782b79c286184a",
+    "user/screenshots/2026-11-04-18-00-37/Cosmos2 Â· mediÃ§Ã£o 1080p_000007.png": "415421dd46b2de7fce176593d3525c2cc7f91aadc9ce47ca9670dc7fed33ea1d",
+    "user/screenshots/2026-11-04-18-00-37/Cosmos2 Â· mediÃ§Ã£o 1080p_000008.png": "fdb95258c37f8d9de45177b3f8443f2c24879ec234d82cc496e23bc3e44f7a7f",
+    "user/screenshots/2026-11-04-18-00-37/Cosmos2 Â· mediÃ§Ã£o 1080p_000009.png": "6dbd79f9b37a681cd8c2b6b11a28ad505e32e0d36713eaae7aba233c3a083fff",
+    "user/screenshots/2026-11-04-18-00-37/Cosmos2 Â· mediÃ§Ã£o 1080p_000010.png": "52962aa0cb45a0ded524ed1aef1e1adfeca787b5286a6d8ffa38b6677a5d5008",
+    "user/screenshots/2026-11-04-18-00-37/Cosmos2 Â· mediÃ§Ã£o 1080p_000011.png": "dd5df090edc7c0f9132049df8f7c074424e67a21b50a94cc189be6b9b27c491c",
+    "user/screenshots/2026-11-04-18-00-37/Cosmos2 Â· mediÃ§Ã£o 1080p_000012.png": "fc3f88db214119af24ed9e27524407513109f59486883c01b09dbeb73da3457e",
+    "user/screenshots/2026-11-04-18-00-37/Cosmos2 Â· mediÃ§Ã£o 1080p_000013.png": "264fe0cb0edf6ef2e4f487bec1e49668fbea608849f7611fdf3a819044ccb167",
+    "user/screenshots/2026-11-04-18-00-37/Cosmos2 Â· mediÃ§Ã£o 1080p_000014.png": "5d006461e79a005728f2e5513b251d109d444c023c77ee93adb35a282bc206e7",
+    "user/screenshots/2026-11-04-18-00-37/Cosmos2 Â· mediÃ§Ã£o 1080p_000015.png": "9922945dae0ae4cfc1fba8e586f7d01d60f657d53182b909093d391e3d45cbfd",
+    "user/screenshots/2026-11-04-18-10-58/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "1f6e2ed3b4976e1240bbca0cd8f1cc7c250e9690606b6b021860459b307c385e",
+    "user/screenshots/2026-11-04-18-24-24/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "d3e301bae4a586e28d0820b76dd36ae626ec683e6001df4d7bba27c16a475db4",
+    "user/screenshots/2026-11-05-00-09-20/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "360e66e31eb3336e53128ccb0de1aa4f70f8712da587ed126e89aa7018d82b7e",
+    "user/screenshots/2026-11-05-00-09-20/Cosmos2 Â· mediÃ§Ã£o 1080p_000001.png": "6efdd97f3e23fc821017032212ca343e150550d4d31bc7dc85e7374e37329d1b",
+    "user/screenshots/2026-11-05-00-09-20/Cosmos2 Â· mediÃ§Ã£o 1080p_000002.png": "fb8373ec292ef401d0ab68c0caf67532896fb9d93a61e9674e72cb780d963e05",
+    "user/screenshots/2026-11-05-00-09-20/Cosmos2 Â· mediÃ§Ã£o 1080p_000003.png": "b8cc85e87db0f0ec77557fba9ad47aaaa61a4fd77122f4d704a123be4a6d63ec",
+    "user/screenshots/2026-11-05-00-09-20/Cosmos2 Â· mediÃ§Ã£o 1080p_000004.png": "71aa19621a9479aaa74dfec83696ade55e13f033a4c8dcfcad4416a4c3991475",
+    "user/screenshots/2026-11-05-00-09-20/Cosmos2 Â· mediÃ§Ã£o 1080p_000005.png": "4cfc0c13321bebd4bbdb70cc53fd3408759de822994191a0e11f838189e66906",
+    "user/screenshots/2026-11-05-00-12-11/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "360e66e31eb3336e53128ccb0de1aa4f70f8712da587ed126e89aa7018d82b7e",
+    "user/screenshots/2026-11-05-00-12-11/Cosmos2 Â· mediÃ§Ã£o 1080p_000001.png": "6efdd97f3e23fc821017032212ca343e150550d4d31bc7dc85e7374e37329d1b",
+    "user/screenshots/2026-11-05-00-12-11/Cosmos2 Â· mediÃ§Ã£o 1080p_000002.png": "fb8373ec292ef401d0ab68c0caf67532896fb9d93a61e9674e72cb780d963e05",
+    "user/screenshots/2026-11-05-00-12-11/Cosmos2 Â· mediÃ§Ã£o 1080p_000003.png": "b8cc85e87db0f0ec77557fba9ad47aaaa61a4fd77122f4d704a123be4a6d63ec",
+    "user/screenshots/2026-11-05-00-12-11/Cosmos2 Â· mediÃ§Ã£o 1080p_000004.png": "71aa19621a9479aaa74dfec83696ade55e13f033a4c8dcfcad4416a4c3991475",
+    "user/screenshots/2026-11-05-00-12-11/Cosmos2 Â· mediÃ§Ã£o 1080p_000005.png": "4cfc0c13321bebd4bbdb70cc53fd3408759de822994191a0e11f838189e66906",
+    "user/screenshots/2026-11-05-00-14-41/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "a5b83e3c502c05f84586cab883ec6614b747f3476bc2cd936b3a91104e461a27",
+    "user/screenshots/2026-11-05-00-14-41/Cosmos2 Â· mediÃ§Ã£o 1080p_000001.png": "6efdd97f3e23fc821017032212ca343e150550d4d31bc7dc85e7374e37329d1b",
+    "user/screenshots/2026-11-05-00-14-41/Cosmos2 Â· mediÃ§Ã£o 1080p_000002.png": "fb8373ec292ef401d0ab68c0caf67532896fb9d93a61e9674e72cb780d963e05",
+    "user/screenshots/2026-11-05-00-14-41/Cosmos2 Â· mediÃ§Ã£o 1080p_000003.png": "b8cc85e87db0f0ec77557fba9ad47aaaa61a4fd77122f4d704a123be4a6d63ec",
+    "user/screenshots/2026-11-05-00-14-41/Cosmos2 Â· mediÃ§Ã£o 1080p_000004.png": "71aa19621a9479aaa74dfec83696ade55e13f033a4c8dcfcad4416a4c3991475",
+    "user/screenshots/2026-11-05-00-14-41/Cosmos2 Â· mediÃ§Ã£o 1080p_000005.png": "4cfc0c13321bebd4bbdb70cc53fd3408759de822994191a0e11f838189e66906",
+    "user/screenshots/2026-11-05-06-58-16/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "a5b83e3c502c05f84586cab883ec6614b747f3476bc2cd936b3a91104e461a27",
+    "user/screenshots/2026-11-05-06-58-16/Cosmos2 Â· mediÃ§Ã£o 1080p_000001.png": "6efdd97f3e23fc821017032212ca343e150550d4d31bc7dc85e7374e37329d1b",
+    "user/screenshots/2026-11-05-06-58-16/Cosmos2 Â· mediÃ§Ã£o 1080p_000002.png": "fb8373ec292ef401d0ab68c0caf67532896fb9d93a61e9674e72cb780d963e05",
+    "user/screenshots/2026-11-05-06-58-16/Cosmos2 Â· mediÃ§Ã£o 1080p_000003.png": "b8cc85e87db0f0ec77557fba9ad47aaaa61a4fd77122f4d704a123be4a6d63ec",
+    "user/screenshots/2026-11-05-06-58-16/Cosmos2 Â· mediÃ§Ã£o 1080p_000004.png": "71aa19621a9479aaa74dfec83696ade55e13f033a4c8dcfcad4416a4c3991475",
+    "user/screenshots/2026-11-05-06-58-16/Cosmos2 Â· mediÃ§Ã£o 1080p_000005.png": "4cfc0c13321bebd4bbdb70cc53fd3408759de822994191a0e11f838189e66906",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "3bdac2e2ec864babf58663620b391a7f77ceeca3a4e781e09538aab81d8f869e",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000001.png": "641de73bbcf9819588061bb381f1c05871dfd53beddaf961d61c48939bee76eb",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000002.png": "6c23a499fcb955be115d558ffd044736929b0196478552e89c054c3a68cb8205",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000003.png": "229be8ff5beb0259745441aed86ee7c6a20f0b72a4d93ecd0e8c85bcbea23464",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000004.png": "4caf80a7557d09f2486385aef5f398530c2493444e565b64a50f64d09c4dc0c5",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000005.png": "68a8fd7313358cf9a6b75d878bce7c206c8e442098427430b3a4679c8fe58cc4",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000006.png": "ea03063ce5ae1d8bb07257e4035ed87b1fe552f0ea0f26fd3333e3ab537ad106",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000007.png": "87060fd428521492b0b4f75d6aa6da0e77c2fa14c6ac8023b69bd67b45bff71a",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000008.png": "1de395205daf8e644fa8c6964cd3e6ab9aa251682264bc7ae36520fcddd1d866",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000009.png": "4e6701c82e3bccc82c91c37dd62eea1962d237de316be3b1ac564ca4638b3a4f",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000010.png": "5d0661a1c39ce3117f761a68742bd1bf2f2e7fe5d80a482ce997939746a231b1",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000011.png": "fb77a820a0c5d27520ff38fee93b172c88b9e4701c9e8177b7ce87c6fb388660",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000012.png": "04bf6d0318e67862018c4b361b42e933588950e9a3a39637a584621ce217429a",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000013.png": "6d9bb3d124df850ab0c61fa9c69eeb6be8709b7f3cd8d293fff577472bfcdc3b",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000014.png": "860f6ddd16ccf542c1bdd4a8e21041253f714ad88387cc8dd7a9431088f90893",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000015.png": "89d1fa2b7c26569ffc4b8d48dd4ee1ff312fe38e2666541a848d0e3fa40e8d9c",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000016.png": "d972fa596b0843567a85dec1ebec5a347d17c26de0b3df528e83aa0d93219592",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000017.png": "522ea6a45b5aaf0e573171b59e4c64c7379546e951a00bda2badeff8158a2c7d",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000018.png": "1c1f42518d0de8a17edeefbd736d0a80db655868d64eea270dcf5f827f29a448",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000019.png": "39b5d5fea1f771f692cd0781bd168aa31496b1bf426c18e8beb9a42b029eb28a",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000020.png": "1287982671963ecca41d57643e532b411c88b5c66fe8097323e2bc471c32aaea",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000021.png": "dcb371bca94d52f0924ce976109396f0d5c4ccf7ab1cf5f4468e1c2d499d3362",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000022.png": "893c5a045aac0f5f40c786a638fc6a7d733f2c74de32daa3fc76cded9b9abbd8",
+    "user/screenshots/2026-11-11-13-08-04/Cosmos2 Â· mediÃ§Ã£o 1080p_000023.png": "6ce3c5139b9c3399614654b8c18633b8311873a4a682d2317f472fbe4d2eac9e",
+    "user/screenshots/2026-11-11-18-25-32/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "082c242b418d68d538dd7189e1d8876e0ee122640635fe77b456f1b1a64966a3",
+    "user/screenshots/2026-11-11-18-25-32/Cosmos2 Â· mediÃ§Ã£o 1080p_000001.png": "0e861ea18cee29906b616dc001ec2fa8169bda0f0b5dfbdebff19740b2f6d72a",
+    "user/screenshots/2026-11-11-18-25-32/Cosmos2 Â· mediÃ§Ã£o 1080p_000002.png": "7d32dcc3dafad4dfe09cad55e0a25882c808f0266ce5121164ffc27bfcf52e32",
+    "user/screenshots/2026-11-11-18-25-32/Cosmos2 Â· mediÃ§Ã£o 1080p_000003.png": "821292366ed106059de7234be59769756598c45984ab28a91e3d5440ab24b002",
+    "user/screenshots/2026-11-11-18-25-32/Cosmos2 Â· mediÃ§Ã£o 1080p_000004.png": "e448d6549f0f1b1260035afde5a2c2fb41d7abf05a13655c3335bc27618ae7fa",
+    "user/screenshots/2026-11-11-18-25-32/Cosmos2 Â· mediÃ§Ã£o 1080p_000005.png": "532b80da275860fd06e10419333eb652f7cf47622feee7ffcae5b03777559509",
+    "user/screenshots/2026-11-11-18-25-32/Cosmos2 Â· mediÃ§Ã£o 1080p_000006.png": "aea636b8162ab67d406422e8c8cf5d6c4c0141681a8e376be81321cb301ebb9c",
+    "user/screenshots/2026-11-11-18-25-32/Cosmos2 Â· mediÃ§Ã£o 1080p_000007.png": "504e03b97807e507601e981f31d7d52846c527baae5db155533eda1f40686b15",
+    "user/screenshots/2026-11-11-18-25-32/Cosmos2 Â· mediÃ§Ã£o 1080p_000008.png": "6a46609b2a4c230fb85165808c8ce3109d24d037667a49825bf46e51ac29bd78",
+    "user/screenshots/2026-11-11-18-25-32/Cosmos2 Â· mediÃ§Ã£o 1080p_000009.png": "7225206aacd14263e6f6f9579cd90f752984f6b7ba3c96471c10b5d809d440d4",
+    "user/screenshots/2026-11-11-18-25-32/Cosmos2 Â· mediÃ§Ã£o 1080p_000010.png": "8f41e9fdb063bed5540063a1b2808daa53e4f527ff3de0f7d65e2787fca0360c",
+    "user/screenshots/2026-11-11-18-25-32/Cosmos2 Â· mediÃ§Ã£o 1080p_000011.png": "b1037bcdf6fb5771d2562d1fe320891fa0f5b779a845707a4a3192df875b62f7",
+    "user/screenshots/2026-11-11-18-55-52/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "87ed4e4c1b264ad8e2fe68a66e32a4eeaf9950b6355d6bb8520db003fe65276c",
+    "user/screenshots/2026-11-11-18-55-52/Cosmos2 Â· mediÃ§Ã£o 1080p_000001.png": "8b7fd79b2c57d1f094edc11bd670384c464fcfa6785533ccce2b70aa508fb998",
+    "user/screenshots/2026-11-11-18-55-52/Cosmos2 Â· mediÃ§Ã£o 1080p_000002.png": "8813d3f718d38d2a5508b5ca52693a1e4fbc4b938a53048745ecf043c3d915ba",
+    "user/screenshots/2026-11-11-18-55-52/Cosmos2 Â· mediÃ§Ã£o 1080p_000003.png": "2c493559d3d994042369212feab3608f07368cf65762ef05983496fc731a0f11",
+    "user/screenshots/2026-11-11-18-55-52/Cosmos2 Â· mediÃ§Ã£o 1080p_000004.png": "db00f73bc04db56b6412e93c913854b25f6cc23b46d779315e82777d94947b29",
+    "user/screenshots/2026-11-11-18-55-52/Cosmos2 Â· mediÃ§Ã£o 1080p_000005.png": "940557fccda9dc28f0d433a47538929015837ee8edcb7a368a1509f6d3ac51ea",
+    "user/screenshots/2026-11-11-18-55-52/Cosmos2 Â· mediÃ§Ã£o 1080p_000006.png": "a539be4a25c8fd83e5c3ce121c0b35def7545b94e53b0786d3e5d3651def90f3",
+    "user/screenshots/2026-11-11-18-55-52/Cosmos2 Â· mediÃ§Ã£o 1080p_000007.png": "0edc03dc61b90dd42f7289a04d89ba5f08dbea7d182b2f67824772e6328446cb",
+    "user/screenshots/2026-11-11-18-55-52/Cosmos2 Â· mediÃ§Ã£o 1080p_000008.png": "bee7ab1118d5266a93b7833b371b4eb41df1bc54ebabef09efdc625361b54475",
+    "user/screenshots/2026-11-11-18-55-52/Cosmos2 Â· mediÃ§Ã£o 1080p_000009.png": "0eb2d74eb7774ab592928fd16bea801d769c76a517f672e48e4a1314493b3fc0",
+    "user/screenshots/2026-11-11-18-55-52/Cosmos2 Â· mediÃ§Ã£o 1080p_000010.png": "dcee9d45dcc39e2593e45c68366da2d6ae26647c7eec7a215d6e075014e67057",
+    "user/screenshots/2026-11-11-18-55-52/Cosmos2 Â· mediÃ§Ã£o 1080p_000011.png": "95f741bb91ac95d2b65085943ed25e9c3f1b4bcb35dd1d2b0d06207398831c38",
+    "user/screenshots/2026-11-11-18-55-52/Cosmos2 Â· mediÃ§Ã£o 1080p_000012.png": "ca032d4f617a5b239196baad37a5780e1bb1146940fd4e1d2826d448fef0f8a0",
+    "user/screenshots/2026-11-11-18-55-52/Cosmos2 Â· mediÃ§Ã£o 1080p_000013.png": "476a8afc58ce800451f79c01f761c4590c8f7b549ed7d626b1733ceff68e8783",
+    "user/screenshots/2026-11-11-18-55-52/Cosmos2 Â· mediÃ§Ã£o 1080p_000014.png": "d49a94550f8062edd50da84e7b1aefb2f57cc065c8353219f4da5ce15a9cdc36",
+    "user/screenshots/2026-11-11-18-55-52/Cosmos2 Â· mediÃ§Ã£o 1080p_000015.png": "eb676c09ddf92eac25dea5282da789df88835908b68c47e26db5bef6c62c7bfe",
+    "user/screenshots/2026-11-11-23-22-47/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "90441681bff707f85fe0488982d6265577d439cb413698ed7d92c425934374e8",
+    "user/screenshots/2026-11-11-23-22-47/Cosmos2 Â· mediÃ§Ã£o 1080p_000001.png": "6d4a2f6581b26499fb4b3abad1a2d0a5671c82fafba01c837723f3fb556df23d",
+    "user/screenshots/2026-11-11-23-22-47/Cosmos2 Â· mediÃ§Ã£o 1080p_000002.png": "d2425dccdb1cc49e3d6c5b0595609aa81227b4316282082eb79518759e9d2d35",
+    "user/screenshots/2026-11-11-23-22-47/Cosmos2 Â· mediÃ§Ã£o 1080p_000003.png": "f6c950f26b7530408ccd26c244181c999d5068ac62e9d875b1934ddaffd8c7a1",
+    "user/screenshots/2026-11-11-23-22-47/Cosmos2 Â· mediÃ§Ã£o 1080p_000004.png": "c062e0a912cac0b5c27668b5ffbe1d393980d95de9a116497e862e4d2ca603c9",
+    "user/screenshots/2026-11-11-23-22-47/Cosmos2 Â· mediÃ§Ã£o 1080p_000005.png": "a539be4a25c8fd83e5c3ce121c0b35def7545b94e53b0786d3e5d3651def90f3",
+    "user/screenshots/2026-11-11-23-22-47/Cosmos2 Â· mediÃ§Ã£o 1080p_000006.png": "0c80793f0fbfbb8dc66c186ba2de31e9c15eb3c531d77b25e0cedc32188ca5c9",
+    "user/screenshots/2026-11-12-08-35-17/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "4ffe2c54bd951148afc46f62c1e6edf890f68092b0d9e778b7aff145d40259a0",
+    "user/screenshots/2026-11-12-08-35-17/Cosmos2 Â· mediÃ§Ã£o 1080p_000001.png": "939d053df8d3dc8492adb27ec72d1aef3dd20c8f16838f120f028799a7c95ee3",
+    "user/screenshots/2026-11-12-08-35-17/Cosmos2 Â· mediÃ§Ã£o 1080p_000002.png": "c02ab1e626ed5a212f5e7d141478b7b835aea5425103d85decbd41205af597f9",
+    "user/screenshots/2026-11-12-08-35-17/Cosmos2 Â· mediÃ§Ã£o 1080p_000003.png": "68820178fdae65a884066b95270497c92baf626ee42e8de1f12e66ee6b2a90e7",
+    "user/screenshots/2026-11-12-08-35-17/Cosmos2 Â· mediÃ§Ã£o 1080p_000004.png": "05cd936d2e885d38576a51f7abff4f1410b924e7811b1e36a6076e6283f3603c",
+    "user/screenshots/2026-11-12-08-35-17/Cosmos2 Â· mediÃ§Ã£o 1080p_000005.png": "8ac9639af8708d847faf292a0860d4ea51477b08cd4f45b05aa8262bfc7899d9",
+    "user/screenshots/2026-11-12-08-43-30/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "3e896b5467f703378c122e0dd54d30acf12f9e1e1662d6af8978f1fa99ae864b",
+    "user/screenshots/2026-11-12-08-43-30/Cosmos2 Â· mediÃ§Ã£o 1080p_000001.png": "58210eedbd3b78b7e63065468af726c37be143eb37f6d09914a0b724cd1d7ec1",
+    "user/screenshots/2026-11-12-08-43-30/Cosmos2 Â· mediÃ§Ã£o 1080p_000002.png": "ae5bf0c653a2b8a686a35f0ad31a4513006cc1b8057673b9f3e783ffb60dc80b",
+    "user/screenshots/2026-11-12-08-43-30/Cosmos2 Â· mediÃ§Ã£o 1080p_000003.png": "81395f29c44a16386eb8d4030d83b050e583b4293e3ce476f351c561ca57c135",
+    "user/screenshots/2026-11-12-08-43-30/Cosmos2 Â· mediÃ§Ã£o 1080p_000004.png": "d593bdfcb45a3719df1d50808c85d23a0e4685b96d593c68d1a1673e234cbe1b",
+    "user/screenshots/2026-11-12-08-43-30/Cosmos2 Â· mediÃ§Ã£o 1080p_000005.png": "a079aa823f00a5e205cbb4d61214f28aa6a017d558c459961f02560097aa00d7",
+    "user/screenshots/2026-11-12-08-43-30/Cosmos2 Â· mediÃ§Ã£o 1080p_000006.png": "93f2bbc877435e681f5ad5f4b5a84f60b4d19516501fe94118c35bb12953c0d1",
+    "user/screenshots/2026-11-13-09-10-34/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "9773912dafb20aa06146e13ca3762ec1fe579f7be00f7ab103c3aeed290a80a0",
+    "user/screenshots/2026-11-13-09-10-34/Cosmos2 Â· mediÃ§Ã£o 1080p_000001.png": "e2b7839bdc886dc68d5273639b126724a53b3436cea8773703e4c117c27fe823",
+    "user/screenshots/2026-11-13-09-10-34/Cosmos2 Â· mediÃ§Ã£o 1080p_000002.png": "058d30e03474c6ade81bf7d3ad75b3185c3507df32f9d4e471a3097f4aaad86b",
+    "user/screenshots/2026-11-13-09-10-34/Cosmos2 Â· mediÃ§Ã£o 1080p_000003.png": "93f2bbc877435e681f5ad5f4b5a84f60b4d19516501fe94118c35bb12953c0d1",
+    "user/screenshots/2026-11-13-09-10-34/Cosmos2 Â· mediÃ§Ã£o 1080p_000004.png": "a008e4a2ba6c7d6c32b521d87b0c1b47d7149c5939bf3a301bdaf2ef0df51dde",
+    "user/screenshots/2026-11-13-09-10-34/Cosmos2 Â· mediÃ§Ã£o 1080p_000005.png": "e9ce583a6f4a5952bf76e4d2cc92610e7477aef7966f0953e883c0090924f3ed",
+    "user/screenshots/2026-11-13-09-10-34/Cosmos2 Â· mediÃ§Ã£o 1080p_000006.png": "5a2f54b6512bbd527f903c2afaae9cb0987e493a271331c0acac2eea724d2eee",
+    "user/screenshots/2026-11-13-09-10-34/Cosmos2 Â· mediÃ§Ã£o 1080p_000007.png": "50e24131757f0da624d5aeb13005e3130ca032c7cb6f1ce982e5b59b4c2549d5",
+    "user/screenshots/2026-11-13-09-10-34/Cosmos2 Â· mediÃ§Ã£o 1080p_000008.png": "dce8f7c86513f19f1950e77eb1559eb94b0a2de3021922159bfc52f46eeb42d0",
+    "user/screenshots/2026-11-13-09-10-34/Cosmos2 Â· mediÃ§Ã£o 1080p_000009.png": "27c3d167e78aa43f55d48dfd8c562c971faba8f342302ba38d10da27684b5421",
+    "user/screenshots/2026-11-13-09-10-34/Cosmos2 Â· mediÃ§Ã£o 1080p_000010.png": "3e70a6e67d527a0ddd8e70ea28a18dde7c93d3588d9f1ddcf0457b8a9f2bc67c",
+    "user/screenshots/2026-11-13-09-10-34/Cosmos2 Â· mediÃ§Ã£o 1080p_000011.png": "2011c72f673e44a9ac2f88dfad9b937832bc4a99515ceaa1ec713cbf3c730026",
+    "user/screenshots/2026-11-13-09-10-34/Cosmos2 Â· mediÃ§Ã£o 1080p_000012.png": "49743fd32b965f71a510d8d94c8e41b2a3173d5c0243f0d51d2d7260a82743a9",
+    "user/screenshots/2026-11-13-09-10-34/Cosmos2 Â· mediÃ§Ã£o 1080p_000013.png": "b05ed18ef9691b73983b6ed4b826d1611947aa22e411090caaeab4b6b1bb5762",
+    "user/screenshots/2026-11-13-09-10-34/Cosmos2 Â· mediÃ§Ã£o 1080p_000014.png": "a1dc9ebec70e17d53adbd964c0f1a85f780d9e5c0dfbc042e82bae10df662882",
+    "user/screenshots/2026-11-13-09-10-34/Cosmos2 Â· mediÃ§Ã£o 1080p_000015.png": "3bb0c9e262c01acb63181bbbc115d8ecaf57f95015e19bffe6085cce449eb506",
+    "user/screenshots/2026-11-13-09-10-34/Cosmos2 Â· mediÃ§Ã£o 1080p_000016.png": "7335cecc490bd32971cc5f28b7c650bd7fe4a5084292d60f401a444a1ec084cc",
+    "user/screenshots/2026-11-13-09-10-34/Cosmos2 Â· mediÃ§Ã£o 1080p_000017.png": "e52925e3e4d36e02555fd47d98e3b253a993f2ffa4bdc8999894192120b59f92",
+    "user/screenshots/2026-11-13-09-10-34/Cosmos2 Â· mediÃ§Ã£o 1080p_000018.png": "2ec5a9c210aa0ab0d260a45e60522b9d8d53f3c8ad0aad9e962a8084518d9bd4",
+    "user/screenshots/2026-11-13-09-10-34/Cosmos2 Â· mediÃ§Ã£o 1080p_000019.png": "9b1cbae2beb999def302bc42601f50c416d518d4858503c82fc76fbf2b505929",
+    "user/screenshots/2026-11-13-09-16-21/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "2774517c1dd60afb4c105d1632c328c3339dffca2eda473e5fb3b160f5c7b17e",
+    "user/screenshots/2026-11-13-09-16-21/Cosmos2 Â· mediÃ§Ã£o 1080p_000001.png": "238f4e67adc65c8aa0b8177f19fda9f8f0425d4ee8d451bc993042aff7b2b928",
+    "user/screenshots/2026-11-13-09-16-21/Cosmos2 Â· mediÃ§Ã£o 1080p_000002.png": "c347fa8e81b7c62281d4d9704cc6183affd6bec44fea9e79a0266c08b945a0ea",
+    "user/screenshots/2026-11-13-09-16-21/Cosmos2 Â· mediÃ§Ã£o 1080p_000003.png": "8b0706f84c88069d71363228d567e97574171cc6b233ece6d645cbcd21f355a6",
+    "user/screenshots/2026-11-13-09-16-21/Cosmos2 Â· mediÃ§Ã£o 1080p_000004.png": "0939d076b6a97d9c136d52d2e5abb5c8664ad538d89c57c236977f173ac6d9a4",
+    "user/screenshots/2026-11-13-09-16-21/Cosmos2 Â· mediÃ§Ã£o 1080p_000005.png": "923dba3a62db84286e2974ee4f56bee43f8de9ede29392d5099f84a88248ab46",
+    "user/screenshots/2026-11-13-09-16-21/Cosmos2 Â· mediÃ§Ã£o 1080p_000006.png": "774e9195266b40af41663d5bf525f6bb1e90e442a0da4303854a071f84bf7101",
+    "user/screenshots/2026-11-13-09-16-21/Cosmos2 Â· mediÃ§Ã£o 1080p_000007.png": "7699ca137edecf4d8686958e63ff16038c1e14ea65a061739a0430f772802b07",
+    "user/screenshots/2026-11-13-09-16-21/Cosmos2 Â· mediÃ§Ã£o 1080p_000008.png": "ec2d87816971c2f171bd06d57c269d9ac3a9de6598007256c243974b744a4167",
+    "user/screenshots/2026-11-13-09-16-21/Cosmos2 Â· mediÃ§Ã£o 1080p_000009.png": "b2b670b36327d351f168c955872d8d03ddff56552e83573b78d8e4f474e65b15",
+    "user/screenshots/2026-11-13-09-16-21/Cosmos2 Â· mediÃ§Ã£o 1080p_000010.png": "d0b49ea584f04a3c3dcc7bab20b2551231e5bf51d0d06ba90c03643ba714e332",
+    "user/screenshots/2026-11-13-09-16-21/Cosmos2 Â· mediÃ§Ã£o 1080p_000011.png": "61e0cb732ee4cf4eecb8b405d0a9c97cd721790d2b03c224433e9e9d164946c2",
+    "user/screenshots/2026-11-13-09-16-21/Cosmos2 Â· mediÃ§Ã£o 1080p_000012.png": "ede9a0d331229d322e8b2df86e1afb70600a78b696f2620e287a6729e5754556",
+    "user/screenshots/2026-11-13-09-16-21/Cosmos2 Â· mediÃ§Ã£o 1080p_000013.png": "8171bc827a971cae0e159db9e27be304453864e476e06a2705da126bf5bf87d8",
+    "user/screenshots/2026-11-14-13-29-07/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "78217669929aa281cb8ca07dc4f1a56408362173690cfb4480c6fc008a39aeb8",
+    "user/screenshots/2026-11-14-13-29-07/Cosmos2 Â· mediÃ§Ã£o 1080p_000001.png": "a1691766371eec9e7291f809a8d5420e483520d6bd1a60ff616a84a8c4b6e8c7",
+    "user/screenshots/2026-11-14-13-29-07/Cosmos2 Â· mediÃ§Ã£o 1080p_000002.png": "a56f279969ac5cd33856262fa9f7c930328ca2ab4b3c8aa367e4ad0feec13a29",
+    "user/screenshots/2026-11-14-13-29-07/Cosmos2 Â· mediÃ§Ã£o 1080p_000003.png": "8bcc2e763e5677779ff2880fed170120d2e9660b8b68d17803132ff31ba7e470",
+    "user/screenshots/2026-11-14-13-30-58/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "7c7aaffe547f93206ecfc6b46295d6414683b624da33db5f713912ff881c819f",
+    "user/screenshots/2026-11-14-13-30-58/Cosmos2 Â· mediÃ§Ã£o 1080p_000001.png": "f3640dd59d6197b8ab3d27596fb3076ffc8834f96eab4999649e4666bbd0ea59",
+    "user/screenshots/2026-11-14-13-30-58/Cosmos2 Â· mediÃ§Ã£o 1080p_000002.png": "5d5ec23b86592fddd55ed8a23b0812a854f1a71bb95bb3404db70344dc0761d5",
+    "user/screenshots/2026-11-14-13-30-58/Cosmos2 Â· mediÃ§Ã£o 1080p_000003.png": "6f11d34ab93f9962f12b9a06d5cfbb5049f0be15fcf1f1529dfda91260f1e3f3",
+    "user/screenshots/2026-11-14-18-18-32/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "7c7aaffe547f93206ecfc6b46295d6414683b624da33db5f713912ff881c819f",
+    "user/screenshots/2026-11-14-18-18-32/Cosmos2 Â· mediÃ§Ã£o 1080p_000001.png": "f3640dd59d6197b8ab3d27596fb3076ffc8834f96eab4999649e4666bbd0ea59",
+    "user/screenshots/2026-11-14-18-18-32/Cosmos2 Â· mediÃ§Ã£o 1080p_000002.png": "5d5ec23b86592fddd55ed8a23b0812a854f1a71bb95bb3404db70344dc0761d5",
+    "user/screenshots/2026-11-14-18-18-32/Cosmos2 Â· mediÃ§Ã£o 1080p_000003.png": "6f11d34ab93f9962f12b9a06d5cfbb5049f0be15fcf1f1529dfda91260f1e3f3",
+    "user/screenshots/2026-11-14-18-31-09/Cosmos2 Â· mediÃ§Ã£o 1080p_000000.png": "e306716654d05fc1ea14eb348fe767da16549f2d2c0b630fffce905761762c83",
+    "user/screenshots/2026-11-14-18-31-09/Cosmos2 Â· mediÃ§Ã£o 1080p_000001.png": "1f53fc7812a1e5767d40d2361d48ecf094fc8e496753166b5736740c42498448",
+    "user/screenshots/2026-11-14-18-31-09/Cosmos2 Â· mediÃ§Ã£o 1080p_000002.png": "c0bc8e4320ef21db2c537f707f1625d82a0aa291cfaaa99757a12568ca11e1f3",
+    "user/screenshots/2026-11-14-18-31-09/Cosmos2 Â· mediÃ§Ã£o 1080p_000003.png": "bc452f8f89047d642b38fd15a5dc10177a9ba576d4dc7f90178832086c60dcc0",
+    "user/screenshots/2026-11-21-05-59-47/Cosmos2 â€” Atlas_000000.png": "258237dd0658585286e3c20a1a514f725b49c1e9b8e7e9b2cac14b9311de8b53"
+  },
+  "scope": "Original cmd delivery and original Forças fundamentais header; Windows option-list clicks, typing, picking, dragging and wheel at100/150%. DOM/HTTP observe only. No performance, integrated-panel or complete C2-14 acceptance.",
+  "source_archive_sha256": "da5639926d453accc49d4dfe8daae6b0b001ac0118d4ad7a4539a21c3c0bbfef",
+  "initial_root_state": {
+    "mode": "atlas",
+    "native_time": null
+  },
+  "step": "1:#save-forces",
+  "owner_phase_before": {
+    "system_id": "abe2511b219246869f3f8d493e78a9f5",
+    "revision": 3,
+    "time": 16.333333333333332,
+    "paused": true,
+    "bodies": [
+      {
+        "id": "exp:19bc450c015f4bcaac761ab6eaf5153b:naif:10",
+        "mass": 1.0000000003108473,
+        "position": [
+          0.5065679462909468,
+          -0.5130318354902692,
+          -0.23224140521310213
+        ],
+        "velocity": [
+          2.591581890432978e-05,
+          1.960278817480963e-05,
+          7.772255575995723e-06
+        ],
+        "name": "Sol",
+        "reference_id": "sol:naif:10",
+        "origin": {
+          "kind": "atlas_copy",
+          "source_branch_id": "19bc450c015f4bcaac761ab6eaf5153b"
+        },
+        "scene_node": "LabBody_5d7de2e0524344761156612d",
+        "label_node": "LabLabel_5d7de2e0524344761156612d",
+        "spin_node": "LabSpin_5d7de2e0524344761156612d",
+        "shape_node": "LabShape_5d7de2e0524344761156612d",
+        "applied_GM_m3_s2": 1.327124400412533e+20,
+        "attributes": {
+          "radius_m": null,
+          "radius_origin": {
+            "kind": "unknown"
+          },
+          "angular_velocity_rad_s": null,
+          "spin_origin": {
+            "kind": "unknown"
+          },
+          "orientation_reference_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orientation_epoch_model_time": 0.0,
+          "orientation_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "id": "exp:19bc450c015f4bcaac761ab6eaf5153b:naif:399",
+        "mass": 3.0034896166779844e-06,
+        "position": [
+          142.25778135827989,
+          42.58607528685744,
+          18.44987903281961
+        ],
+        "velocity": [
+          -0.027039831493687362,
+          0.07097965819818078,
+          0.030769170999207868
+        ],
+        "name": "Terra",
+        "reference_id": "sol:naif:399",
+        "origin": {
+          "kind": "atlas_copy",
+          "source_branch_id": "19bc450c015f4bcaac761ab6eaf5153b"
+        },
+        "scene_node": "LabBody_156b23bc97e8c1c0051654f3",
+        "label_node": "LabLabel_156b23bc97e8c1c0051654f3",
+        "spin_node": "LabSpin_156b23bc97e8c1c0051654f3",
+        "shape_node": "LabShape_156b23bc97e8c1c0051654f3",
+        "applied_GM_m3_s2": 398600435544000.0,
+        "attributes": {
+          "radius_m": null,
+          "radius_origin": {
+            "kind": "unknown"
+          },
+          "angular_velocity_rad_s": null,
+          "spin_origin": {
+            "kind": "unknown"
+          },
+          "orientation_reference_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orientation_epoch_model_time": 0.0,
+          "orientation_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "id": "exp:19bc450c015f4bcaac761ab6eaf5153b:naif:301",
+        "mass": 3.694303340365078e-08,
+        "position": [
+          141.93489787231357,
+          42.3955492997141,
+          18.332444904295755
+        ],
+        "velocity": [
+          -0.02557449634493525,
+          0.06888011964788956,
+          0.029740541450176575
+        ],
+        "name": "Lua",
+        "reference_id": "sol:naif:301",
+        "origin": {
+          "kind": "atlas_copy",
+          "source_branch_id": "19bc450c015f4bcaac761ab6eaf5153b"
+        },
+        "scene_node": "LabBody_c96957fe70a068fb3b2405f5",
+        "label_node": "LabLabel_c96957fe70a068fb3b2405f5",
+        "spin_node": "LabSpin_c96957fe70a068fb3b2405f5",
+        "shape_node": "LabShape_c96957fe70a068fb3b2405f5",
+        "applied_GM_m3_s2": 4902800104000.0,
+        "attributes": {
+          "radius_m": null,
+          "radius_origin": {
+            "kind": "unknown"
+          },
+          "angular_velocity_rad_s": null,
+          "spin_origin": {
+            "kind": "unknown"
+          },
+          "orientation_reference_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orientation_epoch_model_time": 0.0,
+          "orientation_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "id": "exp:19bc450c015f4bcaac761ab6eaf5153b:naif:599",
+        "mass": 0.0009545942482887844,
+        "position": [
+          -531.1161895560766,
+          537.2988193822084,
+          243.229324317932
+        ],
+        "velocity": [
+          -0.027062451199653215,
+          -0.02076119725567651,
+          -0.008239908404998369
+        ],
+        "name": "Júpiter",
+        "reference_id": "sol:naif:599",
+        "origin": {
+          "kind": "atlas_copy",
+          "source_branch_id": "19bc450c015f4bcaac761ab6eaf5153b"
+        },
+        "scene_node": "LabBody_d6925d1923ae74cf51345837",
+        "label_node": "LabLabel_d6925d1923ae74cf51345837",
+        "spin_node": "LabSpin_d6925d1923ae74cf51345837",
+        "shape_node": "LabShape_d6925d1923ae74cf51345837",
+        "applied_GM_m3_s2": 1.266865319003704e+17,
+        "attributes": {
+          "radius_m": null,
+          "radius_origin": {
+            "kind": "unknown"
+          },
+          "angular_velocity_rad_s": null,
+          "spin_origin": {
+            "kind": "unknown"
+          },
+          "orientation_reference_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orientation_epoch_model_time": 0.0,
+          "orientation_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "atlas_initial": {
+      "schema": 2,
+      "kind": "solar_four_physical_centers",
+      "version": "1.0.0",
+      "branch_id": "19bc450c015f4bcaac761ab6eaf5153b",
+      "contract": {
+        "schema": 2,
+        "frame": "initial_subset_barycenter_inertial_axes_J2000",
+        "units": {
+          "system": "canonical",
+          "G": 1.0
+        },
+        "model": "newtonian_point_masses",
+        "collisions": "disabled",
+        "integrator": "IAS15",
+        "epsilon": 1e-09,
+        "epoch": {
+          "utc": "2026-10-11T12:00:00.000Z",
+          "et_tdb_s": 844992069.1823514,
+          "origin": "explicit geometric coordinate epoch",
+          "utc_conversion": "naif0012 fixed leap-second table; future leaps unknown; pre-1972 UTC follows SPICE convention"
+        },
+        "time": "elapsed model time; epoch_et_tdb_s + t*time_unit_s; not a replacement for JPL ephemerides",
+        "jupiter_representation": "physical center599 and planet GM; no independent barycenter5 particle",
+        "excluded_influences": [
+          "demais planetas e luas, incluindo luas jovianas",
+          "asteroides e outros corpos menores",
+          "relatividade",
+          "multipolos e deformações de maré",
+          "campos EM e processos estelares",
+          "colisões"
+        ]
+      },
+      "physical_scale": {
+        "schema": 1,
+        "length_unit_m": 1000000000.0,
+        "nominal_GM_unit_m3_s2": 1.3271244e+20,
+        "G_m3_kg_s2": 6.6743e-11,
+        "G_standard_uncertainty": 1.5e-15,
+        "definition": "Fixed SI binding for the canonical point-mass experiment, not observed solar ephemerides; GM uses IAU2015 nominal solar mass parameter.",
+        "sources": [
+          "https://iauarchive.eso.org/static/resolutions/IAU2015_English.pdf",
+          "https://physics.nist.gov/cuu/pdf/wall_2022.pdf"
+        ],
+        "time_unit_s": 2745.0115932913473,
+        "mass_unit_kg": 1.988409870698051e+30,
+        "mass_unit_relative_standard_uncertainty": 2.2474266964325848e-05,
+        "velocity_unit_m_s": 364297.1863739823
+      },
+      "source": {
+        "model": "DE442s + original JUP365 planet599 subset",
+        "epoch": {
+          "utc": "2026-10-11T12:00:00.000Z",
+          "et_tdb_s": 844992069.1823514,
+          "origin": "explicit geometric coordinate epoch",
+          "utc_conversion": "naif0012 fixed leap-second table; future leaps unknown; pre-1972 UTC follows SPICE convention"
+        },
+        "frame": "J2000/ICRF",
+        "center_naif_id": "0",
+        "aberration": "NONE",
+        "provenance": {
+          "origin": "pinned geometric reference, not observations or an evolved experiment",
+          "kernel_sha256": {
+            "data/spice/naif0012.tls": "678e32bdb5a744117a467cd9601cd6b373f0e9bc9bbde1371d5eee39600a039b",
+            "data/spice/pck00011.tpc": "3dff7b1dbeceaa01f25467767d3fa25816051c85d162d1edf04acb310ee28bb1",
+            "data/spice/de442s.bsp": "54d97562a5b094d298b1b8eafa5a2e17e3e010ce85e1a366d07f003ad159323c",
+            "output/solar-integration-staging/jupiter-center-jup365-from-jup348.bsp": "15603bf73505af983a1a76bc45ed522d0962aa237ac48e8f96f98379637a5ea5"
+          },
+          "catalog_code_sha256": "a60dd2b73dbe9432039d3a618ea92e4bb878ba4c6ed998ca188c4b6e70057f22"
+        }
+      },
+      "reference_catalog": {
+        "schema": 1,
+        "kind": "solar_four_center_reference",
+        "version": "1.0.0",
+        "model": "DE442s + original JUP365 planet599 subset",
+        "epoch": {
+          "utc": "2026-10-11T12:00:00.000Z",
+          "et_tdb_s": 844992069.1823514,
+          "origin": "explicit geometric coordinate epoch",
+          "utc_conversion": "naif0012 fixed leap-second table; future leaps unknown; pre-1972 UTC follows SPICE convention"
+        },
+        "frame": "J2000/ICRF",
+        "center_naif_id": "0",
+        "aberration": "NONE",
+        "position_unit": "m",
+        "velocity_unit": "m/s",
+        "render_frame": "GALACTIC",
+        "j2000_to_render_frame": [
+          [
+            -0.054875539395742516,
+            -0.8734371047275961,
+            -0.4838349917700252
+          ],
+          [
+            0.49410945362774383,
+            -0.44482959429757496,
+            0.7469822486998919
+          ],
+          [
+            -0.8676661356833737,
+            -0.19807638961301985,
+            0.4559837945214199
+          ]
+        ],
+        "bodies": [
+          {
+            "id": "sol:naif:10",
+            "naif_id": "10",
+            "name": "Sol",
+            "entity_kind": "physical_body",
+            "position_m": [
+              -176817149.29512244,
+              -707414380.3156806,
+              -291488051.64201283
+            ],
+            "velocity_m_s": [
+              10.431637642443171,
+              4.199911992498089,
+              1.5769685448293278
+            ],
+            "GM": {
+              "value": 1.327124400412533e+20,
+              "unit": "m^3/s^2",
+              "uncertainty": null,
+              "origin": "JPL DE442 published model parameter, printed SI conversion",
+              "raw_value_km3_s2": "132712440041.253311",
+              "source_line": 49,
+              "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de442_tech-comments.txt",
+              "source_sha256": "1722f24a198fe54f8c25ae089ccfd06efd4bf22092e71da5d9d410040af5f666",
+              "source_resolution_m3_s2": 1000.0
+            },
+            "state_provider": {
+              "kind": "geometric_spice_chain",
+              "target_naif_id": "10",
+              "center_naif_id": "0",
+              "frame": "J2000/ICRF",
+              "aberration": "NONE",
+              "chain_naif_ids": [
+                "10",
+                "0"
+              ],
+              "kernels_sha256": {
+                "data/spice/naif0012.tls": "678e32bdb5a744117a467cd9601cd6b373f0e9bc9bbde1371d5eee39600a039b",
+                "data/spice/pck00011.tpc": "3dff7b1dbeceaa01f25467767d3fa25816051c85d162d1edf04acb310ee28bb1",
+                "data/spice/de442s.bsp": "54d97562a5b094d298b1b8eafa5a2e17e3e010ce85e1a366d07f003ad159323c"
+              },
+              "application_coverage_utc": [
+                "1950-01-01T00:00:00Z",
+                "2050-12-31T23:59:59Z"
+              ],
+              "coverage_policy": "intersection of every SPK link, restricted to the application interval",
+              "source_uncertainty": null,
+              "uncertainty_reason": "Observational uncertainty not propagated locally."
+            },
+            "coverage_et_s": [
+              [
+                -1577879958.8160586,
+                1609416068.1839058
+              ]
+            ],
+            "shape": {
+              "value": null,
+              "reason": "Geometria científica ainda não adotada para este cadastro; marcador gráfico separado."
+            },
+            "rotation": {
+              "frame": null,
+              "model": null,
+              "body_to_j2000": null,
+              "precise_orientation": false,
+              "reason": "PCK geral; sem EOP/ITRF preciso e sem adoção das convenções magnéticas JRM33."
+            },
+            "capabilities": {
+              "gravity": {
+                "status": "available_reference",
+                "model": "Newtonian point centers",
+                "version": null,
+                "reason": "Estado e GM disponíveis para uma cópia dinâmica reduzida.",
+                "epoch": {
+                  "utc": "2026-10-11T12:00:00.000Z",
+                  "et_tdb_s": 844992069.1823514,
+                  "origin": "explicit geometric coordinate epoch",
+                  "utc_conversion": "naif0012 fixed leap-second table; future leaps unknown; pre-1972 UTC follows SPICE convention"
+                },
+                "frame": "J2000/ICRF",
+                "domain": "Quatro centros pontuais, sem relatividade/multipolos.",
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": [
+                  "state",
+                  "GM"
+                ]
+              },
+              "magnetism": {
+                "status": "unavailable",
+                "model": null,
+                "version": null,
+                "reason": "Campo solar e plasma não adotados nesta candidata.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              },
+              "strong_processes": {
+                "status": "available_bench",
+                "model": "pp-I/CNO-I",
+                "version": null,
+                "reason": "Bancada separada; sem inventário isotópico ou resposta estrutural do corpo.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              },
+              "weak_processes": {
+                "status": "available_bench",
+                "model": "pp-I/CNO-I and beta decay benches",
+                "version": null,
+                "reason": "Bancada separada; sem inventário isotópico ou transporte de neutrinos.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              }
+            }
+          },
+          {
+            "id": "sol:naif:399",
+            "naif_id": "399",
+            "name": "Terra",
+            "entity_kind": "physical_body",
+            "position_m": [
+              142010760173.79904,
+              41230953228.36009,
+              17887445563.447414
+            ],
+            "velocity_m_s": [
+              -9594.70764745716,
+              25931.33796021983,
+              11241.190603882991
+            ],
+            "GM": {
+              "value": 398600435544000.0,
+              "unit": "m^3/s^2",
+              "uncertainty": null,
+              "origin": "JPL DE442 published model parameter, printed SI conversion",
+              "raw_value_km3_s2": "398600.435544",
+              "source_line": 42,
+              "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de442_tech-comments.txt",
+              "source_sha256": "1722f24a198fe54f8c25ae089ccfd06efd4bf22092e71da5d9d410040af5f666",
+              "source_resolution_m3_s2": 1000.0
+            },
+            "state_provider": {
+              "kind": "geometric_spice_chain",
+              "target_naif_id": "399",
+              "center_naif_id": "0",
+              "frame": "J2000/ICRF",
+              "aberration": "NONE",
+              "chain_naif_ids": [
+                "399",
+                "3",
+                "0"
+              ],
+              "kernels_sha256": {
+                "data/spice/naif0012.tls": "678e32bdb5a744117a467cd9601cd6b373f0e9bc9bbde1371d5eee39600a039b",
+                "data/spice/pck00011.tpc": "3dff7b1dbeceaa01f25467767d3fa25816051c85d162d1edf04acb310ee28bb1",
+                "data/spice/de442s.bsp": "54d97562a5b094d298b1b8eafa5a2e17e3e010ce85e1a366d07f003ad159323c"
+              },
+              "application_coverage_utc": [
+                "1950-01-01T00:00:00Z",
+                "2050-12-31T23:59:59Z"
+              ],
+              "coverage_policy": "intersection of every SPK link, restricted to the application interval",
+              "source_uncertainty": null,
+              "uncertainty_reason": "Observational uncertainty not propagated locally."
+            },
+            "coverage_et_s": [
+              [
+                -1577879958.8160586,
+                1609416068.1839058
+              ]
+            ],
+            "shape": {
+              "value": null,
+              "reason": "Geometria científica ainda não adotada para este cadastro; marcador gráfico separado."
+            },
+            "rotation": {
+              "frame": "IAU_EARTH",
+              "model": "general PCK00011",
+              "body_to_j2000": [
+                [
+                  -0.9416892898556734,
+                  0.3364736328717559,
+                  0.0026030276987506567
+                ],
+                [
+                  -0.33647479191255186,
+                  -0.9416924733407406,
+                  -7.797657424713633e-06
+                ],
+                [
+                  0.002448627885689379,
+                  -0.0008831961737625521,
+                  0.9999966120872591
+                ]
+              ],
+              "precise_orientation": false,
+              "reason": "PCK geral; sem EOP/ITRF preciso e sem adoção das convenções magnéticas JRM33."
+            },
+            "capabilities": {
+              "gravity": {
+                "status": "available_reference",
+                "model": "Newtonian point centers",
+                "version": null,
+                "reason": "Estado e GM disponíveis para uma cópia dinâmica reduzida.",
+                "epoch": {
+                  "utc": "2026-10-11T12:00:00.000Z",
+                  "et_tdb_s": 844992069.1823514,
+                  "origin": "explicit geometric coordinate epoch",
+                  "utc_conversion": "naif0012 fixed leap-second table; future leaps unknown; pre-1972 UTC follows SPICE convention"
+                },
+                "frame": "J2000/ICRF",
+                "domain": "Quatro centros pontuais, sem relatividade/multipolos.",
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": [
+                  "state",
+                  "GM"
+                ]
+              },
+              "magnetism": {
+                "status": "available_bench",
+                "model": "IGRF14",
+                "version": null,
+                "reason": "Instrumento validado separado; associação à cena pendente.",
+                "epoch": null,
+                "frame": null,
+                "domain": "Ver domínio e conversão de eixos da bancada IGRF14.",
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              },
+              "strong_processes": {
+                "status": "available_bench",
+                "model": "AME2020 effective nuclear benches",
+                "version": null,
+                "reason": "Bancada separada; sem inventário isotópico ou resposta estrutural do corpo.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              },
+              "weak_processes": {
+                "status": "available_bench",
+                "model": "beta decay benches",
+                "version": null,
+                "reason": "Bancada separada; sem inventário isotópico ou transporte de neutrinos.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              }
+            }
+          },
+          {
+            "id": "sol:naif:301",
+            "naif_id": "301",
+            "name": "Lua",
+            "entity_kind": "physical_body",
+            "position_m": [
+              141666134603.85754,
+              41075916205.35465,
+              17787562053.0397
+            ],
+            "velocity_m_s": [
+              -9160.002895729092,
+              25114.764752419364,
+              10833.823908739369
+            ],
+            "GM": {
+              "value": 4902800104000.0,
+              "unit": "m^3/s^2",
+              "uncertainty": null,
+              "origin": "JPL DE442 published model parameter, printed SI conversion",
+              "raw_value_km3_s2": "4902.800104",
+              "source_line": 50,
+              "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de442_tech-comments.txt",
+              "source_sha256": "1722f24a198fe54f8c25ae089ccfd06efd4bf22092e71da5d9d410040af5f666",
+              "source_resolution_m3_s2": 1000.0
+            },
+            "state_provider": {
+              "kind": "geometric_spice_chain",
+              "target_naif_id": "301",
+              "center_naif_id": "0",
+              "frame": "J2000/ICRF",
+              "aberration": "NONE",
+              "chain_naif_ids": [
+                "301",
+                "3",
+                "0"
+              ],
+              "kernels_sha256": {
+                "data/spice/naif0012.tls": "678e32bdb5a744117a467cd9601cd6b373f0e9bc9bbde1371d5eee39600a039b",
+                "data/spice/pck00011.tpc": "3dff7b1dbeceaa01f25467767d3fa25816051c85d162d1edf04acb310ee28bb1",
+                "data/spice/de442s.bsp": "54d97562a5b094d298b1b8eafa5a2e17e3e010ce85e1a366d07f003ad159323c"
+              },
+              "application_coverage_utc": [
+                "1950-01-01T00:00:00Z",
+                "2050-12-31T23:59:59Z"
+              ],
+              "coverage_policy": "intersection of every SPK link, restricted to the application interval",
+              "source_uncertainty": null,
+              "uncertainty_reason": "Observational uncertainty not propagated locally."
+            },
+            "coverage_et_s": [
+              [
+                -1577879958.8160586,
+                1609416068.1839058
+              ]
+            ],
+            "shape": {
+              "value": null,
+              "reason": "Geometria científica ainda não adotada para este cadastro; marcador gráfico separado."
+            },
+            "rotation": {
+              "frame": "IAU_MOON",
+              "model": "general PCK00011",
+              "body_to_j2000": [
+                [
+                  0.9197432084210847,
+                  -0.392222667116923,
+                  0.015290845724699772
+                ],
+                [
+                  0.3686380699347073,
+                  0.8497457805873022,
+                  -0.37687939950187027
+                ],
+                [
+                  0.13482731161787284,
+                  0.35226905594128455,
+                  0.92613611757027
+                ]
+              ],
+              "precise_orientation": false,
+              "reason": "PCK geral; sem EOP/ITRF preciso e sem adoção das convenções magnéticas JRM33."
+            },
+            "capabilities": {
+              "gravity": {
+                "status": "available_reference",
+                "model": "Newtonian point centers",
+                "version": null,
+                "reason": "Estado e GM disponíveis para uma cópia dinâmica reduzida.",
+                "epoch": {
+                  "utc": "2026-10-11T12:00:00.000Z",
+                  "et_tdb_s": 844992069.1823514,
+                  "origin": "explicit geometric coordinate epoch",
+                  "utc_conversion": "naif0012 fixed leap-second table; future leaps unknown; pre-1972 UTC follows SPICE convention"
+                },
+                "frame": "J2000/ICRF",
+                "domain": "Quatro centros pontuais, sem relatividade/multipolos.",
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": [
+                  "state",
+                  "GM"
+                ]
+              },
+              "magnetism": {
+                "status": "unavailable",
+                "model": null,
+                "version": null,
+                "reason": "Modelo de campo não adotado nesta candidata. Lua: campo crostal/externo não adotado.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              },
+              "strong_processes": {
+                "status": "available_bench",
+                "model": "AME2020 effective nuclear benches",
+                "version": null,
+                "reason": "Bancada separada; sem inventário isotópico ou resposta estrutural do corpo.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              },
+              "weak_processes": {
+                "status": "available_bench",
+                "model": "beta decay benches",
+                "version": null,
+                "reason": "Bancada separada; sem inventário isotópico ou transporte de neutrinos.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              }
+            }
+          },
+          {
+            "id": "sol:naif:599",
+            "naif_id": "599",
+            "name": "Júpiter",
+            "entity_kind": "physical_body",
+            "position_m": [
+              -531356989811.89465,
+              537443713319.7435,
+              243304724942.26086
+            ],
+            "velocity_m_s": [
+              -9864.096006139429,
+              -7559.796157931543,
+              -3000.136908784328
+            ],
+            "GM": {
+              "value": 1.266865319003704e+17,
+              "unit": "m^3/s^2",
+              "uncertainty": null,
+              "uncertainty_reason": "No standard uncertainty adopted from this printed table.",
+              "origin": "JUP365 physical planet599 printed GM; jovian moons omitted",
+              "raw_value_km3_s2": "126686531.9003704",
+              "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/satellites/jup365.cmt",
+              "source_sha256": "3c851a4b5d1223e155320e7f63558ebcc81908c8f68fb1c7b43985a69663e08a",
+              "source_rows": [
+                {
+                  "line": 83,
+                  "raw": "    Jupiter    599     1.266865319003704E+08      8     15    SATORBINT"
+                },
+                {
+                  "line": 150,
+                  "raw": "    Jupiter    599     1.266865319003704E+08      8     15    SATORBINT"
+                }
+              ],
+              "source_resolution_m3_s2": 100.0
+            },
+            "state_provider": {
+              "kind": "geometric_spice_chain",
+              "target_naif_id": "599",
+              "center_naif_id": "0",
+              "frame": "J2000/ICRF",
+              "aberration": "NONE",
+              "chain_naif_ids": [
+                "599",
+                "5",
+                "0"
+              ],
+              "kernels_sha256": {
+                "data/spice/naif0012.tls": "678e32bdb5a744117a467cd9601cd6b373f0e9bc9bbde1371d5eee39600a039b",
+                "data/spice/pck00011.tpc": "3dff7b1dbeceaa01f25467767d3fa25816051c85d162d1edf04acb310ee28bb1",
+                "data/spice/de442s.bsp": "54d97562a5b094d298b1b8eafa5a2e17e3e010ce85e1a366d07f003ad159323c",
+                "output/solar-integration-staging/jupiter-center-jup365-from-jup348.bsp": "15603bf73505af983a1a76bc45ed522d0962aa237ac48e8f96f98379637a5ea5"
+              },
+              "application_coverage_utc": [
+                "1950-01-01T00:00:00Z",
+                "2050-12-31T23:59:59Z"
+              ],
+              "coverage_policy": "intersection of every SPK link, restricted to the application interval",
+              "source_uncertainty": null,
+              "uncertainty_reason": "Observational uncertainty not propagated locally."
+            },
+            "coverage_et_s": [
+              [
+                -1577879958.8160586,
+                1609416068.1839058
+              ]
+            ],
+            "shape": {
+              "value": null,
+              "reason": "Geometria científica ainda não adotada para este cadastro; marcador gráfico separado."
+            },
+            "rotation": {
+              "frame": "IAU_JUPITER",
+              "model": "general PCK00011",
+              "body_to_j2000": [
+                [
+                  -0.5873533520429849,
+                  -0.8091990302468868,
+                  -0.01459346742098662
+                ],
+                [
+                  0.7341956920557889,
+                  -0.5251520071856098,
+                  -0.43031622687931054
+                ],
+                [
+                  0.3405476847823085,
+                  -0.26346213920869754,
+                  0.902560233775556
+                ]
+              ],
+              "precise_orientation": false,
+              "reason": "PCK geral; sem EOP/ITRF preciso e sem adoção das convenções magnéticas JRM33."
+            },
+            "capabilities": {
+              "gravity": {
+                "status": "available_reference",
+                "model": "Newtonian point centers",
+                "version": null,
+                "reason": "Estado e GM disponíveis para uma cópia dinâmica reduzida.",
+                "epoch": {
+                  "utc": "2026-10-11T12:00:00.000Z",
+                  "et_tdb_s": 844992069.1823514,
+                  "origin": "explicit geometric coordinate epoch",
+                  "utc_conversion": "naif0012 fixed leap-second table; future leaps unknown; pre-1972 UTC follows SPICE convention"
+                },
+                "frame": "J2000/ICRF",
+                "domain": "Quatro centros pontuais, sem relatividade/multipolos.",
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": [
+                  "state",
+                  "GM"
+                ]
+              },
+              "magnetism": {
+                "status": "unavailable",
+                "model": null,
+                "version": null,
+                "reason": "Modelo de campo não adotado nesta candidata; JRM33 é apenas proposta de estudo.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              },
+              "strong_processes": {
+                "status": "available_bench",
+                "model": "AME2020 effective nuclear benches",
+                "version": null,
+                "reason": "Bancada separada; sem inventário isotópico ou resposta estrutural do corpo.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              },
+              "weak_processes": {
+                "status": "available_bench",
+                "model": "beta decay benches",
+                "version": null,
+                "reason": "Bancada separada; sem inventário isotópico ou transporte de neutrinos.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              }
+            }
+          }
+        ],
+        "provenance": {
+          "origin": "pinned geometric reference, not observations or an evolved experiment",
+          "kernel_sha256": {
+            "data/spice/naif0012.tls": "678e32bdb5a744117a467cd9601cd6b373f0e9bc9bbde1371d5eee39600a039b",
+            "data/spice/pck00011.tpc": "3dff7b1dbeceaa01f25467767d3fa25816051c85d162d1edf04acb310ee28bb1",
+            "data/spice/de442s.bsp": "54d97562a5b094d298b1b8eafa5a2e17e3e010ce85e1a366d07f003ad159323c",
+            "output/solar-integration-staging/jupiter-center-jup365-from-jup348.bsp": "15603bf73505af983a1a76bc45ed522d0962aa237ac48e8f96f98379637a5ea5"
+          },
+          "catalog_code_sha256": "a60dd2b73dbe9432039d3a618ea92e4bb878ba4c6ed998ca188c4b6e70057f22"
+        },
+        "uncertainty": null,
+        "uncertainty_reason": "Numerical agreement is not observational accuracy."
+      },
+      "initial_ssb_origin_m": [
+        -682961686.1834425,
+        -194062507.76470414,
+        -59119763.683327064
+      ],
+      "inertial_origin_velocity_m_s": [
+        0.9853287452846979,
+        -2.9350029553591717,
+        -1.2515832983468462
+      ],
+      "render_frame": "GALACTIC",
+      "j2000_to_render_frame": [
+        [
+          -0.054875539395742516,
+          -0.8734371047275961,
+          -0.4838349917700252
+        ],
+        [
+          0.49410945362774383,
+          -0.44482959429757496,
+          0.7469822486998919
+        ],
+        [
+          -0.8676661356833737,
+          -0.19807638961301985,
+          0.4559837945214199
+        ]
+      ],
+      "generation": {
+        "schema": 1,
+        "model_id": "cosmos2:reduced-sun-earth-moon-jupiter599-newton",
+        "model_version": "1.0.0-candidate",
+        "code_sha256": {
+          "solar_contract.py": "775b0d6c1c952d022a2938909926be8c9b3ae7e189ebc1e8816d2b0816146d62",
+          "solar_catalog.py": "a60dd2b73dbe9432039d3a618ea92e4bb878ba4c6ed998ca188c4b6e70057f22",
+          "solar_import.py": "bf2d50ea9958dcf157f17911c18792602041219b4f6a3cc6451b1ee2879e1348",
+          "import_dispatch.py": "f634e5377379d34bcf543c3862e1e7790ac2f7598e1c47a2d9b028ca595085d7",
+          "session.py": "caaeaada0ceddf0c39ce4bc0ac4bce24504b9418bd93862fe3a660358718485d",
+          "body_registry.py": "20732fd25f24bd024aad3de96cfd355a3af66c6e0b2a8121b45b13fa43d8be7c",
+          "physics.py": "486ec751e0691a09ca1f966f4280fd7563c46ec9eafd1ef9037608755180a49c",
+          "solar_tides.py": "a45f143132114f884dbfdeaef4728d6c4201b85ee3f10fa641c45cd5167e925b",
+          "earth_magnetism.py": "589de1989dcced277cb00c6b5e55c2e4e15640d95afa5892b17aee158b7b8e00",
+          "geomagnetism.py": "e4434255ffa4977a72ed48ff806907108b590316f67e23a19931d1e383a049e2",
+          "jupiter_magnetism.py": "19e3928b1ccc2320759ce90ad388e6ba0befe3c2e3a2aaaaacd805d790729f17",
+          "jrm33.py": "5690abf7f7beee6c969805899f4efccd4d596e719371fc9dd7f30293f7548f28"
+        },
+        "runtime": {
+          "python": "3.12.10",
+          "rebound": "5.2.2"
+        },
+        "data_sha256": {
+          "canonical-units.json": "27ab7a2bd37a7394e07a1249d5aec4ef6b501f40f985238d4d2cb3f118a5f648",
+          "igrf14coeffs.txt": "8f8d88403028fc4ee92c4f38d97b46e0a87e2cfc496045b43c9e26c1d6b0903c",
+          "earth_EOP_PCK": "0d7b251eacf1f3136aa9d9dd7d5f7c9b060a97bc1ab07de5635f9445d0fa923b",
+          "earth_EOP_receipt": "5b1b663eb37c5c7ed64e78f92c6a1f117d90f54a4b06c119988bb49489d77792",
+          "JRM33_coefficients": "71ce7abeaa4d35f261a14de4816699496a8f7ed86ee8c83f043ceb8f46e024b8",
+          "Jupiter_orientation_receipt": "28f5d074258b3c0b2d749afb2d0f950976765745508b022bbe5580e3ab133312",
+          "PCK00011": "3dff7b1dbeceaa01f25467767d3fa25816051c85d162d1edf04acb310ee28bb1",
+          "LSK": "678e32bdb5a744117a467cd9601cd6b373f0e9bc9bbde1371d5eee39600a039b"
+        }
+      },
+      "bodies": [
+        {
+          "id": "exp:19bc450c015f4bcaac761ab6eaf5153b:naif:10",
+          "reference_id": "sol:naif:10",
+          "naif_id": "10",
+          "name": "Sol",
+          "entity_kind": "physical_body",
+          "source_GM": {
+            "value": 1.327124400412533e+20,
+            "unit": "m^3/s^2",
+            "uncertainty": null,
+            "origin": "JPL DE442 published model parameter, printed SI conversion",
+            "raw_value_km3_s2": "132712440041.253311",
+            "source_line": 49,
+            "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de442_tech-comments.txt",
+            "source_sha256": "1722f24a198fe54f8c25ae089ccfd06efd4bf22092e71da5d9d410040af5f666",
+            "source_resolution_m3_s2": 1000.0
+          },
+          "source_position_m": [
+            -176817149.29512244,
+            -707414380.3156806,
+            -291488051.64201283
+          ],
+          "source_velocity_m_s": [
+            10.431637642443171,
+            4.199911992498089,
+            1.5769685448293278
+          ],
+          "source_uncertainty": {
+            "position_m": null,
+            "velocity_m_s": null
+          },
+          "shape_reference": null,
+          "reference_properties": [],
+          "mass": 1.0000000003108473,
+          "position": [
+            0.5061445368883201,
+            -0.5133518725509765,
+            -0.23236828795868575
+          ],
+          "velocity": [
+            2.593022743651121e-05,
+            1.9585424249015912e-05,
+            7.764407601744207e-06
+          ]
+        },
+        {
+          "id": "exp:19bc450c015f4bcaac761ab6eaf5153b:naif:399",
+          "reference_id": "sol:naif:399",
+          "naif_id": "399",
+          "name": "Terra",
+          "entity_kind": "physical_body",
+          "source_GM": {
+            "value": 398600435544000.0,
+            "unit": "m^3/s^2",
+            "uncertainty": null,
+            "origin": "JPL DE442 published model parameter, printed SI conversion",
+            "raw_value_km3_s2": "398600.435544",
+            "source_line": 42,
+            "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de442_tech-comments.txt",
+            "source_sha256": "1722f24a198fe54f8c25ae089ccfd06efd4bf22092e71da5d9d410040af5f666",
+            "source_resolution_m3_s2": 1000.0
+          },
+          "source_position_m": [
+            142010760173.79904,
+            41230953228.36009,
+            17887445563.447414
+          ],
+          "source_velocity_m_s": [
+            -9594.70764745716,
+            25931.33796021983,
+            11241.190603882991
+          ],
+          "source_uncertainty": {
+            "position_m": null,
+            "velocity_m_s": null
+          },
+          "shape_reference": null,
+          "reference_properties": [],
+          "mass": 3.0034896166779844e-06,
+          "position": [
+            142.69372185998247,
+            41.42501573612479,
+            17.94656532713074
+          ],
+          "velocity": [
+            -0.02634028846534006,
+            0.07118987994749824,
+            0.030860634140720503
+          ]
+        },
+        {
+          "id": "exp:19bc450c015f4bcaac761ab6eaf5153b:naif:301",
+          "reference_id": "sol:naif:301",
+          "naif_id": "301",
+          "name": "Lua",
+          "entity_kind": "physical_body",
+          "source_GM": {
+            "value": 4902800104000.0,
+            "unit": "m^3/s^2",
+            "uncertainty": null,
+            "origin": "JPL DE442 published model parameter, printed SI conversion",
+            "raw_value_km3_s2": "4902.800104",
+            "source_line": 50,
+            "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de442_tech-comments.txt",
+            "source_sha256": "1722f24a198fe54f8c25ae089ccfd06efd4bf22092e71da5d9d410040af5f666",
+            "source_resolution_m3_s2": 1000.0
+          },
+          "source_position_m": [
+            141666134603.85754,
+            41075916205.35465,
+            17787562053.0397
+          ],
+          "source_velocity_m_s": [
+            -9160.002895729092,
+            25114.764752419364,
+            10833.823908739369
+          ],
+          "source_uncertainty": {
+            "position_m": null,
+            "velocity_m_s": null
+          },
+          "shape_reference": null,
+          "reference_properties": [],
+          "mass": 3.694303340365078e-08,
+          "position": [
+            142.349096290041,
+            41.26997871311936,
+            17.846681816723027
+          ],
+          "velocity": [
+            -0.02514701888218768,
+            0.06894837702531485,
+            0.029742407839830474
+          ]
+        },
+        {
+          "id": "exp:19bc450c015f4bcaac761ab6eaf5153b:naif:599",
+          "reference_id": "sol:naif:599",
+          "naif_id": "599",
+          "name": "Júpiter",
+          "entity_kind": "physical_body",
+          "source_GM": {
+            "value": 1.266865319003704e+17,
+            "unit": "m^3/s^2",
+            "uncertainty": null,
+            "uncertainty_reason": "No standard uncertainty adopted from this printed table.",
+            "origin": "JUP365 physical planet599 printed GM; jovian moons omitted",
+            "raw_value_km3_s2": "126686531.9003704",
+            "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/satellites/jup365.cmt",
+            "source_sha256": "3c851a4b5d1223e155320e7f63558ebcc81908c8f68fb1c7b43985a69663e08a",
+            "source_rows": [
+              {
+                "line": 83,
+                "raw": "    Jupiter    599     1.266865319003704E+08      8     15    SATORBINT"
+              },
+              {
+                "line": 150,
+                "raw": "    Jupiter    599     1.266865319003704E+08      8     15    SATORBINT"
+              }
+            ],
+            "source_resolution_m3_s2": 100.0
+          },
+          "source_position_m": [
+            -531356989811.89465,
+            537443713319.7435,
+            243304724942.26086
+          ],
+          "source_velocity_m_s": [
+            -9864.096006139429,
+            -7559.796157931543,
+            -3000.136908784328
+          ],
+          "source_uncertainty": {
+            "position_m": null,
+            "velocity_m_s": null
+          },
+          "shape_reference": null,
+          "reference_properties": [],
+          "mass": 0.0009545942482887844,
+          "position": [
+            -530.6740281257112,
+            537.6377758275082,
+            243.3638447059442
+          ],
+          "velocity": [
+            -0.02707976263302062,
+            -0.020743671479302665,
+            -0.008231974985410314
+          ]
+        }
+      ],
+      "initial_state_sha256": "43829d07408e24bc46db9e50940c43e8aece86acb1fc2ec9adbfa5b7703ede85"
+    },
+    "interventions": [
+      {
+        "revision": 1,
+        "time": 16.333333333333332,
+        "body": "exp:19bc450c015f4bcaac761ab6eaf5153b:naif:10",
+        "type": "set_mass",
+        "old_mass": 1.0000000003108473,
+        "new_mass": 1.0000000003108473,
+        "policy": "preserve_position_and_velocity",
+        "external_energy_delta": 0.0,
+        "external_momentum_delta": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "system_id": "abe2511b219246869f3f8d493e78a9f5",
+        "external_mass_delta": 0.0,
+        "external_angular_momentum_delta": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "external_mass_delta_kg": 0.0,
+        "external_energy_delta_J": 0.0,
+        "external_momentum_delta_kg_m_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "external_angular_momentum_delta_kg_m2_s": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      {
+        "revision": 2,
+        "time": 16.333333333333332,
+        "body": "exp:19bc450c015f4bcaac761ab6eaf5153b:naif:10",
+        "type": "set_mass",
+        "old_mass": 1.0000000003108473,
+        "new_mass": 1.0000000003108473,
+        "policy": "preserve_position_and_velocity",
+        "external_energy_delta": 0.0,
+        "external_momentum_delta": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "system_id": "abe2511b219246869f3f8d493e78a9f5",
+        "external_mass_delta": 0.0,
+        "external_angular_momentum_delta": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "external_mass_delta_kg": 0.0,
+        "external_energy_delta_J": 0.0,
+        "external_momentum_delta_kg_m_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "external_angular_momentum_delta_kg_m2_s": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      {
+        "revision": 3,
+        "time": 16.333333333333332,
+        "body": "exp:19bc450c015f4bcaac761ab6eaf5153b:naif:10",
+        "type": "set_mass",
+        "old_mass": 1.0000000003108473,
+        "new_mass": 1.0000000003108473,
+        "policy": "preserve_position_and_velocity",
+        "external_energy_delta": 0.0,
+        "external_momentum_delta": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "system_id": "abe2511b219246869f3f8d493e78a9f5",
+        "external_mass_delta": 0.0,
+        "external_angular_momentum_delta": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "external_mass_delta_kg": 0.0,
+        "external_energy_delta_J": 0.0,
+        "external_momentum_delta_kg_m_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "external_angular_momentum_delta_kg_m2_s": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "failure": "Traceback (most recent call last):\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\verify-native-working-maps-v1.py\", line 162, in main\n    click('#save-forces','!pending&&byId(\"force-status\").textContent.startsWith(\"Condições, controles\")')\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\verify-native-working-maps-v1.py\", line 48, in click\n    if ready:wait(ready)\n             ^^^^^^^^^^^\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\verify-native-working-maps-v1.py\", line 45, in wait\n    def wait(expr):page.wait_for_function(expr,timeout=60000)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\cef_page_v2.py\", line 40, in wait_for_function\n    raise TimeoutError(expression)\nTimeoutError: (() => {try {return Boolean(!pending&&byId(\"force-status\").textContent.startsWith(\"Condições, controles\"));}catch {return false;}})()\n"
+}

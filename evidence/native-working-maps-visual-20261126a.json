@@ -1,0 +1,58 @@
+{
+  "accepted": false,
+  "completed": true,
+  "functional_accepted": true,
+  "receipt_sha256": "830fd309f1bbfefa33aeb16a60f26e1769a6472d074dda99b9122971e06d42d9",
+  "captures": [
+    {
+      "path": "output/native-working-maps-20261126b/1-clock-map-measurement.png",
+      "sha256": "d97ce1dc973c5a6458e08ff6da96b6f01f39e6d0702a020d4b09938d18e64a27"
+    },
+    {
+      "path": "output/native-working-maps-20261126b/1-curvature-picking.png",
+      "sha256": "1f4af1b448f81d6a6959c146839d8a51a5ed238812180a452dfcd3387236762b"
+    },
+    {
+      "path": "output/native-working-maps-20261126b/1-signed-residual-grid.png",
+      "sha256": "d6537a3e49ae61384286213431fc68d9696046eb3b0a522b275327bbaab4b142"
+    },
+    {
+      "path": "output/native-working-maps-20261126b/1-real-error-preserves-result.png",
+      "sha256": "d5b6ad8cdffb0ef1315412888ef52b1a6e68a1473ef6df7c5768a6658126252a"
+    },
+    {
+      "path": "output/native-working-maps-20261126b/1-constant-legend-and-reading.png",
+      "sha256": "80ba0baf29881092aef2738ec6ebb1f77fab6cf269456fe9a5aff2baa03a4a72"
+    },
+    {
+      "path": "output/native-working-maps-20261126b/1-5-clock-map-measurement.png",
+      "sha256": "ee0f78a708480852e563e96ceb279a276319f04d893a522bea7d9ca8c9c62047"
+    },
+    {
+      "path": "output/native-working-maps-20261126b/1-5-curvature-picking.png",
+      "sha256": "132c852e5f857da6712b6017aa08a3e2acf03dc17fe87c4c356df4ae1338fac2"
+    },
+    {
+      "path": "output/native-working-maps-20261126b/1-5-signed-residual-grid.png",
+      "sha256": "fb145c5328f474d0626b4bcfd749b4cae832f7e77bd53e0aca9df6f89f19d76d"
+    },
+    {
+      "path": "output/native-working-maps-20261126b/1-5-real-error-preserves-result.png",
+      "sha256": "1589ae5d9fe40cbf884fefdd3b137ef58eb9a4ac0d4b0103bf1f05de75967c26"
+    },
+    {
+      "path": "output/native-working-maps-20261126b/1-5-constant-legend-and-reading.png",
+      "sha256": "44c80d7eed62d33d78fe1385e2bfc34fd915db918f1fbfad0830c00abb5a04b4"
+    },
+    {
+      "path": "output/native-working-maps-20261126b/1-owner-atlas-return.png",
+      "sha256": "bab4562f58b41c1606301fb7b85a9086a8ff11336f5ff68fb80ed2167f98d41a"
+    }
+  ],
+  "findings": [
+    "Map palettes, signed/constant legends, point readings and return Atlas are legible in reviewed100/150% native captures.",
+    "Both real-error captures leave the reason and recovery button outside the visible scroll region; DOM checks alone did not establish discoverable recovery."
+  ],
+  "required_change": "In a new sealed UI revision, reveal the existing error explanation and restore-result conditions button after a failed calculation; include the actual rejection reason. Do not modify executed0.30.0 or its driver.",
+  "scope": "Agent review of all11 unedited client captures; functional18groups remain accepted separately. Overall native visual delivery refused until error discovery is corrected."
+}

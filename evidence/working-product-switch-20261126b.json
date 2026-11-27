@@ -1,0 +1,33 @@
+{
+  "accepted": false,
+  "completed": false,
+  "copied": [],
+  "scope": "Reversible local selection after live preservation and normal shutdown; native owner journey remains pending, no scientific promotion.",
+  "prepared_sha256": {
+    "scripts/rollback-working-product-0301.py": "53cd994fddcaa8e9d48d99fc1100976f85200c8e98c6db3223a5031ffb32303f",
+    "scripts/verify-native-working-maps-v3.py": "222425fde85ab89a24a44a6aa05d44945ee3e5ed9696f6223baac423e8b0da13",
+    "scripts/verify-working-maps-entry-v2.py": "87fbf5f7904587e6c88c632de008b7cddcaeb6fec5450320c1d0c0695cc66105"
+  },
+  "context_before_close": {
+    "et": 844992069.1823514,
+    "navigation": {
+      "Anchor": "Earth",
+      "Position": [
+        -24025811.588363647,
+        2567114.749847412,
+        -7821144.378005981
+      ],
+      "ReferenceFrame": "Root",
+      "Timestamp": "2026 OCT 11 12:00:00",
+      "Up": [
+        -0.1212728796083355,
+        0.7707304953390799,
+        0.6255137026683577
+      ]
+    },
+    "paused": true,
+    "rate": 0.0,
+    "utc": "2026-10-11T12:00:00.000"
+  },
+  "failure": "Traceback (most recent call last):\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\switch-working-product-0301.py\", line 41, in main\n    assert proof['context_before_close']==saved['context_after']\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

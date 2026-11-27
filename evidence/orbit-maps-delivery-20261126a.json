@@ -1,0 +1,97 @@
+{
+  "accepted": true,
+  "completed": true,
+  "candidate": "0.30.1",
+  "promoted": false,
+  "gates": {
+    "maps-session-preservation-20261126a": {
+      "path": "evidence/maps-session-preservation-20261126a.json",
+      "sha256": "ac48fc89d0015b77327ee2be095c272e7095cf55d8a1ed3e213d24a71beae4c2"
+    },
+    "working-product-switch-20261126a": {
+      "path": "evidence/working-product-switch-20261126a.json",
+      "sha256": "8fbeb5d84ee9e28e4c4f6a43f5f64235376468062fd25e7fa6454b0cb3fc88f1"
+    },
+    "maps-session-preservation-20261126b": {
+      "path": "evidence/maps-session-preservation-20261126b.json",
+      "sha256": "32bb5a921b6876ae2f4ca47d8ddf88a06e84e6cc1648fd4f162950ab4b7adb6c"
+    },
+    "working-product-switch-20261126c": {
+      "path": "evidence/working-product-switch-20261126c.json",
+      "sha256": "4735849820350266f3d6a839ffa436c63c07cd5565f60cdaa6a8dfe91559b5e8"
+    },
+    "working-maps-readiness-20261126b": {
+      "path": "evidence/working-maps-readiness-20261126b.json",
+      "sha256": "f619d89dbb7d3d711955997d0e0fb355485389214f2f1db15ec2a2136a331929"
+    },
+    "working-maps-entry-20261126b": {
+      "path": "evidence/working-maps-entry-20261126b.json",
+      "sha256": "0bae4f9a0987af7f66c10f6b019d4495227143414b2e89914d2171bac334cc9b"
+    },
+    "native-working-maps-20261126c": {
+      "path": "evidence/native-working-maps-20261126c.json",
+      "sha256": "b7ffc90d3709acdb23398189ca141d8de48c7ef9de11ebb0b4f8b1cfd5072444"
+    },
+    "native-working-maps-visual-20261126b": {
+      "path": "evidence/native-working-maps-visual-20261126b.json",
+      "sha256": "ebb473fb390737677692d2686466ab78f2aef99c990b88e252951d142428812c"
+    },
+    "c214-orbit-maps-offline-20261126a": {
+      "path": "evidence/c214-orbit-maps-offline-20261126a.json",
+      "sha256": "def843fe2ce41845a81b97940b07df2f77f37f1a6ab1e6a7a4fa771237ad1318"
+    },
+    "c214-orbit-maps-http-20261126a": {
+      "path": "evidence/c214-orbit-maps-http-20261126a.json",
+      "sha256": "f1df7c3a0741707b0d2beda37cfb92978c16ae77d9605e4d90e46d25cfc658e1"
+    }
+  },
+  "manifest_sha256": "91c8876786f16d5557de6506724ef568775de128c1d5f93358b847c22fdd96b6",
+  "script_sha256": "19499ca467542cb736401c4e728f3be9b2de7d5bcc6b4185f7591a5b4333fe4d",
+  "native_groups": 18,
+  "native_scales": [
+    1,
+    1.5
+  ],
+  "scientific_python_unchanged_from_maps_candidate": 146,
+  "owner_system_id": "abe2511b219246869f3f8d493e78a9f5",
+  "owner_time": 16.333333333333332,
+  "owner_revision": 3,
+  "owner_phase_preserved": true,
+  "entry_sha256": {
+    "Iniciar-Cosmos2.cmd": "4daa751bfdd6ae0b6b626e6bd1a33bf37cd0decbf06f3cffc37e943bff62113e",
+    "Abrir-Planetas.cmd": "4daa751bfdd6ae0b6b626e6bd1a33bf37cd0decbf06f3cffc37e943bff62113e",
+    "Abrir-Planetas-e-Luas.cmd": "4daa751bfdd6ae0b6b626e6bd1a33bf37cd0decbf06f3cffc37e943bff62113e",
+    "config/local-working-product.json": "01d28b2ad8bbd3be9bebfb2ecd9fe4c02a3f12a37c41a98823b06a09167f0015"
+  },
+  "session": {
+    "app": 26448,
+    "server": 35800,
+    "launcher": 35028,
+    "runtime": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream",
+    "runtimeVariant": "is4-stream",
+    "runtimeSelectionReason": "Local-working-product-0.30.1-functional-review",
+    "serverScript": "C:\\Users\\Ian\\cosmos2\\output\\original-flow-hotfix-product0.30.1\\app\\server.py",
+    "storage": "C:\\Users\\Ian\\cosmos2\\output\\original-flow-hotfix-product0.30.1\\gravity-sessions",
+    "started": "2026-11-27T00:25:10Z",
+    "launcher_script": "C:\\Users\\Ian\\cosmos2\\scripts\\launch-working-cosmos2-v6.py",
+    "localWorkingProduct": true,
+    "localProductVersion": "0.30.1",
+    "is6ExpandedJourneyCandidate": true,
+    "is6LayersCandidate": true,
+    "is6SpatialImportCandidate": true,
+    "is6LayerImportCandidate": true,
+    "is6PlanetNavigationCandidate": true,
+    "is6PrincipalMoonsCandidate": true,
+    "is6Dynamics16Candidate": true,
+    "promoted": false,
+    "offline": false,
+    "coldCache": false,
+    "cache": null
+  },
+  "refusals_retained": [
+    "native-working-maps-20261126a",
+    "native-working-maps-visual-20261126a",
+    "working-product-switch-20261126b"
+  ],
+  "scope": "Local map delivery through the three original Windows entries and original Forças header. Quantitative palettes, picking, nodes/grid, time, view, intervention/visibility, explicit visible error/recovery, save/export and original return accepted100/150%. No performance profile transfer, final unified panel, IS6/K5A or complete C2-14 promotion."
+}

@@ -1,6 +1,6 @@
 @echo off
 cd /d "%~dp0"
-"%~dp0.tooling\python\Scripts\python.exe" -Xutf8 "%~dp0scripts\open-working-cosmos2-v4.py"
+"%~dp0.tooling\python\Scripts\python.exe" -Xutf8 "%~dp0scripts\open-working-cosmos2-v6.py"
 if errorlevel 1 (
   pause
   exit /b 1

@@ -1,0 +1,15 @@
+{
+  "accepted": true,
+  "completed": true,
+  "revision": "v36",
+  "files": 15411,
+  "selected": 1055,
+  "changed": 289,
+  "verified_staged_blobs": 286,
+  "verified_raw_bytes": 20490357,
+  "commit": "a02770842d4ef842acf0a766adc746cb35bebd74",
+  "inventory_sha256": "495290650cc2436581f329503c97f89b431aa7978b8a7e1fba1ac827f0a03b35",
+  "script_sha256": "9d386ce5f193c8c3728653d6bdb527a77220f6f0d6012aa1c06663a2bf56298d",
+  "published": false,
+  "scope": "Incremental local backup only; new selected blobs rehashed, prior inventory preserved. Accepted and refused map evidence retained. No runtime, private sessions, ZIP or push."
+}
