@@ -51,8 +51,9 @@ def main():
         temporary.write_text(json.dumps(result, ensure_ascii=False, indent=2)+'\n', encoding='utf8')
         temporary.replace(folder/'progress.json')
 
-    def small(url):
-        with urllib.request.urlopen(url, timeout=45) as response:
+    def small(url, until=None):
+        timeout=45 if until is None else min(45,max(.001,until-time.monotonic()))
+        with urllib.request.urlopen(url, timeout=timeout) as response:
             body = response.read(2*2**20+1)
             assert len(body) <= 2*2**20, 'Unexpected TAP control response size.'
             return body
@@ -70,7 +71,8 @@ def main():
         deadline = time.monotonic()+660
         while True:
             assert time.monotonic() < deadline, 'Async job observation deadline; preserve the existing job URL.'
-            phase = small(job+'/phase').decode().strip()
+            phase = small(job+'/phase',deadline).decode().strip()
+            assert time.monotonic() < deadline, 'Async job observation deadline after phase response.'
             result['phases'].append(dict(utc=now(), phase=phase))
             persist()
             if phase == 'COMPLETED':
@@ -79,7 +81,7 @@ def main():
                 (folder/'job-error.txt').write_bytes(small(job+'/error'))
                 raise ValueError('Async TAP phase '+phase)
             assert phase in {'PENDING','QUEUED','EXECUTING','HELD','SUSPENDED'}, 'Unknown TAP phase '+phase
-            time.sleep(5)
+            time.sleep(min(5,max(0,deadline-time.monotonic())))
         body = small(job)
         (folder/'job-completed.xml').write_bytes(body)
         document = ET.fromstring(body)
@@ -102,6 +104,7 @@ def main():
                 result['bytes'] += len(chunk)
                 assert result['bytes'] <= recipe.LIMITS['response_bytes'], 'Raw catalog byte budget exceeded.'
                 stream.write(chunk)
+        assert time.monotonic()-began < 300, 'Transfer deadline after final read.'
         assert path.stat().st_size == result['bytes'] > 0
         assert all(recipe.sha(ROOT/name) == digest for name,digest in sources.items())
         destination = folder/'gaia-dr3.csv'

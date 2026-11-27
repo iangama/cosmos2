@@ -1,0 +1,9 @@
+{
+  "accepted": false,
+  "completed": true,
+  "url": "https://gaia.ari.uni-heidelberg.de/tap/async/1795785527584/phase",
+  "utc": "2026-11-27T13:31:15.433952+00:00",
+  "scope": "Read-only status of the existing job after the bounded client ended. No new job or data acceptance.",
+  "phase": "QUEUED",
+  "http_status": 200
+}

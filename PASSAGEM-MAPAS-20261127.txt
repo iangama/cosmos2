@@ -49,7 +49,8 @@ Dono disse Continue e mantém autorização de tela; pergunta opcional sobre
 seguir fora da tela e aguardar janela estável; não competir com uso percebido.
 
 Agora — C2-04 estrelas fora da sessão
-Ler C2-04-ESTRELAS-CONTRATO-20261127.md e PREPARACAO-20261127.md.
+Ler C2-04-ESTRELAS-CONTRATO-20261127.md e ESTADO-20261127.md;
+PREPARACAO-20261127.md contém cadeia de construção.
 GaiaDR3/ARI,100mil fontes de qualidade, paralaxe>5mas,SNR≥50,RUWE<1.4,
 ordem paralaxeDESC/source_idASC.33campos; IDs sempre texto, épocaJ2016.0TCB,
 nulos/erros/correlações preservados. Distância inversa da paralaxe é estimativa
@@ -64,10 +65,10 @@ e critério reais são33. Nada disso aceita100mil fontes nem jornada nativa.
 Aquisição em andamento — conferir antes de iniciar qualquer outra
 27a síncrona recusada por timeout180s/zero bytes.27b assíncrona usa UM job:
 https://gaia.ari.uni-heidelberg.de/tap/async/1795785527584
-Cliente python3 scripts/fetch-c204-stars-v2.py --label20261127b ainda estava
-ativo, unifiedexec87751; último estadoQUEUED13:27UTC, zero bytes. Progresso em
-output/c204-stars-acquisition-20261127b/progress.json. Prazo local660s após
-criação, execução solicitada600s, download300s/96MiB. Não criar job duplicado.
+Cliente27b encerrou sem dados por prazo de acompanhamento; não está mais
+ativo. ConferênciaGET13:31UTC:HTTP200/QUEUED, recibo c204-stars-queue-check-
+20261127a. Zero bytes. Ler C2-04-ESTRELAS-ESTADO-20261127.md. Não criar job
+duplicado; consultar o existente e usar resumerGET-only quando houver resultado.
 Se completar: .tooling/python/Scripts/python.exe -Xutf8
 scripts/build-c204-stars-index-v1.py --label20261127a --acquisition-label20261127b;
 depois scripts/audit-c204-stars-index-v1.py --label20261127a. Não alterar
@@ -79,13 +80,15 @@ scripts/resume-c204-stars-acquisition-v1.py --label20261127c
 para não competir; consulta/baixa o MESMO job, sem novo POST/reinício.
 
 Cota e backup
-Telemetria real2026-11-27T13:26:56.260Z:17%5h/56%semanal restantes. Reconsultar;
-nunca inferir por contexto/tempo. Checkpoint≤8% e continuar até esgotamento,
-conclusão ou bloqueio real. Backup-v40 ACEITO15837arquivos,50blobs/24522171bytes,
-commit742527b193c41945084082b6629fa40c859e2fad, recibo github-source-local-
-20261127b. v39 recusou BOM antes de copiar; v40 lêBOM sem mudar os bytes.
-Backup-v41 preparado para avanço atual; executar --label20261127c. Não inclui
-progresso mutável do job ativo nem dados completos ainda não obtidos. Sem push.
+Telemetria real2026-11-27T13:31:16.716Z:8%5h/54%semana restantes.
+Checkpoint local salvo; nunca inferir por contexto/tempo. Não tratar checkpoint
+≤8% como parada. Prosseguir até esgotamento, conclusão ou bloqueio real.
+Agora há dois bloqueios concretos: janela estável do perfil indisponível e
+job da fonte aindaQUEUED após o prazo. Nenhum dado/gráfico novo aceito.
+Backup-v41 ACEITO15884arquivos,49blobs/7232081bytes, commit129a3e82033407cfb9d90aeb813e7f7022d804e3,
+recibo github-source-local-20261127c. Backup-v42 preparado para os estados
+finais/recibo27b de aquisição e correção do resumer; executar --label20261127d.
+Sem push. Retomada preserva recusas e não cria novo job enquanto pendente.
 Snapshot /mnt/c/Users/Ian/cosmos2-github-snapshot-20261103, Ian,
 113548582+iangama@users.noreply.github.com, hooks ativos. Remoto republicado
 26/11 em4b404d10bb5519a677c8cf62d97b1fd076a33538; não herdar Git antigo.

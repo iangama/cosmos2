@@ -87,6 +87,11 @@
       "sha256": "7b2d722e73570a510762bb4dec52df074429067065c3466f9a5a1646a40fcb6b"
     },
     {
+      "path": "C2-04-ESTRELAS-ESTADO-20261127.md",
+      "bytes": 1508,
+      "sha256": "b1eef0fbf86a10562531d1a73fc616c753a898b29a8fbff4a8240d9767f11733"
+    },
+    {
       "path": "C2-04-ESTRELAS-PREPARACAO-20261127.md",
       "bytes": 2531,
       "sha256": "6a1fa2ceb8f40cc00a5b7d648d8ebf8598855c3631e2b9f28dabd4a5c223bee0"
@@ -1588,8 +1593,8 @@
     },
     {
       "path": "LEIA-PRIMEIRO.md",
-      "bytes": 5997,
-      "sha256": "480161bbfcbe1038c716af4e0937165c131c67f53035eb0fd046a28b3fb2c57d"
+      "bytes": 6196,
+      "sha256": "8ef57053c97841711801272c36f251b23fe767d4aea452b379a0a9fb0cdaf357"
     },
     {
       "path": "MARES-EQUILIBRIO.md",
@@ -1693,8 +1698,8 @@
     },
     {
       "path": "PASSAGEM-MAPAS-20261127.txt",
-      "bytes": 5997,
-      "sha256": "480161bbfcbe1038c716af4e0937165c131c67f53035eb0fd046a28b3fb2c57d"
+      "bytes": 6196,
+      "sha256": "8ef57053c97841711801272c36f251b23fe767d4aea452b379a0a9fb0cdaf357"
     },
     {
       "path": "PASSAGEM.txt",
@@ -2487,9 +2492,19 @@
       "sha256": "ba3bd778bf1a906243363eec6865685655ccd662df2dcd45d177118db215b2cb"
     },
     {
+      "path": "evidence/c204-stars-acquisition-20261127b.json",
+      "bytes": 11366,
+      "sha256": "b1ee29295d69e8cc5443c9681c259a5a27687688cb395ef793fde121af47dfa4"
+    },
+    {
       "path": "evidence/c204-stars-boundaries-20261127a.json",
       "bytes": 3538,
       "sha256": "0025c585aa779b6cd67fdc81cb6a9c76fe4f354c249eeef59ad4e72f747f09c0"
+    },
+    {
+      "path": "evidence/c204-stars-queue-check-20261127a.json",
+      "bytes": 324,
+      "sha256": "cf26f1b57c13cf45640f3fdde1e6e483d2cf8686159fcc6d4e28d491fdf12cd8"
     },
     {
       "path": "evidence/c204-stars-schema-20261127a.json",
@@ -3440,6 +3455,11 @@
       "path": "evidence/github-source-local-20261127b.json",
       "bytes": 628,
       "sha256": "07725d32f9e6d03269ed486fa4a01b3b4bdbc196ed0ea058161ce84b475ebc02"
+    },
+    {
+      "path": "evidence/github-source-local-20261127c.json",
+      "bytes": 627,
+      "sha256": "5f9c6244a2e95c4e2f3f5e566ac08cf67c6a3d770a5d135c1e7d98428f5f9a31"
     },
     {
       "path": "evidence/github-source-local-refusal-20261127a.json",
@@ -6015,6 +6035,11 @@
       "path": "output/c204-stars-acquisition-20261127b/job-created.xml",
       "bytes": 1735,
       "sha256": "468e2758e96d20cf4e24a86ab74e67b44271b4afafec14437bc80cd99ad350f9"
+    },
+    {
+      "path": "output/c204-stars-acquisition-20261127b/progress.json",
+      "bytes": 11366,
+      "sha256": "b1ee29295d69e8cc5443c9681c259a5a27687688cb395ef793fde121af47dfa4"
     },
     {
       "path": "output/c204-stars-acquisition-20261127b/request.json",
@@ -75648,8 +75673,8 @@
     },
     {
       "path": "scripts/resume-c204-stars-acquisition-v1.py",
-      "bytes": 6834,
-      "sha256": "d92be01fad36090e27d92b7771f503823b4a0b8a774a12cd01605efec29c9156"
+      "bytes": 7166,
+      "sha256": "26d58b98facf5dcbe569c8cfc9adc7f34cdd052b06f761e7f39f4b0e76178277"
     },
     {
       "path": "scripts/resume-working-maps-session-v1.py",
@@ -76620,6 +76645,11 @@
       "path": "scripts/sync-github-source-snapshot-v41.py",
       "bytes": 10018,
       "sha256": "e5942c3529ca11fbfc65500f48b26b16b563b114a3ec27336e7670c2e6430b20"
+    },
+    {
+      "path": "scripts/sync-github-source-snapshot-v42.py",
+      "bytes": 10295,
+      "sha256": "471f3e6c7a60b1d9f4769701814122c2a54f06da6e17b9fe30ed76df7c9fb958"
     },
     {
       "path": "scripts/sync-github-source-snapshot-v5.py",
