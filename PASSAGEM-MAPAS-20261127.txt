@@ -32,7 +32,7 @@ funcional/visualmente26/11 (18grupos100/150%,visual26b),146Python iguais.
 Reconciliação científica26a aceita; sem espectroscopia geral móvel/somaGR.
 
 Agora — C2-04 estrelas, FORA DA TELA
-Ler C2-04-ESTRELAS-CONTRATO-20261127.md e AQUISICAO-D-20261127.md.
+Ler C2-04-ESTRELAS-CONTRATO-20261127.md e AQUISICAO-E-20261127.md.
 Meta100mil fontes GaiaDR3,33campos, IDs TEXTO, épocaJ2016.0TCB, nulos/erros/
 correlações preservados; posição inversa da paralaxe explicitamente estimada.
 Sem propagar velocidade radial ausente. Produto do dono não foi alterado.
@@ -49,10 +49,12 @@ Não retomar seu resumer nem criar cópia desse job.27c particionada sem página
 recusou timeout na faixa17.5–20 após31244IDs, zero linhas completas. Preservar.
 
 Aquisição ATIVA — NÃO DUPLICAR
-python3 scripts/fetch-c204-stars-v4.py --label20261127d, unifiedexec62656.
-Progresso output/c204-stars-acquisition-20261127d/progress.json:
-selected=72917,rows=0,completed=False na gravação desta passagem.
-Receita-v3 seleciona IDs/paralaxes na tabela leve em faixas e páginas≤1000,
+python3 scripts/fetch-c204-stars-v5.py --label20261127e, unifiedexec86110.
+Progresso output/c204-stars-acquisition-20261127e/progress.json:
+selected=100000,rows=47000,completed=False na gravação desta passagem.
+27d também recusou timeout após72917IDs, sem linhas completas. Receita-v4
+recupera só o prefixo íntegro/selado de27d, mantém a falha no pai, subdivide
+a parte ainda não adquirida em0.25mas e seleciona IDs/paralaxes na tabela leve em faixas e páginas≤1000,
 com cursores exatos. Depois busca33campos COMPLETOS na gaia_source por IDs.
 Mesmos cortes (paralaxe>5mas,SNR≥50,RUWE<1.4,solução31/95,Gpresente), mesmo
 TOP100mil canônico. Nenhum campo ausente da tabela leve foi inventado.
@@ -65,9 +67,9 @@ Não editar fontes seladas pelo coletor ativo. Não rodar perfil gráfico junto.
 Próximo passo EXATO
 Aguardar esse processo; se completed=False, preservar a recusa e revisar causa
 em versão nova, sem relaxar cortes/meta/limites. Se completed=True:
-1. python3 scripts/audit-c204-stars-acquisition-v2.py --label20261127d
+1. python3 scripts/audit-c204-stars-acquisition-v3.py --label20261127e
 2. .tooling/python/Scripts/python.exe -Xutf8 scripts/build-c204-stars-index-v2.py
-   --label20261127a --acquisition-label20261127d
+   --label20261127a --acquisition-label20261127e
 3. .tooling/python/Scripts/python.exe -Xutf8 scripts/audit-c204-stars-index-v2.py
    --label20261127a
 NÃO executar builders/auditores-v1/UWS para esta cadeia paginada. Auditor de
@@ -77,14 +79,14 @@ contratar exposição/seleção no Atlas pelo painel/atalho comuns, com época,
 referencial, limites, erro/retorno explícitos. C2-16/17integração final adiada.
 
 Cota/backup
-Telemetria real2026-11-27T18:17:15.951Z:43%5h/44%semana restantes.
+Telemetria real2026-11-27T18:28:53.705Z:22%5h/41%semana restantes.
 Filtrar registros limit_id=codex com primary/secondary; eventos premium/null
 não informam essas duas janelas. Não inferir por contexto/tempo. Checkpoint≤8%
 e CONTINUAR até esgotamento efetivo, conclusão ou bloqueio real.
-Backup-v43 ACEITO15892arquivos,4blobs/3107831bytes, commit6213e39418ea331608705ef941bbef407c50d0b6,
-recibo github-source-local-20261127e. v44 preparado para avanço atual e recibos
-finalizados; executar --label20261127f. Excluir respostas/progresso mutáveis
-da aquisição ativa deste backup para não copiar arquivo em gravação. Sem push.
+Backup-v44 ACEITO15963arquivos,71blobs/29768430bytes, commit70597ca4f57bfa7745400ba2e01e1696e08b186e,
+recibo github-source-local-20261127f. Próximo backup precisa incluir receita-v4,
+fetch-v5/auditor-v3, recusa27d e esta passagem. Não copiar respostas/progresso
+mutáveis de27e enquanto o processo estiver ativo. Sem push.
 Snapshot /mnt/c/Users/Ian/cosmos2-github-snapshot-20261103, Ian,
 113548582+iangama@users.noreply.github.com, hooks ativos. Remoto republicado
 26/11 em4b404d10bb5519a677c8cf62d97b1fd076a33538; não herdar Git antigo.

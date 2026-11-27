@@ -1,0 +1,13 @@
+{
+  "index": 8,
+  "kind": "selection",
+  "parameters": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "votable/td",
+    "MAXREC": "1001",
+    "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 25 AND parallax <= 50 AND parallax <= 32.748574247848254 AND (parallax < 32.748574247848254 OR (parallax = 32.748574247848254 AND source_id > 718976395774536960)) ORDER BY parallax DESC,source_id ASC"
+  },
+  "body_sha256": "d9865faf139144430204794bb12b203834594afb45afcaea6e5e79f3a3bfc13c",
+  "started_utc": "2026-11-27T18:15:25.599995+00:00"
+}

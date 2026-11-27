@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VOTABLE version="1.4" xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/votable-1.4.xsd">
+<RESOURCE type="results">
+<INFO name="QUERY_STATUS" value="OK"/>
+<INFO name="PROVIDER" value="ARI (Astronomisches Rechen Institut - Heidelberg, Germany)">ARI's TAP access to the Gaia Archive.</INFO>
+<INFO name="QUERY" value="SELECT TOP 16 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax &gt; 5 AND parallax_over_error &gt;= 50 AND ruwe &lt; 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax &gt; 13.25 AND parallax &lt;= 13.5 AND parallax &lt;= 13.451911955608731 AND (parallax &lt; 13.451911955608731 OR (parallax = 13.451911955608731 AND source_id &gt; 386331556658667776)) ORDER BY parallax DESC,source_id ASC"/>
+<TABLE name="result_S1795803839136">
+<FIELD ID="source_id" datatype="long" name="source_id" ucd="meta.id;meta.main">
+<DESCRIPTION>Unique source identifier (unique within a particular Data Release)</DESCRIPTION>
+</FIELD>
+<FIELD ID="parallax" datatype="double" name="parallax" ucd="pos.parallax.trig" unit="mas">
+<DESCRIPTION>Parallax</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+  <TR>
+    <TD>303582036672499200</TD>
+    <TD>13.451671787100032</TD>
+  </TR>
+  <TR>
+    <TD>696025735516853632</TD>
+    <TD>13.451610900771401</TD>
+  </TR>
+  <TR>
+    <TD>716670479374653568</TD>
+    <TD>13.451603383032547</TD>
+  </TR>
+  <TR>
+    <TD>5275114640093280768</TD>
+    <TD>13.451583994722425</TD>
+  </TR>
+  <TR>
+    <TD>374956348657932928</TD>
+    <TD>13.451559765323294</TD>
+  </TR>
+  <TR>
+    <TD>138091414840667904</TD>
+    <TD>13.451557562302058</TD>
+  </TR>
+  <TR>
+    <TD>3023629424170457856</TD>
+    <TD>13.451554231026327</TD>
+  </TR>
+  <TR>
+    <TD>5774673006528647808</TD>
+    <TD>13.451543643693014</TD>
+  </TR>
+  <TR>
+    <TD>6783763065776243328</TD>
+    <TD>13.451495327701382</TD>
+  </TR>
+  <TR>
+    <TD>4417272163406317696</TD>
+    <TD>13.451472361733503</TD>
+  </TR>
+  <TR>
+    <TD>5813527372336681088</TD>
+    <TD>13.451447127297183</TD>
+  </TR>
+  <TR>
+    <TD>3755385026981340928</TD>
+    <TD>13.451436028061204</TD>
+  </TR>
+  <TR>
+    <TD>2143118556775981056</TD>
+    <TD>13.451402247133318</TD>
+  </TR>
+  <TR>
+    <TD>6833078876702240640</TD>
+    <TD>13.451377846629208</TD>
+  </TR>
+  <TR>
+    <TD>6767064095494979200</TD>
+    <TD>13.45133895785931</TD>
+  </TR>
+  <TR>
+    <TD>1086605152268620160</TD>
+    <TD>13.451292047785978</TD>
+  </TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE><RESOURCE type="meta" utype="adhoc:service" name="Datalink_GaiaDR3">
+<DESCRIPTION>Get all the linked data the specified Gaia-DR3 source ID.</DESCRIPTION>
+<PARAM arraysize="51" datatype="char" name="accessURL" ucd="meta.ref.url" value="https://gaia.ari.uni-heidelberg.de/datalink/gaiadr3">
+<DESCRIPTION>URL to invoke the service.</DESCRIPTION>
+</PARAM>
+<GROUP name="inputParams">
+<PARAM name="sourceid" datatype="long" ref="source_id" value=""/>
+</GROUP>
+</RESOURCE>
+</VOTABLE>

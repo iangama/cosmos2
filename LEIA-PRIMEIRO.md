@@ -1,4 +1,4 @@
-COSMOS2 —27/11: PERFIL DOS MAPAS ACEITO POR REVISÃO; AQUISIÇÃO GAIA PAGINADA ATIVA
+COSMOS2 —27/11: PERFIL DOS MAPAS ACEITO POR REVISÃO; DADOS E ÍNDICE GAIA100MIL ACEITOS
 
 Implementação local contínua autorizada. Sem subagentes/push. Preservar Cosmos
 /Revenant. Ler AGENTS.md e Agora/aceite21/11 de CAMADAS-QUATRO-FORCAS.md.
@@ -32,7 +32,7 @@ funcional/visualmente26/11 (18grupos100/150%,visual26b),146Python iguais.
 Reconciliação científica26a aceita; sem espectroscopia geral móvel/somaGR.
 
 Agora — C2-04 estrelas, FORA DA TELA
-Ler C2-04-ESTRELAS-CONTRATO-20261127.md e AQUISICAO-D-20261127.md.
+Ler C2-04-ESTRELAS-CONTRATO-20261127.md e AQUISICAO-E-20261127.md.
 Meta100mil fontes GaiaDR3,33campos, IDs TEXTO, épocaJ2016.0TCB, nulos/erros/
 correlações preservados; posição inversa da paralaxe explicitamente estimada.
 Sem propagar velocidade radial ausente. Produto do dono não foi alterado.
@@ -48,43 +48,48 @@ de erro; evidence/c204-stars-job-followup-20261127a.json/XML guardados.
 Não retomar seu resumer nem criar cópia desse job.27c particionada sem páginas
 recusou timeout na faixa17.5–20 após31244IDs, zero linhas completas. Preservar.
 
-Aquisição ATIVA — NÃO DUPLICAR
-python3 scripts/fetch-c204-stars-v4.py --label20261127d, unifiedexec62656.
-Progresso output/c204-stars-acquisition-20261127d/progress.json:
-selected=72917,rows=0,completed=False na gravação desta passagem.
-Receita-v3 seleciona IDs/paralaxes na tabela leve em faixas e páginas≤1000,
-com cursores exatos. Depois busca33campos COMPLETOS na gaia_source por IDs.
-Mesmos cortes (paralaxe>5mas,SNR≥50,RUWE<1.4,solução31/95,Gpresente), mesmo
-TOP100mil canônico. Nenhum campo ausente da tabela leve foi inventado.
-Todas as respostas/pedidos/status/bytes ficam preservados. VOTable recusa
-OVERFLOW/ERROR; contagem/ordem/cursor/IDs e montagem de CSV conferidos.
-Uma consulta por vez,60s/consulta,20min/96MiB total. CSV+índice≤256MiB.
-Fixture transport27a ACEITO8recusas e paging27a ACEITO empate/IDs/limites.
-Não editar fontes seladas pelo coletor ativo. Não rodar perfil gráfico junto.
+Aquisição e índice — CONCLUÍDOS/ACEITOS
+27e terminou18:36:40UTC:100mil IDs/100mil linhas/33campos,107páginas/13faixas,
+100lotes completos,50314764bytes de respostas. RawSHA256
+9aa6cc0158c43841cd4f98b734c07e2678897cea2264c8ceb579b698675b4ab7.
+Recupera só o prefixo íntegro/selado de27d, mantém sua falha no pai, subdivide
+a parte não adquirida em0.25mas. Mesmos cortes/ordem/TOP100mil canônicos.
+Recibos c204-stars-acquisition-audit-20261127e e c204-stars-index-audit-20261127a
+ACEITOS. Auditoria integral dos100mil campos/IDs,64comparações independentes
+80dps, erro relativo máximo5.002369871572852e-16. Busca readonly verificada.
+CSV42029126bytes+SQLite150269952bytes=192299078bytes, abaixo256MiB.
+Índice:output/c204-stars-index-20261127a/{index.json,catalogue.sqlite3}.
+Não repetir aquisição, builder ou auditor sem causa nova. As antigas recusas
+continuam recusadas.146módulos científicos/produto0.30.1 não mudaram.
 
-Próximo passo EXATO
-Aguardar esse processo; se completed=False, preservar a recusa e revisar causa
-em versão nova, sem relaxar cortes/meta/limites. Se completed=True:
-1. python3 scripts/audit-c204-stars-acquisition-v2.py --label20261127d
-2. .tooling/python/Scripts/python.exe -Xutf8 scripts/build-c204-stars-index-v2.py
-   --label20261127a --acquisition-label20261127d
-3. .tooling/python/Scripts/python.exe -Xutf8 scripts/audit-c204-stars-index-v2.py
-   --label20261127a
-NÃO executar builders/auditores-v1/UWS para esta cadeia paginada. Auditor de
-brutos reconcilia todas as faixas/páginas/lotes/valores; auditor do índice todas
-as100mil linhas/IDs e64comparações80dps, busca somente de leitura. Depois,
-contratar exposição/seleção no Atlas pelo painel/atalho comuns, com época,
-referencial, limites, erro/retorno explícitos. C2-16/17integração final adiada.
+Próximo passo EXATO — consulta fora da tela, depois jornada real
+Ler C2-04-ESTRELAS-CONSULTA-CONTRATO-20261127.md.
+output/c204-stars-staging-v1/app/star_browser.py está PREPARADO/COMPILA,
+ainda NÃO TESTADO. Fazer verificação real do Browser com índice aceito:
+carregamento assíncrono, paginação/prefixos/IDs textuais, concorrência de
+threads SQLite readonly, fonte ausente/alterada e recuperação. Não alterar
+star_catalogue.py nem outras fontes seladas pela aquisição/índice.
+Depois preparar NOVA candidata com endpoints/consulta, entrada por Dados e
+fontes→Catálogo GaiaDR3, ficha/unidades/época/nulos/limites/erro/retorno.
+Não alterar0.30.1 diretamente.0.31.0 necessita preparação/manifest/launcher
+compatível e preservação da sessão antes de troca. Curar100/150% pelo atalho
+original/mouse/teclado; API/DOM isolados não entregam jornada ao dono.
+Consulta de dados não é viagem3D/propagação/C2-04completo. Não inventar
+massa/raio/velocidade ausente. IntegraçãoC2-16/17 continua adiada.
 
 Cota/backup
-Telemetria real2026-11-27T18:17:15.951Z:43%5h/44%semana restantes.
-Filtrar registros limit_id=codex com primary/secondary; eventos premium/null
-não informam essas duas janelas. Não inferir por contexto/tempo. Checkpoint≤8%
-e CONTINUAR até esgotamento efetivo, conclusão ou bloqueio real.
-Backup-v43 ACEITO15892arquivos,4blobs/3107831bytes, commit6213e39418ea331608705ef941bbef407c50d0b6,
-recibo github-source-local-20261127e. v44 preparado para avanço atual e recibos
-finalizados; executar --label20261127f. Excluir respostas/progresso mutáveis
-da aquisição ativa deste backup para não copiar arquivo em gravação. Sem push.
+Telemetria real2026-11-27T18:38:52.364Z:1%5h/37%semana restantes.
+Filtrar limit_id=codex com primary/secondary; premium/null não informa estas
+janelas. Não inferir por contexto/tempo. Checkpoint salvo; continuar até
+esgotamento efetivo/conclusão/bloqueio. Não contornar limite esgotado.
+Backup-v44 ACEITO15963arquivos, commit70597ca4f57bfa7745400ba2e01e1696e08b186e,
+recibo github-source-local-20261127f. Backup-v45 preparado e em execução
+nesta passagem: scripts/sync-github-source-snapshot-v45.py --label20261127g.
+Consultar evidence/github-source-local-20261127g.json para resultado/commit;
+se ausente, conferir processo antes de repetir. Inclui brutos completos27d/e,
+CSV42MB, código/documentos/recibos/manifest do índice. SQLite150MB fica só
+local, reproduzível do CSV via builder-v2 (nova label se necessário).
+Sem push. O Browser novo ainda exige testes; não alegar entrega nativa.
 Snapshot /mnt/c/Users/Ian/cosmos2-github-snapshot-20261103, Ian,
 113548582+iangama@users.noreply.github.com, hooks ativos. Remoto republicado
 26/11 em4b404d10bb5519a677c8cf62d97b1fd076a33538; não herdar Git antigo.

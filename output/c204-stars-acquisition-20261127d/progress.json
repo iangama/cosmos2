@@ -1,0 +1,3227 @@
+{
+  "completed": false,
+  "accepted": false,
+  "started_utc": "2026-11-27T18:14:31.316629+00:00",
+  "generation": "paged-identities-full-rows/0.2.0",
+  "bytes": 5930236,
+  "request": "output/c204-stars-acquisition-20261127d/request.json",
+  "request_sha256": "0463a2694829daeec0ea0bda6e0b5ba227ffb20ec9eb5567897731345df0df30",
+  "source_sha256": {
+    "scripts/c204_stars_recipe_v1.py": "00b67b243100216f9c25e876474d51a653be00d8374e82765eaa91a21fa45106",
+    "C2-04-ESTRELAS-CONTRATO-20261127.md": "7b2d722e73570a510762bb4dec52df074429067065c3466f9a5a1646a40fcb6b",
+    "scripts/c204_stars_recipe_v2.py": "eef703e97cf252b25b075fb4951ae39f62ec73ab1ed5be6cfcd741715c00576b",
+    "C2-04-ESTRELAS-AQUISICAO-C-20261127.md": "cf54beecb5931d6858decff25c6bbe1d6afd0dfa8343815bf6931fd842759dd2",
+    "scripts/c204_stars_recipe_v3.py": "010ffb4aede0adb74628cb91fbe6daf89774c7efa2c08a5a3cf1032482e112e1",
+    "C2-04-ESTRELAS-AQUISICAO-D-20261127.md": "227e9e26ce819daf56ec121e3ecc155c722ece24617b77e84f90dab37d60fdbd",
+    "scripts/fetch-c204-stars-v4.py": "220ef9243988c675f26fe321b802255391460605fc65f9ef7c9c1a4e58c21cc7",
+    "scripts/c204_stars_transport_v1.py": "663c4e0cf9e1fcd160191049231ec84f49d24c9994fb980ca1f611aad4313edc",
+    "output/c204-stars-staging-v1/app/star_catalogue.py": "ddb75311318208340853f349a93c6f90f60ed489db543fabae37dafa421802a5",
+    "evidence/c204-stars-transport-20261127a.json": "3967165ea60a8d658b9babc1af58fa7304a90708c43d27b53aa9d65f4893f43e",
+    "evidence/c204-stars-paging-20261127a.json": "a619f40aa83405927bdfcbc869777b35863ff9cf7a87946b4c52fcabe719de52",
+    "evidence/c204-stars-job-followup-20261127a.json": "79f85075938f9f957de7c6053fc85edc0e9378cbd2a8b0dbdaba62efcf8ab197",
+    "evidence/c204-stars-schema-20261127a.json": "97cecffc492987480047bf353174efb5aef3f5909b2d839c64ac83cde27a1ba8"
+  },
+  "requests": [
+    {
+      "index": 0,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 100 ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "cb8f29a2eb87a49980d15ee9b667766c27435c04785fe7a0e999cefd55865e53",
+      "started_utc": "2026-11-27T18:14:31.327565+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/000-selection.request.json",
+      "request_sha256": "38ffdab5698686921172bb9f908944c44feda269eb532e2ad1b1c93bcf2e9d57",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:14:32 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/000-selection.vot",
+      "raw_sha256": "58524c550dc6267af57fcbf1c8fce7d0c65b21d75da0db34885e95ecf5337759",
+      "raw_bytes": 20436,
+      "finished_utc": "2026-11-27T18:14:32.924034+00:00"
+    },
+    {
+      "index": 1,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 50 AND parallax <= 100 ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "f425e36f53d40612e12e6ecc3f9cc2529c2698e33676dfbdd3385ca154451c91",
+      "started_utc": "2026-11-27T18:14:32.942004+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/001-selection.request.json",
+      "request_sha256": "1a420df6929b1255ddf4941077930f9c5311a8eb57974bccb6717b0165cabc1a",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:14:33 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/001-selection.vot",
+      "raw_sha256": "db0849f531da0060e2f3b324875fcf06e876e0fb8f3c4fa8afac99ae29ccbf86",
+      "raw_bytes": 80487,
+      "finished_utc": "2026-11-27T18:14:42.026070+00:00"
+    },
+    {
+      "index": 2,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 50 AND parallax <= 100 AND parallax <= 57.825885930820085 AND (parallax < 57.825885930820085 OR (parallax = 57.825885930820085 AND source_id > 4879015915487168384)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "8616e42787524edc21e473627a31d4cb8d3458a2f18f9d09abab1bd0ff2d5179",
+      "started_utc": "2026-11-27T18:14:42.045885+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/002-selection.request.json",
+      "request_sha256": "0f43deac74df6070fbb2a4d125a7ba2126a8fd5cadb4003825c2ca3e0db35503",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:14:43 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/002-selection.vot",
+      "raw_sha256": "ed3e4f7ef8335f6471bd2a93b92f5f4fbba0dcdab6b82d883ad4afe2f483f932",
+      "raw_bytes": 55772,
+      "finished_utc": "2026-11-27T18:14:49.906141+00:00"
+    },
+    {
+      "index": 3,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 25 AND parallax <= 50 ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "2da04627f266e33afcbb24f2d9ced809e8fa2d4b3b3cf5bdf0b1e86fccd55a79",
+      "started_utc": "2026-11-27T18:14:49.926376+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/003-selection.request.json",
+      "request_sha256": "da7288911177c52f0d96ae1577e7d0ab1e1f1e8201dd408f0dbdaa366d5e5343",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:14:50 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/003-selection.vot",
+      "raw_sha256": "6abb1b4b1ce8ae32d86720e8573a461bb1602d5d5ef2cb90b57958ede8425c4c",
+      "raw_bytes": 80654,
+      "finished_utc": "2026-11-27T18:14:56.916292+00:00"
+    },
+    {
+      "index": 4,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 25 AND parallax <= 50 AND parallax <= 43.736547215062203 AND (parallax < 43.736547215062203 OR (parallax = 43.736547215062203 AND source_id > 6846064551407418112)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "d570f7fc2814fe2671d0590bf93a8ef6204f4ec8039d5ee1e324174bb1de1a35",
+      "started_utc": "2026-11-27T18:14:56.937530+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/004-selection.request.json",
+      "request_sha256": "ab8ae0231cf1231ce7cb8895e7379e0eb14832e284ca0ff848df24915bc5a6e3",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:14:57 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/004-selection.vot",
+      "raw_sha256": "7311ac7d5db317c4a800150c53e90a4eba6237ea075ef9ad7ab186c12129b30a",
+      "raw_bytes": 80900,
+      "finished_utc": "2026-11-27T18:15:04.842812+00:00"
+    },
+    {
+      "index": 5,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 25 AND parallax <= 50 AND parallax <= 39.669778144649136 AND (parallax < 39.669778144649136 OR (parallax = 39.669778144649136 AND source_id > 6134015259283555584)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "f567ef02b05cd8e2a8acb34d34d518b42e9f16e96e7c21974b1d10c6eef94cd0",
+      "started_utc": "2026-11-27T18:15:04.865155+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/005-selection.request.json",
+      "request_sha256": "405589af224b36757ab5e9972a118491f389bbcb08c00e4525772caae788f0bc",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:15:05 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/005-selection.vot",
+      "raw_sha256": "7749e6488ac8f62f9e03a9e57f804ce51da0d0df00c15be1c4ab2f41b6049aa6",
+      "raw_bytes": 80877,
+      "finished_utc": "2026-11-27T18:15:11.174609+00:00"
+    },
+    {
+      "index": 6,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 25 AND parallax <= 50 AND parallax <= 36.763770147591522 AND (parallax < 36.763770147591522 OR (parallax = 36.763770147591522 AND source_id > 941763766826062592)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "294569bc2b51bfd6bdf3c882fb3b384a4e52cbc18dad1c351589552b67c130f6",
+      "started_utc": "2026-11-27T18:15:11.194632+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/006-selection.request.json",
+      "request_sha256": "66628124076f3b5e92698467324251c570b10bb7e7288ed54ba1e5935f8602d9",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:15:12 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/006-selection.vot",
+      "raw_sha256": "58b4b42032241bf70f757d7d2d6954439ba4f01542f16ac0473048808c9c14e4",
+      "raw_bytes": 80882,
+      "finished_utc": "2026-11-27T18:15:18.827715+00:00"
+    },
+    {
+      "index": 7,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 25 AND parallax <= 50 AND parallax <= 34.527807795237514 AND (parallax < 34.527807795237514 OR (parallax = 34.527807795237514 AND source_id > 2404125295604535040)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "01818bd1772c3a1a00381df5dd8fccd365d25e3cfe3ea11139b60f5086cf4096",
+      "started_utc": "2026-11-27T18:15:18.852766+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/007-selection.request.json",
+      "request_sha256": "1e3f628c9c56f081d49d97f22fb645cdc7a5696305cca621e38c3a03596502ee",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:15:19 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/007-selection.vot",
+      "raw_sha256": "05fcce3daa758323bcf7d471176c389455c9a8027e7a46d68128e9ae40c9d306",
+      "raw_bytes": 80907,
+      "finished_utc": "2026-11-27T18:15:25.580204+00:00"
+    },
+    {
+      "index": 8,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 25 AND parallax <= 50 AND parallax <= 32.748574247848254 AND (parallax < 32.748574247848254 OR (parallax = 32.748574247848254 AND source_id > 718976395774536960)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "d9865faf139144430204794bb12b203834594afb45afcaea6e5e79f3a3bfc13c",
+      "started_utc": "2026-11-27T18:15:25.599995+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/008-selection.request.json",
+      "request_sha256": "ca55019b817efad565e4a09bee09f0b53410a57f32659ebf0b4d4bf1807dc2a0",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:15:27 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/008-selection.vot",
+      "raw_sha256": "af3b72f3f3b1e05c30d039aaacb43ff4c78272d138bc8aa1042b449a28ad08c3",
+      "raw_bytes": 81079,
+      "finished_utc": "2026-11-27T18:15:33.859283+00:00"
+    },
+    {
+      "index": 9,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 25 AND parallax <= 50 AND parallax <= 31.343317314139234 AND (parallax < 31.343317314139234 OR (parallax = 31.343317314139234 AND source_id > 6580822871745518976)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "cc0e3da945ae88972e5ce3520b7a15f658aab2a099dc50070e2050dd30e8ad0d",
+      "started_utc": "2026-11-27T18:15:33.902502+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/009-selection.request.json",
+      "request_sha256": "3978b0a667c79e2686ac1fab1218f28e1be479a9fa44b7da772ac680fdda7b80",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:15:36 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/009-selection.vot",
+      "raw_sha256": "8d23a37d489606300237aa1ee34052d94a1b99d042a5bce3a371ab9263972241",
+      "raw_bytes": 81213,
+      "finished_utc": "2026-11-27T18:15:41.178164+00:00"
+    },
+    {
+      "index": 10,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 25 AND parallax <= 50 AND parallax <= 30.080660709791793 AND (parallax < 30.080660709791793 OR (parallax = 30.080660709791793 AND source_id > 216499066485190144)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "5b0678cc2f6b9ff2fac9988d956503ae043e0a445325600279506cb6ace260ef",
+      "started_utc": "2026-11-27T18:15:41.200300+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/010-selection.request.json",
+      "request_sha256": "95def83b4002066de61c22ea38e2f7272d7492533093ef65d7c96fdb453b185a",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:15:44 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/010-selection.vot",
+      "raw_sha256": "1e7098bf3ecc0ef3d98a6b6b83635632153a623e8523af24b8287ce40c2a3326",
+      "raw_bytes": 81280,
+      "finished_utc": "2026-11-27T18:15:51.117024+00:00"
+    },
+    {
+      "index": 11,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 25 AND parallax <= 50 AND parallax <= 29.071636406604622 AND (parallax < 29.071636406604622 OR (parallax = 29.071636406604622 AND source_id > 4699670351927312768)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "84846003131291cb7342aefefeef06f8b2ab5acde787e263b72f7ba882e410a0",
+      "started_utc": "2026-11-27T18:15:51.138926+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/011-selection.request.json",
+      "request_sha256": "dbf22b85cd6ac1644bac51cabfaff245b1c9e044232ccbb4c097f7eba1d256ad",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:15:52 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/011-selection.vot",
+      "raw_sha256": "77951ce1c483b44ac8aab41d29ce00a584c9ff338b2da494615f19f3ab5229fd",
+      "raw_bytes": 81298,
+      "finished_utc": "2026-11-27T18:15:57.406043+00:00"
+    },
+    {
+      "index": 12,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 25 AND parallax <= 50 AND parallax <= 28.139259373687793 AND (parallax < 28.139259373687793 OR (parallax = 28.139259373687793 AND source_id > 5386627109385889536)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "30188706b27908a3a9798572058e47530e76db344f4b21c6f0ee0b8cda6fa56a",
+      "started_utc": "2026-11-27T18:15:57.427791+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/012-selection.request.json",
+      "request_sha256": "e842a11e1ae125df906c42364c6c9d042e784c444303178a56e1061992549361",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:15:58 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/012-selection.vot",
+      "raw_sha256": "085316215a7fd095f54a806897fc1f4ab821b665cd64ed15fffa7499afc4e7a6",
+      "raw_bytes": 81288,
+      "finished_utc": "2026-11-27T18:15:58.807345+00:00"
+    },
+    {
+      "index": 13,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 25 AND parallax <= 50 AND parallax <= 27.358600512271853 AND (parallax < 27.358600512271853 OR (parallax = 27.358600512271853 AND source_id > 4244170137974089728)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "15540182ba8a69208222502c668e66d6851f1808b9cb493744713125360d9518",
+      "started_utc": "2026-11-27T18:15:58.828801+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/013-selection.request.json",
+      "request_sha256": "6bbacc1dcad5d83a8e9757433c6ff9131eb941b0d81f4156e718e4a9d10f1bf9",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:00 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/013-selection.vot",
+      "raw_sha256": "58af31e03596dbfa9f83241843087e27132973830a409f2c81d84b54148f0ab1",
+      "raw_bytes": 81278,
+      "finished_utc": "2026-11-27T18:15:59.894376+00:00"
+    },
+    {
+      "index": 14,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 25 AND parallax <= 50 AND parallax <= 26.669179440725102 AND (parallax < 26.669179440725102 OR (parallax = 26.669179440725102 AND source_id > 2335432795558314112)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "f98f360ae0590eccc291b3f0692ab554fec150e30418d1ff3e1e16d8900b0fea",
+      "started_utc": "2026-11-27T18:15:59.915895+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/014-selection.request.json",
+      "request_sha256": "b34f3a3b0612a6d1fab70589c7dab423e5d79257fcbcb1011e1e623dd5bce811",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:01 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/014-selection.vot",
+      "raw_sha256": "5472adbb54137408d65502a4351123c568b1e0480ae6e86a637f789cbcc9ca89",
+      "raw_bytes": 81280,
+      "finished_utc": "2026-11-27T18:16:00.987378+00:00"
+    },
+    {
+      "index": 15,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 25 AND parallax <= 50 AND parallax <= 26.014087151036072 AND (parallax < 26.014087151036072 OR (parallax = 26.014087151036072 AND source_id > 6915878523250505856)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "4e6353e8b24d9e91365bf9daa393e6822215bb9534d16869665fafa5311f2677",
+      "started_utc": "2026-11-27T18:16:01.008118+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/015-selection.request.json",
+      "request_sha256": "6607a0c894b79d7fafc04ef79ae41c2160c805913e394ab1435daf0cfd021773",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:02 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/015-selection.vot",
+      "raw_sha256": "36c8f72bc6af71b95efac9318d3fe1aa640a633f20060c140fe824addac6cdc9",
+      "raw_bytes": 81249,
+      "finished_utc": "2026-11-27T18:16:02.143178+00:00"
+    },
+    {
+      "index": 16,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 25 AND parallax <= 50 AND parallax <= 25.437613115957674 AND (parallax < 25.437613115957674 OR (parallax = 25.437613115957674 AND source_id > 4855311338144262656)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "8e56f987e5ea72760fd8f42abc77d979fc853dcdccd4d5ed2a04470f047dfadc",
+      "started_utc": "2026-11-27T18:16:02.166586+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/016-selection.request.json",
+      "request_sha256": "d6d6926d408836060f448e2d9d876c36e1971e4d93b78430ec80582d8a9c5cde",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:04 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/016-selection.vot",
+      "raw_sha256": "0c50f1a0f558b39c60696439bacaeb9b7434100fd2860a3e0e986e77cb23f212",
+      "raw_bytes": 65056,
+      "finished_utc": "2026-11-27T18:16:03.209813+00:00"
+    },
+    {
+      "index": 17,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 20 AND parallax <= 25 ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "4f3075cc7969ae5ff4ea02663a0d47a75f04f2fabc783610eec8864ccab695b8",
+      "started_utc": "2026-11-27T18:16:03.229788+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/017-selection.request.json",
+      "request_sha256": "24269193554f21f5f9bce446d4fa0efd98a779ac7ba7ec2c8b4d6e1e50010293",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:05 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/017-selection.vot",
+      "raw_sha256": "9c9a73699cad731db1f881153125738af73c58946a41d5b53029149bd51c0434",
+      "raw_bytes": 81129,
+      "finished_utc": "2026-11-27T18:16:10.644291+00:00"
+    },
+    {
+      "index": 18,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 20 AND parallax <= 25 AND parallax <= 24.494639005613973 AND (parallax < 24.494639005613973 OR (parallax = 24.494639005613973 AND source_id > 6687258655331524096)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "a798fc704f2001703120859bfb87a2569b72e8221d6ace2dc1efef4027aeab58",
+      "started_utc": "2026-11-27T18:16:10.665995+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/018-selection.request.json",
+      "request_sha256": "fea9a0fbd897035505bf0d32bbc06423a4b71f43625881418e542d7d941ea6d1",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:13 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/018-selection.vot",
+      "raw_sha256": "13f8c0f15782ca7f59148d87a4144b6612c5bd91bbf3fae19def6338b08aca82",
+      "raw_bytes": 81268,
+      "finished_utc": "2026-11-27T18:16:17.072108+00:00"
+    },
+    {
+      "index": 19,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 20 AND parallax <= 25 AND parallax <= 24.033073570426247 AND (parallax < 24.033073570426247 OR (parallax = 24.033073570426247 AND source_id > 6483400781405415552)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "8de68365876fbef7c242e0d16c44f18dcdeb6e5f9de7bfec63b9b65e52340083",
+      "started_utc": "2026-11-27T18:16:17.093196+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/019-selection.request.json",
+      "request_sha256": "7c3f1f4b06d94a1c7c4c61512d48d19cdcf4cd4e2c0edcbfe097fb55972b025f",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:20 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/019-selection.vot",
+      "raw_sha256": "742bbdfb477f1b1a140a1943cef391b421bcc35dfa22b7ed2076fbeaf965d651",
+      "raw_bytes": 81298,
+      "finished_utc": "2026-11-27T18:16:26.180675+00:00"
+    },
+    {
+      "index": 20,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 20 AND parallax <= 25 AND parallax <= 23.591337799579691 AND (parallax < 23.591337799579691 OR (parallax = 23.591337799579691 AND source_id > 990646133947711104)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "e40fa82a53e1b92c605e96c8e12f18636d6c09a28f72aea4c9d112dc34673a76",
+      "started_utc": "2026-11-27T18:16:26.202771+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/020-selection.request.json",
+      "request_sha256": "bb8b52ee159f8757cdf4a5a7c8f174f7d608592f907f6349ee718ce3714db109",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:27 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/020-selection.vot",
+      "raw_sha256": "daebd06c4445cabf3181e84cf6064dead8ac19ffb4f50c143579eb15eea4c898",
+      "raw_bytes": 81309,
+      "finished_utc": "2026-11-27T18:16:32.714998+00:00"
+    },
+    {
+      "index": 21,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 20 AND parallax <= 25 AND parallax <= 23.195806674074994 AND (parallax < 23.195806674074994 OR (parallax = 23.195806674074994 AND source_id > 805020842873486848)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "453ccdc5c611d39dad0e64f631d40e9d0fc7eced0f2e838aeee98610dd9fec51",
+      "started_utc": "2026-11-27T18:16:32.739436+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/021-selection.request.json",
+      "request_sha256": "7fbbd8ee30c0316ffe8f9fd390231f228eafc9c8ceb32a0bdf12f87c4de8f817",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:34 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/021-selection.vot",
+      "raw_sha256": "aa049d5524dbd82a6ba760fde5b1d3867fc8b5b47182912283bb6a7039c89819",
+      "raw_bytes": 81266,
+      "finished_utc": "2026-11-27T18:16:37.875709+00:00"
+    },
+    {
+      "index": 22,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 20 AND parallax <= 25 AND parallax <= 22.849367381389158 AND (parallax < 22.849367381389158 OR (parallax = 22.849367381389158 AND source_id > 5494644467426180992)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "4a5399ad66d189589eb883511eb911f0acfb66ef4e9abc55eb1a97701176020f",
+      "started_utc": "2026-11-27T18:16:37.897330+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/022-selection.request.json",
+      "request_sha256": "392591b1c0cd387582d2cb7944de6dc04e87716cdf0bd0d287faebbab7966e71",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:40 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/022-selection.vot",
+      "raw_sha256": "e1ee0337f2a8d3828084cd0e9be4d95e746f28a0b4a56827fe2646ccdc59f073",
+      "raw_bytes": 81280,
+      "finished_utc": "2026-11-27T18:16:39.076944+00:00"
+    },
+    {
+      "index": 23,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 20 AND parallax <= 25 AND parallax <= 22.502372601150952 AND (parallax < 22.502372601150952 OR (parallax = 22.502372601150952 AND source_id > 2030169713022898048)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "82e62a30085137502616b44553ebdc8d38470c08f10a298583fda57b14add429",
+      "started_utc": "2026-11-27T18:16:39.098682+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/023-selection.request.json",
+      "request_sha256": "c80f5262e541525ab6b3f7393a75b19069ad9f07f46603dc01c2fcde598d554a",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:41 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/023-selection.vot",
+      "raw_sha256": "4fce399b73bc47b37df483000cb34bd16e35f4f2862122db826409ac5df4e27e",
+      "raw_bytes": 81276,
+      "finished_utc": "2026-11-27T18:16:40.256187+00:00"
+    },
+    {
+      "index": 24,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 20 AND parallax <= 25 AND parallax <= 22.175916792077821 AND (parallax < 22.175916792077821 OR (parallax = 22.175916792077821 AND source_id > 2466437475703854208)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "13915342cb6a714e68033be07af87b98dcfecc3bab7b9d71fea90db048d4cdf9",
+      "started_utc": "2026-11-27T18:16:40.280890+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/024-selection.request.json",
+      "request_sha256": "814878a1a20002b209a372aaa69a93c0850b136ec59486909b8235c099ca1021",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:42 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/024-selection.vot",
+      "raw_sha256": "1ca2b837be7e7ea5a0835c972160dbd68815b58593505c7d12b23ca5a9ec22f8",
+      "raw_bytes": 81251,
+      "finished_utc": "2026-11-27T18:16:41.386125+00:00"
+    },
+    {
+      "index": 25,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 20 AND parallax <= 25 AND parallax <= 21.872637375075637 AND (parallax < 21.872637375075637 OR (parallax = 21.872637375075637 AND source_id > 2016589713595827072)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "4a5480fdfeb86142ead862e67c34efd55dbaacf4f4c9b4be12fd5e9f918294a7",
+      "started_utc": "2026-11-27T18:16:41.408171+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/025-selection.request.json",
+      "request_sha256": "5cda5dafbad2f2a99388a561512f7669ef99ceaced14493d3a293578f3ce07fc",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:43 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/025-selection.vot",
+      "raw_sha256": "cd0079b3345d40cf878dcb3f492b75bb6adb87f0a912ca6e12728b5725b959f5",
+      "raw_bytes": 81249,
+      "finished_utc": "2026-11-27T18:16:42.568155+00:00"
+    },
+    {
+      "index": 26,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 20 AND parallax <= 25 AND parallax <= 21.586445755378904 AND (parallax < 21.586445755378904 OR (parallax = 21.586445755378904 AND source_id > 3611733347480470144)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "2fdfcb8f74033d32e901296a087ab8e489eb538e1c7907316a0a06e38833eb43",
+      "started_utc": "2026-11-27T18:16:42.590108+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/026-selection.request.json",
+      "request_sha256": "11b18e11f853c933c4332de045ebf4e14c4c7eb3766764fc809e7a1c8c723227",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:45 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/026-selection.vot",
+      "raw_sha256": "35b7a7a7cf5dc2794f1e3b2092faa8c11c687499e7f49ce0f9516eab39d19ecd",
+      "raw_bytes": 81241,
+      "finished_utc": "2026-11-27T18:16:43.681288+00:00"
+    },
+    {
+      "index": 27,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 20 AND parallax <= 25 AND parallax <= 21.306796023237144 AND (parallax < 21.306796023237144 OR (parallax = 21.306796023237144 AND source_id > 6332867636583033344)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "be7fdcaa6664fbe88d1723daf6983fdc64db20ac7e10dd14ca256b543f4d77be",
+      "started_utc": "2026-11-27T18:16:43.704323+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/027-selection.request.json",
+      "request_sha256": "dceaf92ec94b87d89083c5d649c06f92b3ec615c46ffa725546b4f55db7fdc85",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:46 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/027-selection.vot",
+      "raw_sha256": "bb45ac6c9c7f169798ec3b232f4183560d3c9534a0bab9d4591faf5c0ea37670",
+      "raw_bytes": 81259,
+      "finished_utc": "2026-11-27T18:16:44.780463+00:00"
+    },
+    {
+      "index": 28,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 20 AND parallax <= 25 AND parallax <= 21.057645273263066 AND (parallax < 21.057645273263066 OR (parallax = 21.057645273263066 AND source_id > 2184266679940743040)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "601d60517155cee3f4b99562e01e09ac4f2ac9ddbe29947ea5f75db6b63f39c9",
+      "started_utc": "2026-11-27T18:16:44.801552+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/028-selection.request.json",
+      "request_sha256": "c1ff8e7d4327969bcc5373c1ee7b8cad2f25769f0ef91e3c16394aa13fe81249",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:47 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/028-selection.vot",
+      "raw_sha256": "bcdc8922cf0a29111c9ed3eb0419835afce706747f0233cebd26b304acdba30d",
+      "raw_bytes": 81264,
+      "finished_utc": "2026-11-27T18:16:45.922333+00:00"
+    },
+    {
+      "index": 29,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 20 AND parallax <= 25 AND parallax <= 20.798786207560717 AND (parallax < 20.798786207560717 OR (parallax = 20.798786207560717 AND source_id > 6163893903646931712)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "bf5e5c440d87740496ddbe55f12aed1bd44445462cfb0e5c14ce168f7dcc0312",
+      "started_utc": "2026-11-27T18:16:45.943732+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/029-selection.request.json",
+      "request_sha256": "abc2693ead40f4a414c536e8d4e22f41c529b371597aedd55199a53454aa125d",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:48 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/029-selection.vot",
+      "raw_sha256": "14a8182da7a75e74130f6ba5888975218a7287e9a3d6fb0e4ec6271013d11eb5",
+      "raw_bytes": 81265,
+      "finished_utc": "2026-11-27T18:16:47.034125+00:00"
+    },
+    {
+      "index": 30,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 20 AND parallax <= 25 AND parallax <= 20.560708389567033 AND (parallax < 20.560708389567033 OR (parallax = 20.560708389567033 AND source_id > 3952487673264646272)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "a8c36efe3ef35e73c39e13bdc52590c253810250f8570c94bf8e96b60bb775cf",
+      "started_utc": "2026-11-27T18:16:47.055655+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/030-selection.request.json",
+      "request_sha256": "b7a2e56bf29487b98b246a125c6c400aec19f363c4ac901fd8b05d85e0f07cb5",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:50 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/030-selection.vot",
+      "raw_sha256": "ba881656f598e4a451ca937c2491f284b28d2ac3cae1c34c9a87337ed5ca4591",
+      "raw_bytes": 81257,
+      "finished_utc": "2026-11-27T18:16:48.111213+00:00"
+    },
+    {
+      "index": 31,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 20 AND parallax <= 25 AND parallax <= 20.328578135526868 AND (parallax < 20.328578135526868 OR (parallax = 20.328578135526868 AND source_id > 1957736635726467840)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "be9442f7979349d965c71c96551b941a3043f5ec64bf26d29cf4fa3c593c82fd",
+      "started_utc": "2026-11-27T18:16:48.132526+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/031-selection.request.json",
+      "request_sha256": "dfacc17b5fda22bbd550c7893c73f31552fe62be2bca2cf370dbbfc7f4a30d58",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:51 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/031-selection.vot",
+      "raw_sha256": "014d018941bf018e441bfb94358c3619f3f4000f91b12461dc5ba50db632f5ee",
+      "raw_bytes": 81283,
+      "finished_utc": "2026-11-27T18:16:49.223948+00:00"
+    },
+    {
+      "index": 32,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 20 AND parallax <= 25 AND parallax <= 20.112730864439939 AND (parallax < 20.112730864439939 OR (parallax = 20.112730864439939 AND source_id > 759923170865968384)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "b14a7b0526c46612990e54aaa5f634021540cf5cb0524f795388589f74b6aa9a",
+      "started_utc": "2026-11-27T18:16:49.245236+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/032-selection.request.json",
+      "request_sha256": "6dac7edc3e439c3820faf060529351b4a5f43e475621f06d2a58b27be693d7b9",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:52 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/032-selection.vot",
+      "raw_sha256": "81fd2057b464762343b7280ce1a8461910dec0bef3886b6cf17f4178350c3fbc",
+      "raw_bytes": 43912,
+      "finished_utc": "2026-11-27T18:11:11.011125+00:00"
+    },
+    {
+      "index": 33,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 17.5 AND parallax <= 20 ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "1ba6651bcc57de73b0449e1b159260c1738ea11e836cabc22c0c0c50fb1aa304",
+      "started_utc": "2026-11-27T18:11:11.033277+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/033-selection.request.json",
+      "request_sha256": "99640206fe21483a45e58fe344a472e043dae4d4b19d792f3474fb6deb87369d",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:53 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/033-selection.vot",
+      "raw_sha256": "c6f62571cede5fc678b873d576037733fe4999b489ae0fc1de4b3d3e9b0b76c3",
+      "raw_bytes": 81136,
+      "finished_utc": "2026-11-27T18:16:54.432947+00:00"
+    },
+    {
+      "index": 34,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 17.5 AND parallax <= 20 AND parallax <= 19.796326822296503 AND (parallax < 19.796326822296503 OR (parallax = 19.796326822296503 AND source_id > 4906676436880243840)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "00d3cfedf56706ab41a84d9171391791f095d91f37e91dfbd5c9dc9e413e9550",
+      "started_utc": "2026-11-27T18:16:54.457897+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/034-selection.request.json",
+      "request_sha256": "6111d03e918ea5cf70ab0403b3f50b7703ba29cb343d06081a0c95302992fa46",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:55 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/034-selection.vot",
+      "raw_sha256": "eeaad739e8fa94cdf461fcc7568c4f5d69a0b2aade54ca2e91ac75feb7980514",
+      "raw_bytes": 81291,
+      "finished_utc": "2026-11-27T18:16:55.817076+00:00"
+    },
+    {
+      "index": 35,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 17.5 AND parallax <= 20 AND parallax <= 19.594795087752214 AND (parallax < 19.594795087752214 OR (parallax = 19.594795087752214 AND source_id > 3553651065923732992)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "1b2ed8c4f2392123de0c76cc2d504e931183c312b6648377c964b05338ee789e",
+      "started_utc": "2026-11-27T18:16:55.842581+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/035-selection.request.json",
+      "request_sha256": "af58391f9588bb4cc269b281107027dcde680bec74059271a72313ace4a88820",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:56 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/035-selection.vot",
+      "raw_sha256": "7d0ee7c587f2986653ae25c02271a4de9fccc068674752c23d80e89b78465d82",
+      "raw_bytes": 81280,
+      "finished_utc": "2026-11-27T18:16:57.231688+00:00"
+    },
+    {
+      "index": 36,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 17.5 AND parallax <= 20 AND parallax <= 19.399586477786734 AND (parallax < 19.399586477786734 OR (parallax = 19.399586477786734 AND source_id > 4622409319111790464)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "25640a8e52563037e97b1ff9ad8b4f1943f0dbf8eb4167544e0172e629f19158",
+      "started_utc": "2026-11-27T18:16:57.255709+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/036-selection.request.json",
+      "request_sha256": "ff67bd68750a90508b7f897a9af0068154e036e8c54ad115fd292e491318a5db",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:57 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/036-selection.vot",
+      "raw_sha256": "9239725a7077cda80b103a2a553232cf6227f29638911e62a37441390178c221",
+      "raw_bytes": 81277,
+      "finished_utc": "2026-11-27T18:16:58.591876+00:00"
+    },
+    {
+      "index": 37,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 17.5 AND parallax <= 20 AND parallax <= 19.21619699539999 AND (parallax < 19.21619699539999 OR (parallax = 19.21619699539999 AND source_id > 1126961214737752064)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "25e3788404b6038e1d1d7cf43ff86da158b7ab8fd8ab67dea83bc4006c1eb662",
+      "started_utc": "2026-11-27T18:16:58.619411+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/037-selection.request.json",
+      "request_sha256": "a575e994d54f822610cc96ecde6baae4fb1227bdcef5bee2df1fdd6957e81cca",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:16:59 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/037-selection.vot",
+      "raw_sha256": "cfacb35abc6e0be1cd3e32d2e279bf46a02956a42c5ad305957580cd6aeda1a9",
+      "raw_bytes": 81274,
+      "finished_utc": "2026-11-27T18:17:00.576338+00:00"
+    },
+    {
+      "index": 38,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 17.5 AND parallax <= 20 AND parallax <= 19.035445347420364 AND (parallax < 19.035445347420364 OR (parallax = 19.035445347420364 AND source_id > 4417980489412988800)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "7764caea8e518a266f96b427f110a24c1c72c90b387aa89a74b7df63948a5ee7",
+      "started_utc": "2026-11-27T18:17:00.601731+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/038-selection.request.json",
+      "request_sha256": "b978144d490f6c978f282dfb9330874c56fb68573c2eafdc08692d5cc30d251a",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:01 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/038-selection.vot",
+      "raw_sha256": "ff7fd85ec8e402318cdb09f0c73fc384887802b8a53a251412058ce58b540e4b",
+      "raw_bytes": 81263,
+      "finished_utc": "2026-11-27T18:17:01.910603+00:00"
+    },
+    {
+      "index": 39,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 17.5 AND parallax <= 20 AND parallax <= 18.864644260769271 AND (parallax < 18.864644260769271 OR (parallax = 18.864644260769271 AND source_id > 2316143616395652480)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "f5a13325ffa9e5aa869c4d2497aac75c5fa88de71b7992d1218e6c211c9ce2ce",
+      "started_utc": "2026-11-27T18:17:01.934826+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/039-selection.request.json",
+      "request_sha256": "1f2c67cccd9d321ffe7b2e4533e60349b869adcabd9b99f796b60ab2cae9f01a",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:02 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/039-selection.vot",
+      "raw_sha256": "5aedb6a7d85cd4835dbd753285321d3f22c944924063bb7b2b42c9facb69fe95",
+      "raw_bytes": 81246,
+      "finished_utc": "2026-11-27T18:17:03.249680+00:00"
+    },
+    {
+      "index": 40,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 17.5 AND parallax <= 20 AND parallax <= 18.697234225855244 AND (parallax < 18.697234225855244 OR (parallax = 18.697234225855244 AND source_id > 3467334214823498240)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "c7d3f2c29a9728f55aad185dd3332429625b08e436dc7a6e51aec23512e53579",
+      "started_utc": "2026-11-27T18:17:03.276044+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/040-selection.request.json",
+      "request_sha256": "577949f3e64a0f20cd0a934d45bb09220b8e9d47703f32aeddceb0a8382f2b13",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:03 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/040-selection.vot",
+      "raw_sha256": "6e38e3538d2deb8d9f3e5f4aa6612c8e9c06aec7b97d839db9efede595c49efc",
+      "raw_bytes": 81265,
+      "finished_utc": "2026-11-27T18:17:04.599042+00:00"
+    },
+    {
+      "index": 41,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 17.5 AND parallax <= 20 AND parallax <= 18.541003046589399 AND (parallax < 18.541003046589399 OR (parallax = 18.541003046589399 AND source_id > 675676768880524160)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "ec40e800b515983d3d120aae1377ee1bfb6897456e5b12b84e9c0531ce5a69d8",
+      "started_utc": "2026-11-27T18:17:04.627674+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/041-selection.request.json",
+      "request_sha256": "25ed9a69028dcd32b76cec3fd50aeadec770aae36b8bfecfb38d2ac67a3d34c4",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:05 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/041-selection.vot",
+      "raw_sha256": "433b4df42ff62128511b28619988cd68abde2feb6d098dcf801c2f0ccc002390",
+      "raw_bytes": 81263,
+      "finished_utc": "2026-11-27T18:17:05.883553+00:00"
+    },
+    {
+      "index": 42,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 17.5 AND parallax <= 20 AND parallax <= 18.389291682955022 AND (parallax < 18.389291682955022 OR (parallax = 18.389291682955022 AND source_id > 3983541145807684480)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "b6403036a29ea8bf7d67ecbfa9ee256287b7409b5a957013176589f99c140f6b",
+      "started_utc": "2026-11-27T18:17:05.909209+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/042-selection.request.json",
+      "request_sha256": "24476593251f0fd1f210612d7c79a915af68dccbd888e4a1a376ceaed7850b31",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:06 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/042-selection.vot",
+      "raw_sha256": "84040349439058f8951920cbc2c1aa5ee9ca3abb738e89875fa439fcf0d36d21",
+      "raw_bytes": 81265,
+      "finished_utc": "2026-11-27T18:17:07.177948+00:00"
+    },
+    {
+      "index": 43,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 17.5 AND parallax <= 20 AND parallax <= 18.232834353819161 AND (parallax < 18.232834353819161 OR (parallax = 18.232834353819161 AND source_id > 2522325548665111424)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "88c826e7f0e3e4fb3082a4c3c675369ac390d98d3f0685c07b0891cc623e8147",
+      "started_utc": "2026-11-27T18:17:07.204321+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/043-selection.request.json",
+      "request_sha256": "95203655354fcc5613d537adb5ae257f4f9d1b9b8c8609596f985e2bebdd054b",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:07 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/043-selection.vot",
+      "raw_sha256": "fdd34311901f2d0630a99d761fbf04ea5800fe03cb94b426cd458dd4cd938f11",
+      "raw_bytes": 81241,
+      "finished_utc": "2026-11-27T18:17:08.472062+00:00"
+    },
+    {
+      "index": 44,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 17.5 AND parallax <= 20 AND parallax <= 18.082696880408943 AND (parallax < 18.082696880408943 OR (parallax = 18.082696880408943 AND source_id > 4192236905262028160)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "5a808d56711e23edf2a3f4c6ad1e5c1ee812c759f138cd867facdd6a6076612b",
+      "started_utc": "2026-11-27T18:17:08.498567+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/044-selection.request.json",
+      "request_sha256": "5e926985c206a5a92851b99dba90f1c0abbd784dcc5deeec2c30ec03969c5928",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:09 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/044-selection.vot",
+      "raw_sha256": "3717d6e5ae5eba9eee07eaf1c5924014da5dd6129ee4fbe281ef9cdc27c48b84",
+      "raw_bytes": 81326,
+      "finished_utc": "2026-11-27T18:17:09.698532+00:00"
+    },
+    {
+      "index": 45,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 17.5 AND parallax <= 20 AND parallax <= 17.93096678572789 AND (parallax < 17.93096678572789 OR (parallax = 17.93096678572789 AND source_id > 4697745519383969792)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "90ad057fe7f2379af9e1d1322e465e1dff239d92b11397de3ddcb72a30956b70",
+      "started_utc": "2026-11-27T18:17:09.724871+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/045-selection.request.json",
+      "request_sha256": "72c37136530d2befb6d00e02aad468d64901573053197f38c3d69a724aa4663f",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:10 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/045-selection.vot",
+      "raw_sha256": "97b65a2d0f33fc8222ad1c8890f4dc9904aded093fb95c439d9fe623fe58feb6",
+      "raw_bytes": 81254,
+      "finished_utc": "2026-11-27T18:17:10.903426+00:00"
+    },
+    {
+      "index": 46,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 17.5 AND parallax <= 20 AND parallax <= 17.784532286069272 AND (parallax < 17.784532286069272 OR (parallax = 17.784532286069272 AND source_id > 1834216537411315712)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "d80337a8636752795a23721de2f0114f11f89867a6d345b533c27c8bb7763d7a",
+      "started_utc": "2026-11-27T18:17:10.930058+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/046-selection.request.json",
+      "request_sha256": "76784a5d0685f25961bd0eb09c93e295ddf7da8db65a7fb3bd71346a3e3e9853",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:11 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/046-selection.vot",
+      "raw_sha256": "bad11bcf90384df8c44b7a97f46192795e9b250902fb10125462477a919b6e1d",
+      "raw_bytes": 81254,
+      "finished_utc": "2026-11-27T18:17:12.128070+00:00"
+    },
+    {
+      "index": 47,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 17.5 AND parallax <= 20 AND parallax <= 17.654742985643601 AND (parallax < 17.654742985643601 OR (parallax = 17.654742985643601 AND source_id > 6387518037406306304)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "3424dc7db34fdecde36550d47138409cd55b38e7131adf9c19ea0e04478b9f6c",
+      "started_utc": "2026-11-27T18:17:12.152763+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/047-selection.request.json",
+      "request_sha256": "21ff887960fed9fc0565663840eccaf6a1b9882480d8fd5b3c02a3a99f9b81a8",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:12 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/047-selection.vot",
+      "raw_sha256": "9f60ff31345b19c1c560bdf6c1db749453421a92735a20f2ac424c59a227f4c4",
+      "raw_bytes": 81253,
+      "finished_utc": "2026-11-27T18:17:13.303558+00:00"
+    },
+    {
+      "index": 48,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 17.5 AND parallax <= 20 AND parallax <= 17.52651605607339 AND (parallax < 17.52651605607339 OR (parallax = 17.52651605607339 AND source_id > 5602580470208046720)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "9a304b2bcbfc59cebcbeadce3d163883b8bfeb76139cf92c6a5fce5e66ff3a4e",
+      "started_utc": "2026-11-27T18:17:13.327863+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/048-selection.request.json",
+      "request_sha256": "1dd16baf5b2ed608bdb6605d6e72cf8c01e23d225ab088bb2efc08211e3b7db6",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:13 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/048-selection.vot",
+      "raw_sha256": "f131670364044575b3efc2ddda7e60de728717883c3d6ab48d3a356eab85696d",
+      "raw_bytes": 20581,
+      "finished_utc": "2026-11-27T18:17:14.258874+00:00"
+    },
+    {
+      "index": 49,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "33acceb2ea1b38e06cb3ab0e7fea54a6ee02b63fbb4b35c9792e2fb4eada0d43",
+      "started_utc": "2026-11-27T18:17:14.282418+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/049-selection.request.json",
+      "request_sha256": "ee71dea97e30f2f3b62f658f9de9592b6ac222820da91df8f4a39baa5920cbfc",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:14 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/049-selection.vot",
+      "raw_sha256": "6fbe4c66d723122e672725bbf5302782042a1aee5d8140804c931b2b23d412e8",
+      "raw_bytes": 81134,
+      "finished_utc": "2026-11-27T18:17:44.281698+00:00"
+    },
+    {
+      "index": 50,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 17.369913417718671 AND (parallax < 17.369913417718671 OR (parallax = 17.369913417718671 AND source_id > 2364894415783007232)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "6792382d2181bc77a6be0e52904837e7318f9de9a0255ebd425193a0e627abab",
+      "started_utc": "2026-11-27T18:17:44.308793+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/050-selection.request.json",
+      "request_sha256": "9f4068199880bb774684d75436a368c785796ffc025ec09ae62db4a082a738fd",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:44 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/050-selection.vot",
+      "raw_sha256": "2e28530f81e6edcfea6b7755ca7f9607fdfea72dd3ca98f94b0f50c8a2b378f3",
+      "raw_bytes": 81262,
+      "finished_utc": "2026-11-27T18:17:45.776034+00:00"
+    },
+    {
+      "index": 51,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 17.245201939384998 AND (parallax < 17.245201939384998 OR (parallax = 17.245201939384998 AND source_id > 3962530642536936960)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "523c3fb95c370d0918416a2d6f372b8f202bef7a7bd1c8bf0937c3db1c01b497",
+      "started_utc": "2026-11-27T18:17:45.802127+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/051-selection.request.json",
+      "request_sha256": "8a3e808613ae578cfac4c6f89ce129bbbb35ef5225792c86fb21ef82c5eff1b8",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:46 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/051-selection.vot",
+      "raw_sha256": "1f1d77ccc7e1ad4b48aa9ab23bc58b6f3732bcf55e3b009003c59240b822c96e",
+      "raw_bytes": 81278,
+      "finished_utc": "2026-11-27T18:17:47.135817+00:00"
+    },
+    {
+      "index": 52,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 17.121516337124259 AND (parallax < 17.121516337124259 OR (parallax = 17.121516337124259 AND source_id > 434767655207042944)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "d9bd58da6bddcf08497a636324ed88ecf52c54ba491c3db1f902f7217aa6d697",
+      "started_utc": "2026-11-27T18:17:47.162039+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/052-selection.request.json",
+      "request_sha256": "b41b72061f0cef0b28ea6e57c09e19965c19be241a4122175e77e295a1cbddb6",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:47 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/052-selection.vot",
+      "raw_sha256": "26dad570d8d85396ec01d3f0dcaa9323917c925a4df6e27e9058f5a755c774e9",
+      "raw_bytes": 81267,
+      "finished_utc": "2026-11-27T18:17:48.503131+00:00"
+    },
+    {
+      "index": 53,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 17.005962717166639 AND (parallax < 17.005962717166639 OR (parallax = 17.005962717166639 AND source_id > 5458186006175537536)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "05c261916d65f0cff7ba516f25e211bb072efb18e3f80684c44dfc6c0545dd08",
+      "started_utc": "2026-11-27T18:17:48.526500+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/053-selection.request.json",
+      "request_sha256": "f6ab65e78beb822500c958c43aad6da67eae23cf79880e5148dacdf03e0fa391",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:49 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/053-selection.vot",
+      "raw_sha256": "4456ba662a2be7e425faedefd780e581134479950206c9575f96d82fa43a37f7",
+      "raw_bytes": 81254,
+      "finished_utc": "2026-11-27T18:17:50.282388+00:00"
+    },
+    {
+      "index": 54,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 16.89315302184259 AND (parallax < 16.89315302184259 OR (parallax = 16.89315302184259 AND source_id > 1926867949856197376)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "5eacdd5945e929a8422f5ea736b251631017821c403909ef67ed26f07d705cc7",
+      "started_utc": "2026-11-27T18:17:50.320256+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/054-selection.request.json",
+      "request_sha256": "17bee81b7201f166d8aa76cb2255f92d23007fd4d6e036cc23e0083bfb9c4191",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:51 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/054-selection.vot",
+      "raw_sha256": "60f8e5405cc34c8d9c26803a8111c9dd92ad3bb35096c51ad81798eaf9801396",
+      "raw_bytes": 81279,
+      "finished_utc": "2026-11-27T18:17:51.552027+00:00"
+    },
+    {
+      "index": 55,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 16.782818736548837 AND (parallax < 16.782818736548837 OR (parallax = 16.782818736548837 AND source_id > 742287210514557440)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "08d270b55368eec9005f0e6a8fde9ed282e530ec95b0a5ac3334e075a58cc39d",
+      "started_utc": "2026-11-27T18:17:51.576061+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/055-selection.request.json",
+      "request_sha256": "c64c6358032560f9bac1c68d9b2b8914fd36cda6b5b81499ddf7fc3400331f5a",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:52 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/055-selection.vot",
+      "raw_sha256": "f790e656edbfe9a48ac8f073146fa04e36b8942d10d88ef5378355251649e5d8",
+      "raw_bytes": 81283,
+      "finished_utc": "2026-11-27T18:17:52.743721+00:00"
+    },
+    {
+      "index": 56,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 16.678455068303609 AND (parallax < 16.678455068303609 OR (parallax = 16.678455068303609 AND source_id > 5334732978110297344)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "21cdabe395679397a8a3ec1f3a7dbd7e111f545054e34d025c2168d1e5db6043",
+      "started_utc": "2026-11-27T18:17:52.767900+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/056-selection.request.json",
+      "request_sha256": "7974ca53e0339cb9e1bf3ef70dbfde785e0b3d231f71243f6fac84a1762d3900",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:53 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/056-selection.vot",
+      "raw_sha256": "6c1bbb91b26444f446928f9a82d48824a7ae0a52db4bd434cf909df750c137fa",
+      "raw_bytes": 81246,
+      "finished_utc": "2026-11-27T18:17:54.420257+00:00"
+    },
+    {
+      "index": 57,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 16.575660480319549 AND (parallax < 16.575660480319549 OR (parallax = 16.575660480319549 AND source_id > 2768950026864344448)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "ed71ea2993cedccc410e3ff26b14e1f87aca980c67f41d076eb51b45f0480867",
+      "started_utc": "2026-11-27T18:17:54.450966+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/057-selection.request.json",
+      "request_sha256": "73bb07e00bead170cc37f22c7fa39f990edb4fcfa0eb9c8f25ea1a0d4fe2cfcd",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:55 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/057-selection.vot",
+      "raw_sha256": "c043e671eb068257011f0d9b8519216bb996fae5c4658648a70496c67ce7c45d",
+      "raw_bytes": 81301,
+      "finished_utc": "2026-11-27T18:17:55.685641+00:00"
+    },
+    {
+      "index": 58,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 16.470229584167459 AND (parallax < 16.470229584167459 OR (parallax = 16.470229584167459 AND source_id > 4965665579309418240)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "aaca5d2c41ecee79ca4976173c62ba2c1c832dd4caacd76706c1bc90a7681aee",
+      "started_utc": "2026-11-27T18:17:55.712069+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/058-selection.request.json",
+      "request_sha256": "75e749241dc2213aa1e81b5c7b10b47968ea03ca90601deb1c12e964d8953fef",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:56 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/058-selection.vot",
+      "raw_sha256": "07422b9c9adbcdd8735cb49a390ddee0a438415f0f62b6980977c8fc55d1c388",
+      "raw_bytes": 81248,
+      "finished_utc": "2026-11-27T18:17:57.007646+00:00"
+    },
+    {
+      "index": 59,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 16.369133908405111 AND (parallax < 16.369133908405111 OR (parallax = 16.369133908405111 AND source_id > 4037685977501824128)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "014af22fe2002acd56a217f926d01a13f458013cbe24ed4b9d13c86d140e5c46",
+      "started_utc": "2026-11-27T18:17:57.039186+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/059-selection.request.json",
+      "request_sha256": "1998ff8030628dbd8aee7864e191756296397f2ac5b4c4698c372cbae0a16ff3",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:57 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/059-selection.vot",
+      "raw_sha256": "2f2efbb7b6b9a18dd592d58674fa3150664b9c1e374bc1bd3c6974c5f481c443",
+      "raw_bytes": 81252,
+      "finished_utc": "2026-11-27T18:17:58.268278+00:00"
+    },
+    {
+      "index": 60,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 16.267985522493422 AND (parallax < 16.267985522493422 OR (parallax = 16.267985522493422 AND source_id > 56296923784865408)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "05ae2076c0de7450aa06a989fef1275770083adfb8c3a54993900cba542f8d53",
+      "started_utc": "2026-11-27T18:17:58.296655+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/060-selection.request.json",
+      "request_sha256": "af80a2ea84b3a66484dc9a82381d37f27f906f403caa1b99e09dbd75b2310753",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:17:58 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/060-selection.vot",
+      "raw_sha256": "05e769070aaaa2c6800ce3d39a74175fbd7961300c9fd1dd4f3ecbac5e430a60",
+      "raw_bytes": 81281,
+      "finished_utc": "2026-11-27T18:17:59.562490+00:00"
+    },
+    {
+      "index": 61,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 16.171124345495372 AND (parallax < 16.171124345495372 OR (parallax = 16.171124345495372 AND source_id > 5614311400296195328)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "66791fe060edfdad4bc731d5c30dfb26920fba0eb2c6e00d496ec709f1a18b32",
+      "started_utc": "2026-11-27T18:17:59.590135+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/061-selection.request.json",
+      "request_sha256": "a1c197f63d6bd938f2e007b31a7b5801ca016bbb574b1c6b26fa11a5eedcfde7",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:18:00 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/061-selection.vot",
+      "raw_sha256": "3652956125654dc310452896b6c87e095909841f7bc4979e923aada875171efb",
+      "raw_bytes": 81293,
+      "finished_utc": "2026-11-27T18:18:00.871006+00:00"
+    },
+    {
+      "index": 62,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 16.082859416250791 AND (parallax < 16.082859416250791 OR (parallax = 16.082859416250791 AND source_id > 4809979268301705984)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "9d3e18cab1a51694111ec9a77ea20956fba39558be7305e714faf901ab3c2491",
+      "started_utc": "2026-11-27T18:18:00.900494+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/062-selection.request.json",
+      "request_sha256": "5c41f382eb202bdbdc95a4f03a37481758e7344684e31ee1433d2acc49524ef0",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:18:01 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/062-selection.vot",
+      "raw_sha256": "a5e01bf111f6753d74ecc6ace628cb13745780c6561908acbe41b7ce7c34e191",
+      "raw_bytes": 81278,
+      "finished_utc": "2026-11-27T18:18:02.159300+00:00"
+    },
+    {
+      "index": 63,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 15.994017105807639 AND (parallax < 15.994017105807639 OR (parallax = 15.994017105807639 AND source_id > 4381212373905307136)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "c2abc064689e708e8d36718ece97ba9a3a99371189a363e1678be9d99cd0687d",
+      "started_utc": "2026-11-27T18:18:02.185128+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/063-selection.request.json",
+      "request_sha256": "1c153ba83d02140e45439ba92c87e1b6568b50c7c3e5439327198999a1cbd095",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:18:02 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/063-selection.vot",
+      "raw_sha256": "9a9b745253890c927ed7e51746b28381a8a14ea8708da3402752571404ba900c",
+      "raw_bytes": 81462,
+      "finished_utc": "2026-11-27T18:18:03.401338+00:00"
+    },
+    {
+      "index": 64,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 15.901773514201638 AND (parallax < 15.901773514201638 OR (parallax = 15.901773514201638 AND source_id > 4382935480425114496)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "6a7ca447ca454c62ee17b04f0f3708731cbe2666d28050dfc29a7c149c749437",
+      "started_utc": "2026-11-27T18:18:03.427783+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/064-selection.request.json",
+      "request_sha256": "58879f32032ba669091cb6b8f745a063cf43a8b2cbc4187c868fcc6b365349f5",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:18:04 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/064-selection.vot",
+      "raw_sha256": "8e6b89cf065f6d4cfe0619a45c4e7c6409a0e68c402abfa804b83b3f78ca89d9",
+      "raw_bytes": 81481,
+      "finished_utc": "2026-11-27T18:18:04.653452+00:00"
+    },
+    {
+      "index": 65,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 15.811487307109719 AND (parallax < 15.811487307109719 OR (parallax = 15.811487307109719 AND source_id > 6443408687349056128)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "c7617c9380b03e9a43c3af23f09a1b825509ddde277845ef26826c9c56c3d6e3",
+      "started_utc": "2026-11-27T18:18:04.680716+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/065-selection.request.json",
+      "request_sha256": "542f2772e84d37e27ba473a35881735702313a595d736d9789bf0cfb2d22fa33",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:18:05 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/065-selection.vot",
+      "raw_sha256": "27e7823e5c285f6a1226ed39c040e18ea25d9ff7c5547f66b33c0484e6b2c719",
+      "raw_bytes": 81464,
+      "finished_utc": "2026-11-27T18:18:05.916024+00:00"
+    },
+    {
+      "index": 66,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 15.72648901688197 AND (parallax < 15.72648901688197 OR (parallax = 15.72648901688197 AND source_id > 5751366899071499136)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "f469553c35a8a3199934da4dcda3d5e9dc31d1257f28680d9620b8074d86468d",
+      "started_utc": "2026-11-27T18:18:05.944396+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/066-selection.request.json",
+      "request_sha256": "2eb39086d78701538d860e08f4eb37d6eaabaa331cd1288ba825449c6fb2b109",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:18:06 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/066-selection.vot",
+      "raw_sha256": "74d523633cf3361f83672c8a813a09298bc92404a91b02a882849c4136ffbbec",
+      "raw_bytes": 81487,
+      "finished_utc": "2026-11-27T18:18:07.179008+00:00"
+    },
+    {
+      "index": 67,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 15.638268410007527 AND (parallax < 15.638268410007527 OR (parallax = 15.638268410007527 AND source_id > 2387374716991576448)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "2da8622f7a0268c98a2b1d74463f6f891c5338653cdc457176a33307538f13e8",
+      "started_utc": "2026-11-27T18:18:07.205870+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/067-selection.request.json",
+      "request_sha256": "edaff10eb694b0ffc1f9827ec77f553c99a37d8d73d81fcc96bf490561ea91bc",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:18:07 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/067-selection.vot",
+      "raw_sha256": "140d616464b4f15abf4e2e6900e93a9718c6bc0897d63a3e0c4c939aeb1db0c1",
+      "raw_bytes": 81479,
+      "finished_utc": "2026-11-27T18:18:08.379617+00:00"
+    },
+    {
+      "index": 68,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 15.560149750285763 AND (parallax < 15.560149750285763 OR (parallax = 15.560149750285763 AND source_id > 3916101294448514048)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "37df987c0ef8862a0585961c84c096654dab662b8682d372227431bb60735c25",
+      "started_utc": "2026-11-27T18:18:08.405905+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/068-selection.request.json",
+      "request_sha256": "40e361bdfabaf4c397fca77444c5fa5836bcbf37254e8dbddbd4a102bfab34e7",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:18:09 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/068-selection.vot",
+      "raw_sha256": "5b8e13ce609007f5f2fdac75c3998e64d8bd83330db0a730d6d3be9b2f32d2cf",
+      "raw_bytes": 81500,
+      "finished_utc": "2026-11-27T18:18:09.557285+00:00"
+    },
+    {
+      "index": 69,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 15.480474874546397 AND (parallax < 15.480474874546397 OR (parallax = 15.480474874546397 AND source_id > 1380927372593915136)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "c9070120c50103d32046afd64c6218c645a7418733506949cbf99f777d1a37c0",
+      "started_utc": "2026-11-27T18:18:09.584538+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/069-selection.request.json",
+      "request_sha256": "21a54d40871614b1c5fe8d2bbbdc39a69a8ac41f0d35da310b09f54261b7e75d",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:18:10 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/069-selection.vot",
+      "raw_sha256": "afa7504b07da733d285fa3a6656bc8bc785658030840e00e8ac373792b741b5c",
+      "raw_bytes": 81490,
+      "finished_utc": "2026-11-27T18:18:10.738587+00:00"
+    },
+    {
+      "index": 70,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 15.40592208693884 AND (parallax < 15.40592208693884 OR (parallax = 15.40592208693884 AND source_id > 324004125129020544)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "76e5caac4bda96a78fc26ec7a57cb16d9b104c99aae78350efc4434ddaae6b8b",
+      "started_utc": "2026-11-27T18:18:10.769511+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/070-selection.request.json",
+      "request_sha256": "46211cd5d47775613184454c1ba5bec48a814f499fc4fb67eacf81b51b840151",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:18:11 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/070-selection.vot",
+      "raw_sha256": "9aa4ff73b600bde2e26bb474f9a9176ae0fffe707831d0b7911b57a051cceb33",
+      "raw_bytes": 81471,
+      "finished_utc": "2026-11-27T18:18:11.932642+00:00"
+    },
+    {
+      "index": 71,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 15.32811961684059 AND (parallax < 15.32811961684059 OR (parallax = 15.32811961684059 AND source_id > 341002128218584064)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "7bc542f29f55f3a4b51064097abfe8aa6bd7acdf7cfea5dd131878b65a658af0",
+      "started_utc": "2026-11-27T18:18:11.961937+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/071-selection.request.json",
+      "request_sha256": "0ef0be0c7c8e39eebbf19081afc75fca7da3a25c85073a88314f1867867fcd26",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:18:12 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/071-selection.vot",
+      "raw_sha256": "d7c00ccb0a801758fd4a3a50b0afb64b8eb5b8a71c7e448f15ea056a7513ce75",
+      "raw_bytes": 81465,
+      "finished_utc": "2026-11-27T18:18:13.111490+00:00"
+    },
+    {
+      "index": 72,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 15.25061935902111 AND (parallax < 15.25061935902111 OR (parallax = 15.25061935902111 AND source_id > 1715580160462910208)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "79046597dc22155140f39b649dec0f9529682631bdc728280b77f24412dbb628",
+      "started_utc": "2026-11-27T18:18:13.138182+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/072-selection.request.json",
+      "request_sha256": "233ba6c519a301b1ccde4258249c6975d3e048f250005aae2ff032350d7330f2",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:18:13 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/072-selection.vot",
+      "raw_sha256": "25da7909bee47946fd732ce6b5e4e6b4530af8e2342e60c5e2fce330d5e67505",
+      "raw_bytes": 81460,
+      "finished_utc": "2026-11-27T18:18:14.188621+00:00"
+    },
+    {
+      "index": 73,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 15.173909449518057 AND (parallax < 15.173909449518057 OR (parallax = 15.173909449518057 AND source_id > 6561696381647008384)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "6ef31f62df7bc06098828c82f4c4b004dd4a2cbcd4be85331a6935c3e31c13c1",
+      "started_utc": "2026-11-27T18:18:14.215365+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/073-selection.request.json",
+      "request_sha256": "9d1dcb587fed9e24064f180d427279fc444495f382a0970e20daaa3ab90e753e",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:18:14 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/073-selection.vot",
+      "raw_sha256": "23060897d3f3e8a765f738ab12b365c009f150731ca698e6fefd4a199b608996",
+      "raw_bytes": 81501,
+      "finished_utc": "2026-11-27T18:18:15.265595+00:00"
+    },
+    {
+      "index": 74,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 15.103019372323278 AND (parallax < 15.103019372323278 OR (parallax = 15.103019372323278 AND source_id > 402552754783480448)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "7c98db103a30a030c92b49d0dbcbc9b680ec71c9cd16f9ad5127e3f75865aef8",
+      "started_utc": "2026-11-27T18:18:15.291390+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/074-selection.request.json",
+      "request_sha256": "1f34959deccc17a7a37011fed2fdf4d64bf6bb5e635cc6c4af854d0c0a22859f",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:18:16 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/074-selection.vot",
+      "raw_sha256": "d57c4799f22551848f81c1fa7926c02a14ad06920f4376da1183a4718f55f261",
+      "raw_bytes": 81465,
+      "finished_utc": "2026-11-27T18:18:16.344871+00:00"
+    },
+    {
+      "index": 75,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 15 AND parallax <= 17.5 AND parallax <= 15.029218845684499 AND (parallax < 15.029218845684499 OR (parallax = 15.029218845684499 AND source_id > 1725309498338401920)) ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "4a4010e7df1574bd9a8eb7277e7a79d4bc885e0efea8bc25889f99c33decc012",
+      "started_utc": "2026-11-27T18:18:16.370487+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/075-selection.request.json",
+      "request_sha256": "67810c7571fe0b9be51309306a895620573d50857f8f8c17431d7d79f8c412b8",
+      "http": {
+        "status": 200,
+        "url": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+        "headers": {
+          "Date": "Fri, 27 Nov 2026 18:18:17 GMT",
+          "Server": "Apache",
+          "Connection": "close",
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/x-votable+xml; serialization=TABLEDATA;charset=UTF-8"
+        }
+      },
+      "raw": "output/c204-stars-acquisition-20261127d/requests/075-selection.vot",
+      "raw_sha256": "4cd8ddba845f0b329489d19292689ce3e223ce76413dc5be82de328e78ff80a4",
+      "raw_bytes": 36643,
+      "finished_utc": "2026-11-27T18:18:17.223282+00:00"
+    },
+    {
+      "index": 76,
+      "kind": "selection",
+      "parameters": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable/td",
+        "MAXREC": "1001",
+        "QUERY": "SELECT TOP 1000 source_id,parallax FROM gaiadr3.gaia_source_lite WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL AND parallax > 12.5 AND parallax <= 15 ORDER BY parallax DESC,source_id ASC"
+      },
+      "body_sha256": "d5a83e7f803f4489d531633828c14dfe9dd8e253a89eaa51e7f1257ec6bb080b",
+      "started_utc": "2026-11-27T18:18:17.247411+00:00",
+      "request_file": "output/c204-stars-acquisition-20261127d/requests/076-selection.request.json",
+      "request_sha256": "6d47aa813b850919c4eafbab6e77b2f4e6e1587cee94b7c6c32a91b88b6d4c4a",
+      "raw": "output/c204-stars-acquisition-20261127d/requests/076-selection.vot",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_bytes": 0,
+      "finished_utc": "2026-11-27T18:19:19.593935+00:00"
+    }
+  ],
+  "selectors": [
+    {
+      "request_index": 0,
+      "lower": 100,
+      "upper": null,
+      "remaining": 100000,
+      "limit": 1000,
+      "cursor": null,
+      "rows": 236
+    },
+    {
+      "request_index": 1,
+      "lower": 50,
+      "upper": 100,
+      "remaining": 99764,
+      "limit": 1000,
+      "cursor": null,
+      "rows": 1000
+    },
+    {
+      "request_index": 2,
+      "lower": 50,
+      "upper": 100,
+      "remaining": 98764,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "4879015915487168384",
+        "parallax": 57.825885930820085
+      },
+      "rows": 682
+    },
+    {
+      "request_index": 3,
+      "lower": 25,
+      "upper": 50,
+      "remaining": 98082,
+      "limit": 1000,
+      "cursor": null,
+      "rows": 1000
+    },
+    {
+      "request_index": 4,
+      "lower": 25,
+      "upper": 50,
+      "remaining": 97082,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "6846064551407418112",
+        "parallax": 43.7365472150622
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 5,
+      "lower": 25,
+      "upper": 50,
+      "remaining": 96082,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "6134015259283555584",
+        "parallax": 39.669778144649136
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 6,
+      "lower": 25,
+      "upper": 50,
+      "remaining": 95082,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "941763766826062592",
+        "parallax": 36.76377014759152
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 7,
+      "lower": 25,
+      "upper": 50,
+      "remaining": 94082,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "2404125295604535040",
+        "parallax": 34.527807795237514
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 8,
+      "lower": 25,
+      "upper": 50,
+      "remaining": 93082,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "718976395774536960",
+        "parallax": 32.74857424784825
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 9,
+      "lower": 25,
+      "upper": 50,
+      "remaining": 92082,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "6580822871745518976",
+        "parallax": 31.343317314139234
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 10,
+      "lower": 25,
+      "upper": 50,
+      "remaining": 91082,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "216499066485190144",
+        "parallax": 30.080660709791793
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 11,
+      "lower": 25,
+      "upper": 50,
+      "remaining": 90082,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "4699670351927312768",
+        "parallax": 29.071636406604622
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 12,
+      "lower": 25,
+      "upper": 50,
+      "remaining": 89082,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "5386627109385889536",
+        "parallax": 28.139259373687793
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 13,
+      "lower": 25,
+      "upper": 50,
+      "remaining": 88082,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "4244170137974089728",
+        "parallax": 27.358600512271853
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 14,
+      "lower": 25,
+      "upper": 50,
+      "remaining": 87082,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "2335432795558314112",
+        "parallax": 26.669179440725102
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 15,
+      "lower": 25,
+      "upper": 50,
+      "remaining": 86082,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "6915878523250505856",
+        "parallax": 26.014087151036072
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 16,
+      "lower": 25,
+      "upper": 50,
+      "remaining": 85082,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "4855311338144262656",
+        "parallax": 25.437613115957674
+      },
+      "rows": 796
+    },
+    {
+      "request_index": 17,
+      "lower": 20,
+      "upper": 25,
+      "remaining": 84286,
+      "limit": 1000,
+      "cursor": null,
+      "rows": 1000
+    },
+    {
+      "request_index": 18,
+      "lower": 20,
+      "upper": 25,
+      "remaining": 83286,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "6687258655331524096",
+        "parallax": 24.494639005613973
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 19,
+      "lower": 20,
+      "upper": 25,
+      "remaining": 82286,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "6483400781405415552",
+        "parallax": 24.033073570426247
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 20,
+      "lower": 20,
+      "upper": 25,
+      "remaining": 81286,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "990646133947711104",
+        "parallax": 23.59133779957969
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 21,
+      "lower": 20,
+      "upper": 25,
+      "remaining": 80286,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "805020842873486848",
+        "parallax": 23.195806674074994
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 22,
+      "lower": 20,
+      "upper": 25,
+      "remaining": 79286,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "5494644467426180992",
+        "parallax": 22.849367381389158
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 23,
+      "lower": 20,
+      "upper": 25,
+      "remaining": 78286,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "2030169713022898048",
+        "parallax": 22.502372601150952
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 24,
+      "lower": 20,
+      "upper": 25,
+      "remaining": 77286,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "2466437475703854208",
+        "parallax": 22.17591679207782
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 25,
+      "lower": 20,
+      "upper": 25,
+      "remaining": 76286,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "2016589713595827072",
+        "parallax": 21.872637375075637
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 26,
+      "lower": 20,
+      "upper": 25,
+      "remaining": 75286,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "3611733347480470144",
+        "parallax": 21.586445755378904
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 27,
+      "lower": 20,
+      "upper": 25,
+      "remaining": 74286,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "6332867636583033344",
+        "parallax": 21.306796023237144
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 28,
+      "lower": 20,
+      "upper": 25,
+      "remaining": 73286,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "2184266679940743040",
+        "parallax": 21.057645273263066
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 29,
+      "lower": 20,
+      "upper": 25,
+      "remaining": 72286,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "6163893903646931712",
+        "parallax": 20.798786207560717
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 30,
+      "lower": 20,
+      "upper": 25,
+      "remaining": 71286,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "3952487673264646272",
+        "parallax": 20.560708389567033
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 31,
+      "lower": 20,
+      "upper": 25,
+      "remaining": 70286,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "1957736635726467840",
+        "parallax": 20.328578135526868
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 32,
+      "lower": 20,
+      "upper": 25,
+      "remaining": 69286,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "759923170865968384",
+        "parallax": 20.11273086443994
+      },
+      "rows": 530
+    },
+    {
+      "request_index": 33,
+      "lower": 17.5,
+      "upper": 20,
+      "remaining": 68756,
+      "limit": 1000,
+      "cursor": null,
+      "rows": 1000
+    },
+    {
+      "request_index": 34,
+      "lower": 17.5,
+      "upper": 20,
+      "remaining": 67756,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "4906676436880243840",
+        "parallax": 19.796326822296503
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 35,
+      "lower": 17.5,
+      "upper": 20,
+      "remaining": 66756,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "3553651065923732992",
+        "parallax": 19.594795087752214
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 36,
+      "lower": 17.5,
+      "upper": 20,
+      "remaining": 65756,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "4622409319111790464",
+        "parallax": 19.399586477786734
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 37,
+      "lower": 17.5,
+      "upper": 20,
+      "remaining": 64756,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "1126961214737752064",
+        "parallax": 19.21619699539999
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 38,
+      "lower": 17.5,
+      "upper": 20,
+      "remaining": 63756,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "4417980489412988800",
+        "parallax": 19.035445347420364
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 39,
+      "lower": 17.5,
+      "upper": 20,
+      "remaining": 62756,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "2316143616395652480",
+        "parallax": 18.86464426076927
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 40,
+      "lower": 17.5,
+      "upper": 20,
+      "remaining": 61756,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "3467334214823498240",
+        "parallax": 18.697234225855244
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 41,
+      "lower": 17.5,
+      "upper": 20,
+      "remaining": 60756,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "675676768880524160",
+        "parallax": 18.5410030465894
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 42,
+      "lower": 17.5,
+      "upper": 20,
+      "remaining": 59756,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "3983541145807684480",
+        "parallax": 18.389291682955022
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 43,
+      "lower": 17.5,
+      "upper": 20,
+      "remaining": 58756,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "2522325548665111424",
+        "parallax": 18.23283435381916
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 44,
+      "lower": 17.5,
+      "upper": 20,
+      "remaining": 57756,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "4192236905262028160",
+        "parallax": 18.082696880408943
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 45,
+      "lower": 17.5,
+      "upper": 20,
+      "remaining": 56756,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "4697745519383969792",
+        "parallax": 17.93096678572789
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 46,
+      "lower": 17.5,
+      "upper": 20,
+      "remaining": 55756,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "1834216537411315712",
+        "parallax": 17.784532286069272
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 47,
+      "lower": 17.5,
+      "upper": 20,
+      "remaining": 54756,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "6387518037406306304",
+        "parallax": 17.6547429856436
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 48,
+      "lower": 17.5,
+      "upper": 20,
+      "remaining": 53756,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "5602580470208046720",
+        "parallax": 17.52651605607339
+      },
+      "rows": 236
+    },
+    {
+      "request_index": 49,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 53520,
+      "limit": 1000,
+      "cursor": null,
+      "rows": 1000
+    },
+    {
+      "request_index": 50,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 52520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "2364894415783007232",
+        "parallax": 17.36991341771867
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 51,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 51520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "3962530642536936960",
+        "parallax": 17.245201939384998
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 52,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 50520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "434767655207042944",
+        "parallax": 17.12151633712426
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 53,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 49520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "5458186006175537536",
+        "parallax": 17.00596271716664
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 54,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 48520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "1926867949856197376",
+        "parallax": 16.89315302184259
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 55,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 47520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "742287210514557440",
+        "parallax": 16.782818736548837
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 56,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 46520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "5334732978110297344",
+        "parallax": 16.67845506830361
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 57,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 45520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "2768950026864344448",
+        "parallax": 16.57566048031955
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 58,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 44520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "4965665579309418240",
+        "parallax": 16.47022958416746
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 59,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 43520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "4037685977501824128",
+        "parallax": 16.36913390840511
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 60,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 42520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "56296923784865408",
+        "parallax": 16.267985522493422
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 61,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 41520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "5614311400296195328",
+        "parallax": 16.17112434549537
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 62,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 40520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "4809979268301705984",
+        "parallax": 16.08285941625079
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 63,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 39520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "4381212373905307136",
+        "parallax": 15.99401710580764
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 64,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 38520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "4382935480425114496",
+        "parallax": 15.901773514201638
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 65,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 37520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "6443408687349056128",
+        "parallax": 15.811487307109719
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 66,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 36520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "5751366899071499136",
+        "parallax": 15.72648901688197
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 67,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 35520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "2387374716991576448",
+        "parallax": 15.638268410007527
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 68,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 34520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "3916101294448514048",
+        "parallax": 15.560149750285763
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 69,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 33520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "1380927372593915136",
+        "parallax": 15.480474874546397
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 70,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 32520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "324004125129020544",
+        "parallax": 15.40592208693884
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 71,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 31520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "341002128218584064",
+        "parallax": 15.32811961684059
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 72,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 30520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "1715580160462910208",
+        "parallax": 15.25061935902111
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 73,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 29520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "6561696381647008384",
+        "parallax": 15.173909449518057
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 74,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 28520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "402552754783480448",
+        "parallax": 15.103019372323278
+      },
+      "rows": 1000
+    },
+    {
+      "request_index": 75,
+      "lower": 15,
+      "upper": 17.5,
+      "remaining": 27520,
+      "limit": 1000,
+      "cursor": {
+        "source_id": "1725309498338401920",
+        "parallax": 15.029218845684499
+      },
+      "rows": 437
+    }
+  ],
+  "batches": [],
+  "selected": 72917,
+  "rows": 0,
+  "scope": "Raw assembly from archived TAP replies. Same canonical100k GaiaDR3 cuts/33full fields; no native/index/science/performance admission.",
+  "failure": "Traceback (most recent call last):\n  File \"/mnt/c/Users/Ian/cosmos2/scripts/fetch-c204-stars-v4.py\", line 89, in main\n    row,raw=query('selection',recipe.selection_query(lower,upper,remaining,cursor),limit+1,'votable/td')\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/c/Users/Ian/cosmos2/scripts/fetch-c204-stars-v4.py\", line 63, in query\n    with urllib.request.urlopen(request,timeout=timeout) as response:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 515, in open\n    response = self._open(req, data)\n               ^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 532, in _open\n    result = self._call_chain(self.handle_open, protocol, protocol +\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 1392, in https_open\n    return self.do_open(http.client.HTTPSConnection, req,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 1348, in do_open\n    r = h.getresponse()\n        ^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/http/client.py\", line 1457, in getresponse\n    response.begin()\n  File \"/usr/lib/python3.12/http/client.py\", line 336, in begin\n    version, status, reason = self._read_status()\n                              ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/http/client.py\", line 297, in _read_status\n    line = str(self.fp.readline(_MAXLINE + 1), \"iso-8859-1\")\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/socket.py\", line 707, in readinto\n    return self._sock.recv_into(b)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/ssl.py\", line 1252, in recv_into\n    return self.read(nbytes, buffer)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/ssl.py\", line 1104, in read\n    return self._sslobj.read(len, buffer)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTimeoutError: The read operation timed out\n",
+  "finished_utc": "2026-11-27T18:19:19.619637+00:00"
+}
