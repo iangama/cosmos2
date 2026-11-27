@@ -1,0 +1,19 @@
+{
+  "accepted": true,
+  "completed": true,
+  "phase_preserved": true,
+  "navigation_preserved": true,
+  "favorites_preserved": true,
+  "saved_files_preserved": true,
+  "actions": [
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "a.back",
+      "x": 1346,
+      "y": 40
+    }
+  ],
+  "source_sha256": "e8c516f305ed4b5e03e8534ba19004ccfd3e9433aa34489ad9fc26705da66a08",
+  "scope": "Separate genuine-input recovery after refused profile; refusal unchanged and no performance acceptance."
+}

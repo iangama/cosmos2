@@ -1,0 +1,54 @@
+{
+  "accepted": true,
+  "completed": true,
+  "polls": [
+    {
+      "index": 0,
+      "started_filetime": 134402134147100632,
+      "finished_filetime": 134402134147455505,
+      "started_monotonic_s": 23829.4385167,
+      "duration_s": 0.03548890000092797,
+      "gap_s": null,
+      "completed": true
+    },
+    {
+      "index": 1,
+      "started_filetime": 134402134147560289,
+      "finished_filetime": 134402134147911001,
+      "started_monotonic_s": 23829.4844856,
+      "duration_s": 0.035068799999862676,
+      "gap_s": 0.045968900001753354,
+      "completed": true
+    },
+    {
+      "index": 2,
+      "started_filetime": 134402134148016034,
+      "finished_filetime": 134402134148371164,
+      "started_monotonic_s": 23829.530059,
+      "duration_s": 0.035511800000676885,
+      "gap_s": 0.0455733999988297,
+      "completed": true
+    },
+    {
+      "index": 3,
+      "started_filetime": 134402134148476154,
+      "finished_filetime": 134402134148830073,
+      "started_monotonic_s": 23829.57607,
+      "duration_s": 0.03539250000176253,
+      "gap_s": 0.04601099999854341,
+      "completed": true
+    }
+  ],
+  "admission": {
+    "polls": 4,
+    "maximum_gap_s": 0.04601099999854341,
+    "maximum_duration_s": 0.035511800000676885,
+    "first_poll_s": 0.03548890000092797
+  },
+  "source_sha256": {
+    "scripts\\verify-maps-observer-interval-v1.py": "5481291ee39cbb700c6eb44e25469dd2322a508ebc7792491cb86a5208badaae",
+    "scripts\\owned_process_history_maps_v1.py": "68f9e1d3285ea1d63b4c85eef25609162de0b2779651851a934c4f65dd6842b0",
+    "C2-14-MAPAS-PERFIL-REVISAO-B-20261126.md": "e054a00f7476d8771ec90b5e5c464bb667591daf89d1cb5f9d54139acb2fde11"
+  },
+  "scope": "Clock-interval fixture with real35ms delay and unchanged10ms/250ms admission; no Cosmos2 UI, process-gauge or performance acceptance."
+}

@@ -1,0 +1,10 @@
+{
+  "schema": 9,
+  "collector_pid": 9152,
+  "session_engine_pid": 26448,
+  "samples": 200,
+  "acknowledged_id": "007-cleanup",
+  "phase_samples": 2,
+  "last_sample_utc": "2026-11-27T00:35:00.158762+00:00",
+  "valid": true
+}
