@@ -1,0 +1,124 @@
+{
+  "accepted": true,
+  "completed": true,
+  "preserved_ids": [
+    "gaia:dr3:9007199254740991",
+    "gaia:dr3:9007199254740992",
+    "gaia:dr3:9007199254740993"
+  ],
+  "axes": [
+    {
+      "ra": 0,
+      "dec": 0,
+      "actual": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "expected": [
+        10,
+        0,
+        0
+      ]
+    },
+    {
+      "ra": 90,
+      "dec": 0,
+      "actual": [
+        6.123233995736766e-16,
+        10.0,
+        0.0
+      ],
+      "expected": [
+        0,
+        10,
+        0
+      ]
+    },
+    {
+      "ra": 180,
+      "dec": 0,
+      "actual": [
+        -10.0,
+        1.2246467991473533e-15,
+        0.0
+      ],
+      "expected": [
+        -10,
+        0,
+        0
+      ]
+    },
+    {
+      "ra": 270,
+      "dec": 0,
+      "actual": [
+        -1.8369701987210296e-15,
+        -10.0,
+        0.0
+      ],
+      "expected": [
+        0,
+        -10,
+        0
+      ]
+    },
+    {
+      "ra": 13,
+      "dec": 90,
+      "actual": [
+        5.966295905121188e-16,
+        1.377427943335183e-16,
+        10.0
+      ],
+      "expected": [
+        0,
+        0,
+        10
+      ]
+    },
+    {
+      "ra": 29,
+      "dec": -90,
+      "actual": [
+        5.355501124097283e-16,
+        2.9686027481526027e-16,
+        -10.0
+      ],
+      "expected": [
+        0,
+        0,
+        -10
+      ]
+    }
+  ],
+  "refusals": {
+    "id_as_float": "Identificador Gaia deve ser texto decimal canônico de64bits.",
+    "overflow": "Identificador Gaia deve ser texto decimal canônico de64bits.",
+    "wrong_release": "Designação/release não corresponde ao identificador.",
+    "wrong_epoch": "Época diferente deJ2016.0 TCB.",
+    "ra_boundary": "Coordenadas, paralaxe ou qualidade fora do recorte.",
+    "declination": "Coordenadas, paralaxe ou qualidade fora do recorte.",
+    "negative_parallax": "Coordenadas, paralaxe ou qualidade fora do recorte.",
+    "missing_error": "Dado obrigatório ausente.",
+    "wrong_snr": "Razão paralaxe/erro diverge dos dados publicados.",
+    "low_quality": "Coordenadas, paralaxe ou qualidade fora do recorte.",
+    "nan": "Número não finito no catálogo.",
+    "negative_error": "Incerteza negativa.",
+    "bad_correlation": "Correlação fora de[−1,1].",
+    "numeric_id": "Identificador Gaia deve ser texto decimal canônico de64bits.",
+    "duplicate": "Identificador duplicado.",
+    "reordered": "Ordem da consulta não foi preservada.",
+    "truncated": "Quantidade de fontes difere da receita.",
+    "empty": "Quantidade de fontes difere da receita.",
+    "wrong_unit": "Unidades, época, referencial ou estimador incompatíveis.",
+    "wrong_scale": "Unidades, época, referencial ou estimador incompatíveis."
+  },
+  "source_sha256": {
+    "scripts/c204_stars_recipe_v1.py": "00b67b243100216f9c25e876474d51a653be00d8374e82765eaa91a21fa45106",
+    "C2-04-ESTRELAS-CONTRATO-20261127.md": "7b2d722e73570a510762bb4dec52df074429067065c3466f9a5a1646a40fcb6b",
+    "output/c204-stars-staging-v1/app/star_catalogue.py": "ddb75311318208340853f349a93c6f90f60ed489db543fabae37dafa421802a5",
+    "scripts/verify-c204-stars-boundaries-v1.py": "d602ee36a730e232a499ab5a5a4c57b6b9fbacd7b3a175948931f0a9f46312ac"
+  },
+  "scope": "Independent known-axis/identity/null/error/boundary fixtures for a standalone catalog adapter. No real100k acquisition, native selection, Gaia astrophysical accuracy or product performance acceptance."
+}

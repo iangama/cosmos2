@@ -77,6 +77,21 @@
       "sha256": "7f936cec6295552d98621a8a0fdf8d9570bacd0b5f2645993d93546ff8ee712f"
     },
     {
+      "path": "C2-04-ESTRELAS-AQUISICAO-B-20261127.md",
+      "bytes": 940,
+      "sha256": "25ca90fc7be7b359163de456ccc6cb5450dfd2672398da9ea252ed86e1984cd9"
+    },
+    {
+      "path": "C2-04-ESTRELAS-CONTRATO-20261127.md",
+      "bytes": 4104,
+      "sha256": "7b2d722e73570a510762bb4dec52df074429067065c3466f9a5a1646a40fcb6b"
+    },
+    {
+      "path": "C2-04-ESTRELAS-PREPARACAO-20261127.md",
+      "bytes": 2531,
+      "sha256": "6a1fa2ceb8f40cc00a5b7d648d8ebf8598855c3631e2b9f28dabd4a5c223bee0"
+    },
+    {
       "path": "C2-06-DECISAO.md",
       "bytes": 3711,
       "sha256": "5cfdc24a0f5840d1b08c90b98bf3936474c045980a4fe9cb8346ba1f8754d7f9"
@@ -142,9 +157,19 @@
       "sha256": "f616a49d006d3f9517767235bbfbf086b285790c30076acb377d62831fbe78f8"
     },
     {
+      "path": "C2-14-MAPAS-PERFIL-CONTENCAO-20261127.md",
+      "bytes": 1184,
+      "sha256": "2ba350dfe17b850977f827a6d19aa386f92239705a36dd758ad338a8576f200c"
+    },
+    {
       "path": "C2-14-MAPAS-PERFIL-CONTRATO-20261126.md",
       "bytes": 2428,
       "sha256": "7ac39e401b758db4c4b8e73b0878563edf7aa4d38b98815f4ba9b8108b086444"
+    },
+    {
+      "path": "C2-14-MAPAS-PERFIL-ESTADO-20261127.md",
+      "bytes": 1902,
+      "sha256": "184baf98db9ec4b24c275f77e9c67aa4b180b03eee3919b6965e84f01c8bf420"
     },
     {
       "path": "C2-14-MAPAS-PERFIL-PREPARACAO-D-20261127.md",
@@ -1563,8 +1588,8 @@
     },
     {
       "path": "LEIA-PRIMEIRO.md",
-      "bytes": 4990,
-      "sha256": "d939e17cb4a7a208c0d01511cbb537276dffcaed6ace46532164f330f212fabb"
+      "bytes": 5997,
+      "sha256": "480161bbfcbe1038c716af4e0937165c131c67f53035eb0fd046a28b3fb2c57d"
     },
     {
       "path": "MARES-EQUILIBRIO.md",
@@ -1668,8 +1693,8 @@
     },
     {
       "path": "PASSAGEM-MAPAS-20261127.txt",
-      "bytes": 4990,
-      "sha256": "d939e17cb4a7a208c0d01511cbb537276dffcaed6ace46532164f330f212fabb"
+      "bytes": 5997,
+      "sha256": "480161bbfcbe1038c716af4e0937165c131c67f53035eb0fd046a28b3fb2c57d"
     },
     {
       "path": "PASSAGEM.txt",
@@ -2457,6 +2482,26 @@
       "sha256": "1c581c20a49256550bab0368928f81e9c5da14f9bad127f09ff6a9edf490aa27"
     },
     {
+      "path": "evidence/c204-stars-acquisition-20261127a.json",
+      "bytes": 2994,
+      "sha256": "ba3bd778bf1a906243363eec6865685655ccd662df2dcd45d177118db215b2cb"
+    },
+    {
+      "path": "evidence/c204-stars-boundaries-20261127a.json",
+      "bytes": 3538,
+      "sha256": "0025c585aa779b6cd67fdc81cb6a9c76fe4f354c249eeef59ad4e72f747f09c0"
+    },
+    {
+      "path": "evidence/c204-stars-schema-20261127a.json",
+      "bytes": 5534,
+      "sha256": "97cecffc492987480047bf353174efb5aef3f5909b2d839c64ac83cde27a1ba8"
+    },
+    {
+      "path": "evidence/c204-stars-source-admission-20261127a.json",
+      "bytes": 2184,
+      "sha256": "5b1d1785baee8264d568406e6acb67043b593c309653df9b604210391a96ba0a"
+    },
+    {
       "path": "evidence/c214-evidence-reconciliation-20261126a.json",
       "bytes": 14570,
       "sha256": "2e8c97543d57445cea71a25a8153bd29793b485381b24f8c0d5308448b01b1da"
@@ -2492,6 +2537,11 @@
       "sha256": "dee334655668feb21339a7c929238a0b91b9117bca7e0fe0b133173ae5b72f4f"
     },
     {
+      "path": "evidence/c214-maps-profile-20261127c.json",
+      "bytes": 341335,
+      "sha256": "d586100f27c6658e9241f3b5c831e1dd518c9963a31d2cd138cfef1131c5df0f"
+    },
+    {
       "path": "evidence/c214-maps-profile-audit-20261127a.json",
       "bytes": 912,
       "sha256": "ab81bf7678efacbf0891b45df106bb8a716892936c7f0a30a47fb35de318c832"
@@ -2500,6 +2550,11 @@
       "path": "evidence/c214-maps-profile-audit-20261127b.json",
       "bytes": 812,
       "sha256": "9fa08ab2d88c3aadbee12eb5423654e794c3cbe61a7f0e9700b3ae0ba6f6959c"
+    },
+    {
+      "path": "evidence/c214-maps-profile-audit-20261127c.json",
+      "bytes": 1002,
+      "sha256": "449b6f90f9b0f0e0340677fd6933109a8576524c83eb4bf9a20b8dd667234aec"
     },
     {
       "path": "evidence/c214-maps-profile-collector-20261126a.json",
@@ -2515,6 +2570,11 @@
       "path": "evidence/c214-maps-profile-collector-20261127b.json",
       "bytes": 61411,
       "sha256": "0c3112376293d97bfc80a64de51132188711ce884036d70ed91129d1ab6cdc35"
+    },
+    {
+      "path": "evidence/c214-maps-profile-collector-20261127c.json",
+      "bytes": 57237,
+      "sha256": "2baa0c6393b1d2222476c1be41b3580f9bfb52b2060f31d6be53bd7642085595"
     },
     {
       "path": "evidence/c214-maps-profile-owner-recovery-20261126a.json",
@@ -2535,6 +2595,11 @@
       "path": "evidence/c214-maps-profile-plan-20261127b.json",
       "bytes": 249846,
       "sha256": "e552aa046fd1e14d7a60d789619be512c6944a212d938efdb1f9608ad5fd2dd1"
+    },
+    {
+      "path": "evidence/c214-maps-profile-plan-20261127c.json",
+      "bytes": 251850,
+      "sha256": "0f0fe5847b6380bfbcae7468d3b40a492b7163d6d759f2e7a49d0133fa28c85b"
     },
     {
       "path": "evidence/c214-orbit-maps-http-20261126a.json",
@@ -3370,6 +3435,11 @@
       "path": "evidence/github-source-local-20261126d.json",
       "bytes": 628,
       "sha256": "3d7f961681437676e516f03855da85d51f53e368872c108c1cf31b48c0e3f1c8"
+    },
+    {
+      "path": "evidence/github-source-local-20261127b.json",
+      "bytes": 628,
+      "sha256": "07725d32f9e6d03269ed486fa4a01b3b4bdbc196ed0ea058161ce84b475ebc02"
     },
     {
       "path": "evidence/github-source-local-refusal-20261127a.json",
@@ -5407,6 +5477,11 @@
       "sha256": "e1892cf47ac0454368245c642030dd12fbdcfb941989d74bf0eab415d1db724f"
     },
     {
+      "path": "evidence/maps-observer-contention-20261127a.json",
+      "bytes": 339876,
+      "sha256": "94247c35e3ecfb7589e66d4f91fe2e6bf7a0986d232f429d8cd05e14d140385f"
+    },
+    {
       "path": "evidence/maps-observer-interval-20261126a.json",
       "bytes": 1869,
       "sha256": "ff47a693bfd167ec42c0b5531fce7e2c6d5b15b98bb0c78fd3b9ee9da064d8be"
@@ -5935,6 +6010,61 @@
       "path": "evidence/working-session-restored-20261120a.json",
       "bytes": 92669,
       "sha256": "d1ef9045528428a7b8d6b09a9b7262d0125bf1e465e59bc869315dcba64e4fb8"
+    },
+    {
+      "path": "output/c204-stars-acquisition-20261127b/job-created.xml",
+      "bytes": 1735,
+      "sha256": "468e2758e96d20cf4e24a86ab74e67b44271b4afafec14437bc80cd99ad350f9"
+    },
+    {
+      "path": "output/c204-stars-acquisition-20261127b/request.json",
+      "bytes": 1656,
+      "sha256": "7031157ea6c83700b5e37f9af18213386201b07d126e19a53d918c703e89804b"
+    },
+    {
+      "path": "output/c204-stars-boundaries-20261127a/duplicate.csv",
+      "bytes": 666,
+      "sha256": "ba3cf18eecad30d32b680fbf7540b4c7531482997052776d418352ccd69c624c"
+    },
+    {
+      "path": "output/c204-stars-boundaries-20261127a/empty.csv",
+      "bytes": 432,
+      "sha256": "083b660ff1f095df27cc986cba39751d8dc1e896ff046734eb75ef630185cbf5"
+    },
+    {
+      "path": "output/c204-stars-boundaries-20261127a/reordered.csv",
+      "bytes": 666,
+      "sha256": "c1f33d67be3b2258dcab5181ec645ee0e069d28442d919f3422bf568cb9482c3"
+    },
+    {
+      "path": "output/c204-stars-boundaries-20261127a/truncated.csv",
+      "bytes": 549,
+      "sha256": "e6e6a596750f89701425f65f0be1631d3516c9e61dc8883e0c3b33fca1181ca7"
+    },
+    {
+      "path": "output/c204-stars-boundaries-20261127a/wrong_scale/index.json",
+      "bytes": 341,
+      "sha256": "f3d66a53034b143fe0b40a7f26d1218fdf238f28452146072bd68c2e9a32c586"
+    },
+    {
+      "path": "output/c204-stars-boundaries-20261127a/wrong_unit/index.json",
+      "bytes": 340,
+      "sha256": "5d3394538dabdb630a707178701079fd5955110a4c07cf1b147509c05a75f29b"
+    },
+    {
+      "path": "output/c204-stars-schema-20261127a/request.json",
+      "bytes": 1143,
+      "sha256": "d1ef9d2128a51d295db239eb73db019fe6a28f493b763f28756e17dff1a725fa"
+    },
+    {
+      "path": "output/c204-stars-schema-20261127a/schema.csv",
+      "bytes": 1660,
+      "sha256": "81223ca8897ffd883f923e46e233d1cb7f280391ad895d57b3aadbbe5b2d6c74"
+    },
+    {
+      "path": "output/c204-stars-staging-v1/app/star_catalogue.py",
+      "bytes": 7232,
+      "sha256": "ddb75311318208340853f349a93c6f90f60ed489db543fabae37dafa421802a5"
     },
     {
       "path": "output/c211-branches-staging/branch_store.py",
@@ -6873,6 +7003,46 @@
     },
     {
       "path": "output/c214-maps-profile-20261127b/stop.json",
+      "bytes": 38,
+      "sha256": "fc410f71015473297409bf5b9d41ea6ef6587c15017e216f02052c122f44de2b"
+    },
+    {
+      "path": "output/c214-maps-profile-20261127c/collector-status.json",
+      "bytes": 231,
+      "sha256": "0f64ab635c6d8fe99ac69ac000df29272f41c70e4fadb8ca2db5ca901fea7630"
+    },
+    {
+      "path": "output/c214-maps-profile-20261127c/control.json",
+      "bytes": 4076,
+      "sha256": "eea950a307ab0dffbfd03d3d0edda13533aa10c57c3a72742fd78c75b1a8a7a2"
+    },
+    {
+      "path": "output/c214-maps-profile-20261127c/http-objects/4083f535edcf676254dbe5960412992577d82d54c3d735f837352e12b8cead01.json",
+      "bytes": 2498985,
+      "sha256": "4083f535edcf676254dbe5960412992577d82d54c3d735f837352e12b8cead01"
+    },
+    {
+      "path": "output/c214-maps-profile-20261127c/memory.jsonl",
+      "bytes": 173895,
+      "sha256": "e9f39ac845f93b098bcdbe2b6d2122cc68660a488705cf5aab9bc69700f2f72d"
+    },
+    {
+      "path": "output/c214-maps-profile-20261127c/pdh-bootstrap.json",
+      "bytes": 32804,
+      "sha256": "a5a8964f8ffcde9ee108a7589481e2eb4ef7cd399d59e9d1742cf7de19b301f1"
+    },
+    {
+      "path": "output/c214-maps-profile-20261127c/process-history.jsonl",
+      "bytes": 7211,
+      "sha256": "c502ad301bf62f439a236553f21a174491123af0bece4c1d832dbbfb2abbc770"
+    },
+    {
+      "path": "output/c214-maps-profile-20261127c/process-polls.jsonl",
+      "bytes": 71465,
+      "sha256": "cdfc47e2c49f7373e5271cc8fc06cbcea9d350690248e239cd4391b0876bed8e"
+    },
+    {
+      "path": "output/c214-maps-profile-20261127c/stop.json",
       "bytes": 38,
       "sha256": "fc410f71015473297409bf5b9d41ea6ef6587c15017e216f02052c122f44de2b"
     },
@@ -50677,6 +50847,16 @@
       "sha256": "70cc2461c931ee6b4c1c211faf9a5bfe05455be1c240c17e3e16e3c7e69eccb8"
     },
     {
+      "path": "output/maps-observer-contention-20261127a/process-history.jsonl",
+      "bytes": 7211,
+      "sha256": "22d6460f45849156fad5ad25bec9eb21cd8a66c1d35601286ab383b4d274cc06"
+    },
+    {
+      "path": "output/maps-observer-contention-20261127a/process-polls.jsonl",
+      "bytes": 243135,
+      "sha256": "28895aa66db7ecf5bdd9db3e1090fdc71fa98d774bd442397ef4ed54777dd2d2"
+    },
+    {
       "path": "output/native-clock-pair-v1/build-receipt.json",
       "bytes": 996,
       "sha256": "a373be44a950b9b4b0044e36540a4c37149b763ef9f054ff744280fe4babedc6"
@@ -72212,6 +72392,11 @@
       "sha256": "695fb5b2fe0a0fb194b2ba138c1e35a851de2d8ddfa2835d72b1e522b165d8d5"
     },
     {
+      "path": "scripts/audit-c204-stars-index-v1.py",
+      "bytes": 8571,
+      "sha256": "db0e7cd6c07f8ed55785f2be2b36b098a25a1a0e871a8575b41ed859f6ba6e71"
+    },
+    {
       "path": "scripts/audit-c214-evidence-reconciliation-v1.py",
       "bytes": 7890,
       "sha256": "315b1a150785aa28df84386f4851a87e9826e595ef6cdec41f78afb9b1392d2a"
@@ -72817,6 +73002,11 @@
       "sha256": "9106535116bebadcfd1e11a52783d488cc03131c833b1468d383bdbc9861fae6"
     },
     {
+      "path": "scripts/build-c204-stars-index-v1.py",
+      "bytes": 5375,
+      "sha256": "deb502f035cdda9dc2fdd3c73f5f9eb83345c84917aafc8ccb4e502eac8fd304"
+    },
+    {
       "path": "scripts/build-em-cloud-kernel.ps1",
       "bytes": 1647,
       "sha256": "cff3e50506b26841a00d8ffdd709ef6679a933facb9f802a57b356e534191c77"
@@ -72870,6 +73060,11 @@
       "path": "scripts/build-topic-cleanup-runtime.ps1",
       "bytes": 1037,
       "sha256": "bf450c68ebc4dc30385756883850100939a4ec781f55f7510928401807c66ea2"
+    },
+    {
+      "path": "scripts/c204_stars_recipe_v1.py",
+      "bytes": 1487,
+      "sha256": "00b67b243100216f9c25e876474d51a653be00d8374e82765eaa91a21fa45106"
     },
     {
       "path": "scripts/c214_maps_profile_contract_v1.py",
@@ -73495,6 +73690,21 @@
       "path": "scripts/export-four-force-examples.py",
       "bytes": 3598,
       "sha256": "67cdd598e3d65c0587cb6c9732a483148a76dd6db97c7d231b854e07c83f6bc3"
+    },
+    {
+      "path": "scripts/fetch-c204-stars-schema-v1.py",
+      "bytes": 3710,
+      "sha256": "97bac4b14db7a2c3ed2367016d12626bea81a1d7e35c466a300a72026c59ba0b"
+    },
+    {
+      "path": "scripts/fetch-c204-stars-v1.py",
+      "bytes": 3485,
+      "sha256": "5a1297343ca599da0180930ac6463503cefb75adc65da4c3baaac07c7b5ae558"
+    },
+    {
+      "path": "scripts/fetch-c204-stars-v2.py",
+      "bytes": 5939,
+      "sha256": "c12a8cb42b02936d85dd1e4810e096ef1a1a4ebdf5d6a6684914f34b02d743b3"
     },
     {
       "path": "scripts/finalize-c214-orbits-handoff-backup.py",
@@ -74360,6 +74570,11 @@
       "path": "scripts/prepare-body-view-candidate.py",
       "bytes": 15482,
       "sha256": "112c93dd122b04402d4777b666f1bb6fb31a2171194e03ca78115d4b6a8932b0"
+    },
+    {
+      "path": "scripts/prepare-c204-stars-source-admission-v1.py",
+      "bytes": 3536,
+      "sha256": "382b33e2557d477d7aa7b7b78d6c67290cdf4b509fdcdfd5f6b02830f86cc720"
     },
     {
       "path": "scripts/prepare-c214-maps-profile-plan-v1.py",
@@ -75432,6 +75647,11 @@
       "sha256": "7503018cc49c85b1a19d41439fc83150cc71844581027796628d8af54b18eeb9"
     },
     {
+      "path": "scripts/resume-c204-stars-acquisition-v1.py",
+      "bytes": 6834,
+      "sha256": "d92be01fad36090e27d92b7771f503823b4a0b8a774a12cd01605efec29c9156"
+    },
+    {
       "path": "scripts/resume-working-maps-session-v1.py",
       "bytes": 8893,
       "sha256": "e4fefab48168e1a7e3acb66afb305e39ef5199823218831686c27fe7cf34811d"
@@ -76397,6 +76617,11 @@
       "sha256": "37dbc9cfc2d8fe0de834b92843d53df7dab4e276d5def83bba0c97725ca77a43"
     },
     {
+      "path": "scripts/sync-github-source-snapshot-v41.py",
+      "bytes": 10018,
+      "sha256": "e5942c3529ca11fbfc65500f48b26b16b563b114a3ec27336e7670c2e6430b20"
+    },
+    {
       "path": "scripts/sync-github-source-snapshot-v5.py",
       "bytes": 7092,
       "sha256": "55ea9e4472a93048b0f0d2a5e697573f3b2f0e258c39e3654e36f4caca780b17"
@@ -76565,6 +76790,11 @@
       "path": "scripts/verify-branches-worker-prototype.py",
       "bytes": 3427,
       "sha256": "7fa9a869ee144d4f6fc823a88dbea67da191b9d37e03f86aecadfaeb4ceca31a"
+    },
+    {
+      "path": "scripts/verify-c204-stars-boundaries-v1.py",
+      "bytes": 5254,
+      "sha256": "d602ee36a730e232a499ab5a5a4c57b6b9fbacd7b3a175948931f0a9f46312ac"
     },
     {
       "path": "scripts/verify-c214-history-v2.py",
@@ -78065,6 +78295,11 @@
       "path": "scripts/verify-maps-native-clock-pair-v1.py",
       "bytes": 4637,
       "sha256": "0ed27ff4ec075784095bdb3fce3a8f9b15bb9bccdafbad35429b9e59601a307e"
+    },
+    {
+      "path": "scripts/verify-maps-observer-contention-v1.py",
+      "bytes": 4680,
+      "sha256": "c70f23573eec0a9158d8877eddb07a18081fd9c77381a3a0752bf4a09eecec59"
     },
     {
       "path": "scripts/verify-maps-observer-interval-v1.py",

@@ -1,0 +1,1 @@
+{"format": "c204.gaia-star-index/0.1.0", "rows": 100000, "frame": "ICRS", "epoch": {"julian_year": 2016.0, "scale": "TCB"}, "units": {"angles": "deg", "parallax": "mas", "position": "m", "proper_motion": "mas/Julian_year", "radial_velocity": "km/s"}, "position_method": "inverse_parallax", "sigma_method": "linearized_formal_parallax_only"}

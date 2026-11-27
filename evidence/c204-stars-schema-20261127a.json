@@ -1,0 +1,211 @@
+{
+  "accepted": true,
+  "completed": true,
+  "source_sha256": {
+    "scripts/c204_stars_recipe_v1.py": "00b67b243100216f9c25e876474d51a653be00d8374e82765eaa91a21fa45106",
+    "C2-04-ESTRELAS-CONTRATO-20261127.md": "7b2d722e73570a510762bb4dec52df074429067065c3466f9a5a1646a40fcb6b",
+    "scripts/fetch-c204-stars-schema-v1.py": "97bac4b14db7a2c3ed2367016d12626bea81a1d7e35c466a300a72026c59ba0b"
+  },
+  "columns": {
+    "dec_parallax_corr": {
+      "column_name": "dec_parallax_corr",
+      "datatype": "REAL",
+      "unit": "",
+      "ucd": "stat.correlation"
+    },
+    "parallax_error": {
+      "column_name": "parallax_error",
+      "datatype": "REAL",
+      "unit": "mas",
+      "ucd": "stat.error;pos.parallax.trig"
+    },
+    "parallax_pmdec_corr": {
+      "column_name": "parallax_pmdec_corr",
+      "datatype": "REAL",
+      "unit": "",
+      "ucd": "stat.correlation"
+    },
+    "phot_bp_mean_mag": {
+      "column_name": "phot_bp_mean_mag",
+      "datatype": "REAL",
+      "unit": "mag",
+      "ucd": "phot.mag;em.opt.B"
+    },
+    "phot_g_mean_mag": {
+      "column_name": "phot_g_mean_mag",
+      "datatype": "REAL",
+      "unit": "mag",
+      "ucd": "phot.mag;em.opt"
+    },
+    "phot_rp_mean_mag": {
+      "column_name": "phot_rp_mean_mag",
+      "datatype": "REAL",
+      "unit": "mag",
+      "ucd": "phot.mag;em.opt.R"
+    },
+    "pmdec": {
+      "column_name": "pmdec",
+      "datatype": "DOUBLE",
+      "unit": "mas.yr**-1",
+      "ucd": "pos.pm;pos.eq.dec"
+    },
+    "pmdec_error": {
+      "column_name": "pmdec_error",
+      "datatype": "REAL",
+      "unit": "mas.yr**-1",
+      "ucd": "stat.error;pos.pm;pos.eq.dec"
+    },
+    "pmra": {
+      "column_name": "pmra",
+      "datatype": "DOUBLE",
+      "unit": "mas.yr**-1",
+      "ucd": "pos.pm;pos.eq.ra"
+    },
+    "pmra_error": {
+      "column_name": "pmra_error",
+      "datatype": "REAL",
+      "unit": "mas.yr**-1",
+      "ucd": "stat.error;pos.pm;pos.eq.ra"
+    },
+    "ra_dec_corr": {
+      "column_name": "ra_dec_corr",
+      "datatype": "REAL",
+      "unit": "",
+      "ucd": "stat.correlation"
+    },
+    "ra_parallax_corr": {
+      "column_name": "ra_parallax_corr",
+      "datatype": "REAL",
+      "unit": "",
+      "ucd": "stat.correlation"
+    },
+    "ra_pmdec_corr": {
+      "column_name": "ra_pmdec_corr",
+      "datatype": "REAL",
+      "unit": "",
+      "ucd": "stat.correlation"
+    },
+    "ra_pmra_corr": {
+      "column_name": "ra_pmra_corr",
+      "datatype": "REAL",
+      "unit": "",
+      "ucd": "stat.correlation"
+    },
+    "ruwe": {
+      "column_name": "ruwe",
+      "datatype": "REAL",
+      "unit": "",
+      "ucd": "stat.error"
+    },
+    "source_id": {
+      "column_name": "source_id",
+      "datatype": "BIGINT",
+      "unit": "",
+      "ucd": "meta.id;meta.main"
+    },
+    "designation": {
+      "column_name": "designation",
+      "datatype": "VARCHAR",
+      "unit": "",
+      "ucd": "meta.id"
+    },
+    "parallax": {
+      "column_name": "parallax",
+      "datatype": "DOUBLE",
+      "unit": "mas",
+      "ucd": "pos.parallax.trig"
+    },
+    "radial_velocity": {
+      "column_name": "radial_velocity",
+      "datatype": "REAL",
+      "unit": "km.s**-1",
+      "ucd": "spect.dopplerVeloc.opt;em.opt.I"
+    },
+    "radial_velocity_error": {
+      "column_name": "radial_velocity_error",
+      "datatype": "REAL",
+      "unit": "km.s**-1",
+      "ucd": "stat.error;spect.dopplerVeloc.opt;em.opt.I"
+    },
+    "astrometric_params_solved": {
+      "column_name": "astrometric_params_solved",
+      "datatype": "SMALLINT",
+      "unit": "",
+      "ucd": "meta.number"
+    },
+    "solution_id": {
+      "column_name": "solution_id",
+      "datatype": "BIGINT",
+      "unit": "",
+      "ucd": "meta.version"
+    },
+    "parallax_pmra_corr": {
+      "column_name": "parallax_pmra_corr",
+      "datatype": "REAL",
+      "unit": "",
+      "ucd": "stat.correlation"
+    },
+    "pmra_pmdec_corr": {
+      "column_name": "pmra_pmdec_corr",
+      "datatype": "REAL",
+      "unit": "",
+      "ucd": "stat.correlation"
+    },
+    "dec_pmdec_corr": {
+      "column_name": "dec_pmdec_corr",
+      "datatype": "REAL",
+      "unit": "",
+      "ucd": "stat.correlation"
+    },
+    "dec_pmra_corr": {
+      "column_name": "dec_pmra_corr",
+      "datatype": "REAL",
+      "unit": "",
+      "ucd": "stat.correlation"
+    },
+    "bp_rp": {
+      "column_name": "bp_rp",
+      "datatype": "REAL",
+      "unit": "mag",
+      "ucd": "phot.color;em.opt.B;em.opt.R"
+    },
+    "parallax_over_error": {
+      "column_name": "parallax_over_error",
+      "datatype": "REAL",
+      "unit": "",
+      "ucd": "stat.snr;pos.parallax.trig"
+    },
+    "dec_error": {
+      "column_name": "dec_error",
+      "datatype": "REAL",
+      "unit": "mas",
+      "ucd": "stat.error;pos.eq.dec"
+    },
+    "ref_epoch": {
+      "column_name": "ref_epoch",
+      "datatype": "DOUBLE",
+      "unit": "yr",
+      "ucd": "meta.ref;time.epoch"
+    },
+    "ra": {
+      "column_name": "ra",
+      "datatype": "DOUBLE",
+      "unit": "deg",
+      "ucd": "pos.eq.ra;meta.main"
+    },
+    "dec": {
+      "column_name": "dec",
+      "datatype": "DOUBLE",
+      "unit": "deg",
+      "ucd": "pos.eq.dec;meta.main"
+    },
+    "ra_error": {
+      "column_name": "ra_error",
+      "datatype": "REAL",
+      "unit": "mas",
+      "ucd": "stat.error;pos.eq.ra"
+    }
+  },
+  "raw_sha256": "81223ca8897ffd883f923e46e233d1cb7f280391ad895d57b3aadbbe5b2d6c74",
+  "scope": "Institutional TAP schema metadata: exact32columns, 64bit IDs and units; no star-row/science/native journey acceptance."
+}

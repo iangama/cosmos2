@@ -1,0 +1,25 @@
+{
+  "accepted": true,
+  "completed": true,
+  "columns_count": 33,
+  "job_url": "https://gaia.ari.uni-heidelberg.de/tap/async/1795785527584",
+  "server_parameters": {
+    "REQUEST": "doQuery",
+    "MAXREC": "100001",
+    "QUERY": "SELECT TOP 100000 source_id,solution_id,designation,ref_epoch,ra,ra_error,dec,dec_error,parallax,parallax_error,parallax_over_error,ruwe,astrometric_params_solved,pmra,pmra_error,pmdec,pmdec_error,radial_velocity,radial_velocity_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,bp_rp,ra_dec_corr,ra_parallax_corr,ra_pmra_corr,ra_pmdec_corr,dec_parallax_corr,dec_pmra_corr,dec_pmdec_corr,parallax_pmra_corr,parallax_pmdec_corr,pmra_pmdec_corr FROM gaiadr3.gaia_source WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL ORDER BY parallax DESC,source_id ASC",
+    "FORMAT": "CSV",
+    "LANG": "ADQL",
+    "VERSION": "1.0"
+  },
+  "source_sha256": {
+    "scripts/c204_stars_recipe_v1.py": "00b67b243100216f9c25e876474d51a653be00d8374e82765eaa91a21fa45106",
+    "C2-04-ESTRELAS-CONTRATO-20261127.md": "7b2d722e73570a510762bb4dec52df074429067065c3466f9a5a1646a40fcb6b",
+    "scripts/prepare-c204-stars-source-admission-v1.py": "382b33e2557d477d7aa7b7b78d6c67290cdf4b509fdcdfd5f6b02830f86cc720",
+    "evidence/c204-stars-schema-20261127a.json": "97cecffc492987480047bf353174efb5aef3f5909b2d839c64ac83cde27a1ba8",
+    "output/c204-stars-schema-20261127a/schema.csv": "81223ca8897ffd883f923e46e233d1cb7f280391ad895d57b3aadbbe5b2d6c74",
+    "output/c204-stars-acquisition-20261127b/request.json": "7031157ea6c83700b5e37f9af18213386201b07d126e19a53d918c703e89804b",
+    "output/c204-stars-acquisition-20261127b/job-created.xml": "468e2758e96d20cf4e24a86ab74e67b44271b4afafec14437bc80cd99ad350f9"
+  },
+  "correction": "Original schema receipt scope says32columns in prose; its actual criterion/data contain33 and are preserved. This receipt records the measured33.",
+  "scope": "Metadata/query admission only: service units and64bit IDs, exact33columns, server echo of the unchanged GaiaDR3 selection and600s job budget. No completed data/index/native journey admission."
+}

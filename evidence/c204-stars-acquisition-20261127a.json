@@ -1,0 +1,16 @@
+{
+  "completed": false,
+  "accepted": false,
+  "started_utc": "2026-11-27T13:14:10.494291+00:00",
+  "bytes": 0,
+  "request": "output/c204-stars-acquisition-20261127a/request.json",
+  "request_sha256": "479abefb9caef5b2aa7d00470b200f04c91714ba8ca7b395ced4074016799bc2",
+  "source_sha256": {
+    "scripts/c204_stars_recipe_v1.py": "00b67b243100216f9c25e876474d51a653be00d8374e82765eaa91a21fa45106",
+    "C2-04-ESTRELAS-CONTRATO-20261127.md": "7b2d722e73570a510762bb4dec52df074429067065c3466f9a5a1646a40fcb6b",
+    "scripts/fetch-c204-stars-v1.py": "5a1297343ca599da0180930ac6463503cefb75adc65da4c3baaac07c7b5ae558"
+  },
+  "scope": "Raw acquisition only, not catalog/science/UI admission. Frozen GaiaDR3 subset via institutional ARI TAP; no current product/session mutation.",
+  "failure": "Traceback (most recent call last):\n  File \"/mnt/c/Users/Ian/cosmos2/scripts/fetch-c204-stars-v1.py\", line 40, in main\n    with urllib.request.urlopen(request, timeout=180) as response, path.open('xb') as stream:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 515, in open\n    response = self._open(req, data)\n               ^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 532, in _open\n    result = self._call_chain(self.handle_open, protocol, protocol +\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 1392, in https_open\n    return self.do_open(http.client.HTTPSConnection, req,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 1348, in do_open\n    r = h.getresponse()\n        ^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/http/client.py\", line 1457, in getresponse\n    response.begin()\n  File \"/usr/lib/python3.12/http/client.py\", line 336, in begin\n    version, status, reason = self._read_status()\n                              ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/http/client.py\", line 297, in _read_status\n    line = str(self.fp.readline(_MAXLINE + 1), \"iso-8859-1\")\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/socket.py\", line 707, in readinto\n    return self._sock.recv_into(b)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/ssl.py\", line 1252, in recv_into\n    return self.read(nbytes, buffer)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/ssl.py\", line 1104, in read\n    return self._sslobj.read(len, buffer)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTimeoutError: The read operation timed out\n",
+  "finished_utc": "2026-11-27T13:17:19.208596+00:00"
+}

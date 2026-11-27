@@ -1,0 +1,10 @@
+{
+  "schema": 9,
+  "collector_pid": 9128,
+  "session_engine_pid": 31712,
+  "samples": 4,
+  "acknowledged_id": "002-warmup",
+  "phase_samples": 2,
+  "last_sample_utc": "2026-11-27T13:00:55.283211+00:00",
+  "valid": true
+}

@@ -1,0 +1,3 @@
+source_id,solution_id,designation,ref_epoch,ra,ra_error,dec,dec_error,parallax,parallax_error,parallax_over_error,ruwe,astrometric_params_solved,pmra,pmra_error,pmdec,pmdec_error,radial_velocity,radial_velocity_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,bp_rp,ra_dec_corr,ra_parallax_corr,ra_pmra_corr,ra_pmdec_corr,dec_parallax_corr,dec_pmra_corr,dec_pmdec_corr,parallax_pmra_corr,parallax_pmdec_corr,pmra_pmdec_corr
+9007199254740992,1636148068921376768,Gaia DR3 9007199254740992,2016.0,0,.1,0,.1,100,1,100,1,31,,,,,,,5,,,,,,,,,,,,,
+9007199254740992,1636148068921376768,Gaia DR3 9007199254740992,2016.0,0,.1,0,.1,100,1,100,1,31,,,,,,,5,,,,,,,,,,,,,
