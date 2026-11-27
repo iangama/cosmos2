@@ -10,7 +10,7 @@ Reconciliação integral dos100mil registros, IDs texto e campos/nulos exatos;
 64comparações independentes80dps, erro relativo máximo5.002369871572852e-16.
 Consulta readonly/identificadores/casos inválidos passaram no auditor-v2.
 Recibos:evidence/c204-stars-acquisition-audit-20261127e.json e
-c204-stars-index-audit-20261127a.json. As recusas anteriores permanecem.
+c204-stars-audit-20261127a.json. As recusas anteriores permanecem.
 
 AstrometriaICRS J2016.0TCB. Distância inversa da paralaxe com sigma radial
 formal; sem zero-point, prior bayesiano, sistemáticas, propagação3D de
@@ -21,3 +21,25 @@ Este aceite é dos dados e índice isolados. Produto0.30.1 permanece igual,
 sem consulta nativa/viagem estelar nova. C2-04 não concluído, V1 segue7/21.
 Próximo incremento:verificar Browser assíncrono/readonly/concorrência/erro e
 recuperação e preparar consulta pelo caminho original Dados e fontes.
+
+## Consulta local entregue depois da auditoria dos dados
+
+Produto0.31.1 selecionado, iniciador-v9,3atalhos originais abrem/preservam uma
+sessão. evidence/c204-stars-delivery-20261127a.json ACEITO:8grupos nativos
+novos+5grupos100%jáconcluídos com bytesGaiaidênticos;9capturas reais revisadas.
+Busca/lista/páginas/ficha com IDs inteiros/unidades/época/nulos/limites, rolagem,
+fonte ausente/ação de recarga/recuperação e retorno mantêm contexto100/150%.
+Fase física, câmera e relógio preservados durante a jornada; Atlas final100%.
+
+A primeira jornada27a recusou o retorno a Dados e fontes:coverage.states do
+pacote de decaimentos é texto e não tem faixasN/Z/A; o renderer antigo chamava
+c.N.join. A correção UI-only em0.31.1 aceita14schemas reais e retorno100/150%.
+Recusa antiga mantida. Native27b conclui retorno100% e novos grupos150%, sem
+repetir os5gruposGaia100%jáexecutados; todos os arquivosGaia permanecem iguais.
+146módulos científicos existentes e3novos módulosGaia intactos.
+
+A afirmação anterior neste documento de produto0.30.1 sem consulta descrevia
+apenas o instante do aceite do índice. Este complemento registra a entrega
+posterior local0.31.1. Não houve push novo. Consulta não é navegação3D estelar;
+C2-04 continua parcial eV1=7/21. Próxima fase:posição/seleção na cena com
+transformação/unidades/IDs/época verificadas e retorno pelo caminho comum.

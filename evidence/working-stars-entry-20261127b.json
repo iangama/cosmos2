@@ -1,0 +1,85 @@
+{
+  "accepted": true,
+  "completed": true,
+  "entries": [
+    {
+      "name": "Abrir-Planetas.cmd",
+      "sha256": "71f657085a602ec97c381ebd83fc353af5bef1c53525c0707fc74e096fedd789",
+      "same_session": true
+    },
+    {
+      "name": "Abrir-Planetas-e-Luas.cmd",
+      "sha256": "71f657085a602ec97c381ebd83fc353af5bef1c53525c0707fc74e096fedd789",
+      "same_session": true
+    }
+  ],
+  "scope": "Original Windows cmd startup and shared entries only, actual renderer. Gaia catalogue journey remains separate and pending.",
+  "session": {
+    "app": 31684,
+    "server": 7856,
+    "launcher": 23532,
+    "runtime": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream",
+    "runtimeVariant": "is4-stream",
+    "runtimeSelectionReason": "Local-working-product-0.31.1-functional-review",
+    "serverScript": "C:\\Users\\Ian\\cosmos2\\output\\original-flow-hotfix-product0.31.1\\app\\server.py",
+    "storage": "C:\\Users\\Ian\\cosmos2\\output\\original-flow-hotfix-product0.31.1\\gravity-sessions",
+    "started": "2026-11-27T23:23:59Z",
+    "launcher_script": "C:\\Users\\Ian\\cosmos2\\scripts\\launch-working-cosmos2-v9.py",
+    "localWorkingProduct": true,
+    "localProductVersion": "0.31.1",
+    "is6ExpandedJourneyCandidate": true,
+    "is6LayersCandidate": true,
+    "is6SpatialImportCandidate": true,
+    "is6LayerImportCandidate": true,
+    "is6PlanetNavigationCandidate": true,
+    "is6PrincipalMoonsCandidate": true,
+    "is6Dynamics16Candidate": true,
+    "gaiaDataBrowserCandidate": true,
+    "promoted": false,
+    "offline": false,
+    "coldCache": false,
+    "cache": null
+  },
+  "app": {
+    "pid": 31684,
+    "exe": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream\\bin\\OpenSpace.exe",
+    "created": 1795821839.83872
+  },
+  "server": {
+    "pid": 7856,
+    "exe": "C:\\Users\\Ian\\cosmos2\\.tooling\\python\\Scripts\\python.exe",
+    "created": 1795821829.1252887
+  },
+  "launcher": {
+    "pid": 23532,
+    "exe": "C:\\Users\\Ian\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "created": 1795821828.3842604
+  },
+  "capture": {
+    "path": "C:\\Users\\Ian\\cosmos2\\output\\working-stars-entry-20261127b\\original-cmd-atlas.png",
+    "size": [
+      1440,
+      900
+    ],
+    "method": "Unedited Windows client-area capture",
+    "sha256": "7d1bb76c1692742dd6f39fc2e6a3cd58ffaebc1abfafc26496996e944065f26c"
+  },
+  "actions": [
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#ui-scale-choice",
+      "x": 1240,
+      "y": 849
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"1\"][aria-disabled=\"false\"]",
+      "x": 1321,
+      "y": 730
+    }
+  ],
+  "manifest_sha256": "542269ea7684c3265a25b6edf3aaf5979e481d9f8b80892b3d6594d2fdd9c0bf",
+  "script_sha256": "1426d1e822598bf57bfbe8d63f51d46702a834581b37d740d705342c8964dec4"
+}

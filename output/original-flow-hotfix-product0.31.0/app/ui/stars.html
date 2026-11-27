@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cosmos2 · Catálogo Gaia DR3</title>
+  <link rel="stylesheet" href="stars.css">
+  <script src="stars.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="/" aria-label="Cosmos2 · voltar ao Atlas">COSMOS<span>2</span></a>
+  <div class="heading"><b>Catálogo Gaia DR3</b><small>Consulta de dados · ICRS · J2016.0 TCB</small></div>
+  <div class="scale" role="group" aria-label="Tamanho da interface"><button id="scale-100" aria-pressed="true">100%</button><button id="scale-150" aria-pressed="false">150%</button></div>
+  <a id="back-content" class="back" href="/content.html">Voltar a Dados e fontes ↗</a>
+</header>
+<main>
+  <aside aria-label="Busca e lista de fontes">
+    <div class="intro"><p class="eyebrow">100 MIL FONTES · RECORTE DE QUALIDADE</p><h1>Estrelas, com origem.</h1><p class="muted">Consulte posições e medidas catalogadas. A estimativa de distância usa a paralaxe, sem atualizar a época da estrela.</p></div>
+    <form id="search-form">
+      <label for="star-query">Identificador ou designação Gaia DR3</label>
+      <input id="star-query" type="search" maxlength="80" autocomplete="off" placeholder="Código Gaia ou Gaia DR3…" disabled>
+      <small>Busca pelo início do código ou da designação.</small>
+      <div class="actions"><button id="search-stars" class="primary" disabled>Buscar</button><button id="clear-search" type="button" disabled>Limpar</button></div>
+    </form>
+    <div class="catalogue-state"><p id="catalog-status" role="status">Preparando a consulta…</p><button id="reload-catalog" type="button" hidden>Tentar carregar novamente</button></div>
+    <p id="result-count" class="muted" aria-live="polite"></p>
+    <p id="empty-results" hidden>Nenhuma fonte encontrada neste recorte. Confira o código ou limpe a busca para ver a lista.</p>
+    <ul id="star-list" aria-label="Fontes Gaia DR3" aria-busy="true"></ul>
+    <nav class="pagination" aria-label="Páginas do catálogo"><button id="previous-page" disabled>← Anterior</button><span id="page-number"></span><button id="next-page" disabled>Próxima →</button></nav>
+  </aside>
+  <article id="source-panel" aria-label="Ficha da fonte selecionada" tabindex="-1">
+    <div id="source-empty"><p class="eyebrow">LEITURA DO CATÁLOGO</p><h2>Selecione uma fonte na lista.</h2><p class="muted">A ficha mostra os dados publicados, suas unidades e os limites da estimativa de posição.</p><div class="scope-note"><b>Época fixa: J2016.0 TCB</b><p>As coordenadas são do referencial ICRS. Esta consulta não propaga o movimento da estrela para a época atual.</p></div></div>
+    <p id="source-status" role="status" hidden></p><button id="retry-source" hidden>Tentar abrir a ficha novamente</button>
+    <div id="source-card" hidden></div>
+  </article>
+</main>
+</body>
+</html>

@@ -1,0 +1,377 @@
+{
+  "accepted": true,
+  "completed": true,
+  "label": "20261127a",
+  "rows": 100000,
+  "high_precision_rows": [
+    {
+      "index": 0,
+      "source_id": "5853498713190525696",
+      "relative_error": 1.6284549625692536e-16
+    },
+    {
+      "index": 1587,
+      "source_id": "3552000252294347392",
+      "relative_error": 1.5675626477992032e-16
+    },
+    {
+      "index": 3175,
+      "source_id": "5717361100375608960",
+      "relative_error": 2.032363976032374e-16
+    },
+    {
+      "index": 4762,
+      "source_id": "2035294983392947200",
+      "relative_error": 9.060564333932624e-17
+    },
+    {
+      "index": 6349,
+      "source_id": "1960631100090155008",
+      "relative_error": 1.6918415642518827e-16
+    },
+    {
+      "index": 7936,
+      "source_id": "2604170651615629696",
+      "relative_error": 2.8815377626273036e-16
+    },
+    {
+      "index": 9524,
+      "source_id": "819441178386727680",
+      "relative_error": 1.6819602669255738e-16
+    },
+    {
+      "index": 11111,
+      "source_id": "57406365376348928",
+      "relative_error": 1.7872745697007626e-16
+    },
+    {
+      "index": 12698,
+      "source_id": "3675151911155986304",
+      "relative_error": 3.3401791959237894e-16
+    },
+    {
+      "index": 14286,
+      "source_id": "894958454481400320",
+      "relative_error": 1.422568541039935e-16
+    },
+    {
+      "index": 15873,
+      "source_id": "3755708798795886080",
+      "relative_error": 1.524752165272091e-16
+    },
+    {
+      "index": 17460,
+      "source_id": "5434958032765345280",
+      "relative_error": 1.7306107702047517e-16
+    },
+    {
+      "index": 19047,
+      "source_id": "2558701997516159744",
+      "relative_error": 1.1707713277732543e-16
+    },
+    {
+      "index": 20635,
+      "source_id": "491707784696611072",
+      "relative_error": 1.0786096757536623e-16
+    },
+    {
+      "index": 22222,
+      "source_id": "1397457048152981632",
+      "relative_error": 1.5769787156223097e-16
+    },
+    {
+      "index": 23809,
+      "source_id": "6513677071027209088",
+      "relative_error": 2.2639132339140826e-16
+    },
+    {
+      "index": 25397,
+      "source_id": "615003994976760320",
+      "relative_error": 2.5548101262023466e-16
+    },
+    {
+      "index": 26984,
+      "source_id": "4204468662915481728",
+      "relative_error": 2.905110968886156e-16
+    },
+    {
+      "index": 28571,
+      "source_id": "1615680320668869248",
+      "relative_error": 1.5339688723146147e-16
+    },
+    {
+      "index": 30158,
+      "source_id": "5442255869398848000",
+      "relative_error": 1.4448089040986855e-16
+    },
+    {
+      "index": 31746,
+      "source_id": "6392083248339691264",
+      "relative_error": 6.451420459700113e-17
+    },
+    {
+      "index": 33333,
+      "source_id": "4764427429275671936",
+      "relative_error": 8.680516537947076e-17
+    },
+    {
+      "index": 34920,
+      "source_id": "5249554980489616896",
+      "relative_error": 1.291980682268276e-16
+    },
+    {
+      "index": 36508,
+      "source_id": "164216120356193664",
+      "relative_error": 1.8242708189369543e-16
+    },
+    {
+      "index": 38095,
+      "source_id": "6166897288378611968",
+      "relative_error": 1.544948086395848e-16
+    },
+    {
+      "index": 39682,
+      "source_id": "5584375306431392128",
+      "relative_error": 7.103464900125891e-17
+    },
+    {
+      "index": 41269,
+      "source_id": "6352498355840134016",
+      "relative_error": 1.3315169628453248e-16
+    },
+    {
+      "index": 42857,
+      "source_id": "981008948890205184",
+      "relative_error": 1.3373616388700076e-16
+    },
+    {
+      "index": 44444,
+      "source_id": "137701260011226240",
+      "relative_error": 2.1781686652996141e-16
+    },
+    {
+      "index": 46031,
+      "source_id": "212927131166374400",
+      "relative_error": 1.5442127018738525e-16
+    },
+    {
+      "index": 47619,
+      "source_id": "5920369154895069824",
+      "relative_error": 1.510501932918363e-16
+    },
+    {
+      "index": 49206,
+      "source_id": "6082399201313881728",
+      "relative_error": 1.011199930172241e-16
+    },
+    {
+      "index": 50793,
+      "source_id": "694690245502330624",
+      "relative_error": 8.679895536149061e-17
+    },
+    {
+      "index": 52380,
+      "source_id": "6502282140535941632",
+      "relative_error": 2.1928102574170282e-16
+    },
+    {
+      "index": 53968,
+      "source_id": "4472506366250521728",
+      "relative_error": 2.1976694327572408e-16
+    },
+    {
+      "index": 55555,
+      "source_id": "1710386067532886272",
+      "relative_error": 1.7234941048678054e-16
+    },
+    {
+      "index": 57142,
+      "source_id": "5948144089936873856",
+      "relative_error": 4.3440351947455486e-16
+    },
+    {
+      "index": 58730,
+      "source_id": "4937432182292222464",
+      "relative_error": 1.5707454299280084e-16
+    },
+    {
+      "index": 60317,
+      "source_id": "375488069905212288",
+      "relative_error": 4.678943104440576e-17
+    },
+    {
+      "index": 61904,
+      "source_id": "1019983474998705280",
+      "relative_error": 1.2426118954056985e-16
+    },
+    {
+      "index": 63491,
+      "source_id": "1675819895856546304",
+      "relative_error": 1.325904357073155e-16
+    },
+    {
+      "index": 65079,
+      "source_id": "290391642350429056",
+      "relative_error": 1.4476760181149105e-16
+    },
+    {
+      "index": 66666,
+      "source_id": "6017378962723694464",
+      "relative_error": 3.2089694122796027e-16
+    },
+    {
+      "index": 68253,
+      "source_id": "3164781394050692224",
+      "relative_error": 2.0068996671586414e-16
+    },
+    {
+      "index": 69841,
+      "source_id": "1065430070145874048",
+      "relative_error": 1.889561936616706e-16
+    },
+    {
+      "index": 71428,
+      "source_id": "6538412230063928704",
+      "relative_error": 1.0619964079561425e-16
+    },
+    {
+      "index": 73015,
+      "source_id": "6425166728587911168",
+      "relative_error": 2.4782539726784264e-16
+    },
+    {
+      "index": 74602,
+      "source_id": "5574111674620962688",
+      "relative_error": 1.6087645410147716e-16
+    },
+    {
+      "index": 76190,
+      "source_id": "1887901738803368064",
+      "relative_error": 1.2442727014388528e-16
+    },
+    {
+      "index": 77777,
+      "source_id": "4167403404353918848",
+      "relative_error": 1.8588403678321188e-16
+    },
+    {
+      "index": 79364,
+      "source_id": "2680265613696042752",
+      "relative_error": 4.398395875988984e-16
+    },
+    {
+      "index": 80952,
+      "source_id": "5586206062012994176",
+      "relative_error": 1.6670238626809062e-16
+    },
+    {
+      "index": 82539,
+      "source_id": "3578201163411253760",
+      "relative_error": 3.041515454381851e-16
+    },
+    {
+      "index": 84126,
+      "source_id": "5821518146122229120",
+      "relative_error": 2.0486603509578496e-16
+    },
+    {
+      "index": 85713,
+      "source_id": "3824362614071823872",
+      "relative_error": 1.1400428407505797e-16
+    },
+    {
+      "index": 87301,
+      "source_id": "3739254744725683584",
+      "relative_error": 3.985980464844513e-16
+    },
+    {
+      "index": 88888,
+      "source_id": "869913435026514688",
+      "relative_error": 1.2935125883626546e-16
+    },
+    {
+      "index": 90475,
+      "source_id": "1493574228645449472",
+      "relative_error": 9.030473352612266e-17
+    },
+    {
+      "index": 92063,
+      "source_id": "2978038930439585792",
+      "relative_error": 1.503903432810195e-16
+    },
+    {
+      "index": 93650,
+      "source_id": "1055508077216818432",
+      "relative_error": 9.225685778058823e-17
+    },
+    {
+      "index": 95237,
+      "source_id": "4096572968452449920",
+      "relative_error": 2.582109655376448e-16
+    },
+    {
+      "index": 96824,
+      "source_id": "5338621572726212736",
+      "relative_error": 1.6822288060902313e-16
+    },
+    {
+      "index": 98412,
+      "source_id": "1814924536429228288",
+      "relative_error": 5.002369871572852e-16
+    },
+    {
+      "index": 99999,
+      "source_id": "1086605152268620160",
+      "relative_error": 7.33063209134716e-17
+    }
+  ],
+  "maximum_relative_science_error": 5.002369871572852e-16,
+  "null_counts": {
+    "source_id": 0,
+    "solution_id": 0,
+    "designation": 0,
+    "ref_epoch": 0,
+    "ra": 0,
+    "ra_error": 0,
+    "dec": 0,
+    "dec_error": 0,
+    "parallax": 0,
+    "parallax_error": 0,
+    "parallax_over_error": 0,
+    "ruwe": 0,
+    "astrometric_params_solved": 0,
+    "pmra": 0,
+    "pmra_error": 0,
+    "pmdec": 0,
+    "pmdec_error": 0,
+    "radial_velocity": 37202,
+    "radial_velocity_error": 37202,
+    "phot_g_mean_mag": 0,
+    "phot_bp_mean_mag": 1502,
+    "phot_rp_mean_mag": 1497,
+    "bp_rp": 1505,
+    "ra_dec_corr": 0,
+    "ra_parallax_corr": 0,
+    "ra_pmra_corr": 0,
+    "ra_pmdec_corr": 0,
+    "dec_parallax_corr": 0,
+    "dec_pmra_corr": 0,
+    "dec_pmdec_corr": 0,
+    "parallax_pmra_corr": 0,
+    "parallax_pmdec_corr": 0,
+    "pmra_pmdec_corr": 0
+  },
+  "raw_bytes": 42029126,
+  "database_bytes": 150269952,
+  "mpmath_version": "1.3.0",
+  "sqlite_version": "3.49.1",
+  "source_sha256": {
+    "scripts/audit-c204-stars-index-v2.py": "28609ad2960a87c5dcb90bfa77dc729418e6f78784f6ef7764fb96518cb836e9",
+    "evidence/c204-stars-index-20261127a.json": "2a5707d52482ae61aee023023c9e4d0855d3f1f911acf7b46507faee4e5c45e6",
+    "output/c204-stars-index-20261127a/index.json": "cc50eb675b232603d5808c303ba8e1356a7887eaabf588e079a2f38d089e7633",
+    "output/c204-stars-staging-v1/app/star_catalogue.py": "ddb75311318208340853f349a93c6f90f60ed489db543fabae37dafa421802a5",
+    "evidence/c204-stars-boundaries-20261127a.json": "0025c585aa779b6cd67fdc81cb6a9c76fe4f354c249eeef59ad4e72f747f09c0",
+    "evidence/c204-stars-acquisition-audit-20261127e.json": "908efb4510381ec0ba28ba7c36272818ce413e3937d79ea77e5066e24f9f0f48"
+  },
+  "scope": "Every raw field/ID reconciled with isolated SQLite;64independent80dps positions/distances/formal-sigmas plus known-axis/boundary fixtures and read-only lookup/search. No native journey, propagated epoch, Bayesian/physical distance accuracy, GPU/performance or milestone acceptance."
+}

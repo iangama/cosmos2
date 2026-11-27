@@ -1,0 +1,11 @@
+Cosmos2 UI http://127.0.0.1:60970
+127.0.0.1 - - [27/Nov/2026 20:07:51] "GET /api/stars/state HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 20:07:51] "GET /api/stars/state HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 20:07:51] "GET /api/stars/state HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 20:07:51] "GET /api/stars/state HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 20:07:51] "GET /api/stars/state HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 20:07:51] "GET /api/stars/state HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 20:07:51] "GET /api/stars/state HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 20:07:51] "GET /api/stars/state HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 20:07:51] "GET /api/stars/source?id=5853498713190525696 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 20:07:51] "POST /api/shutdown HTTP/1.1" 200 -

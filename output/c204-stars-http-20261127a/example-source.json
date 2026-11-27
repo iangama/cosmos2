@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "record": {
+    "id": "gaia:dr3:5853498713190525696",
+    "source_values": {
+      "source_id": "5853498713190525696",
+      "solution_id": "1636148068921376768",
+      "designation": "Gaia DR3 5853498713190525696",
+      "ref_epoch": 2016.0,
+      "ra": 217.39232147200883,
+      "ra_error": 0.023999203,
+      "dec": -62.67607511676666,
+      "dec_error": 0.03443618,
+      "parallax": 768.0665391873573,
+      "parallax_error": 0.049872905,
+      "parallax_over_error": 15400.477,
+      "ruwe": 0.97145325,
+      "astrometric_params_solved": 95,
+      "pmra": -3781.741008265163,
+      "pmra_error": 0.031386077,
+      "pmdec": 769.4650146478623,
+      "pmdec_error": 0.050524533,
+      "radial_velocity": -21.942726,
+      "radial_velocity_error": 0.21612652,
+      "phot_g_mean_mag": 8.984749,
+      "phot_bp_mean_mag": 11.373116,
+      "phot_rp_mean_mag": 7.5685353,
+      "bp_rp": 3.8045802,
+      "ra_dec_corr": 0.37388447,
+      "ra_parallax_corr": 0.056153428,
+      "ra_pmra_corr": -0.30604824,
+      "ra_pmdec_corr": -0.07928604,
+      "dec_parallax_corr": 0.15966518,
+      "dec_pmra_corr": -0.07302318,
+      "dec_pmdec_corr": -0.20184441,
+      "parallax_pmra_corr": -0.11339641,
+      "parallax_pmdec_corr": -0.095663965,
+      "pmra_pmdec_corr": 0.6296853
+    },
+    "position_estimate": {
+      "distance_pc": 1.3019705311704333,
+      "formal_radial_sigma_pc": 8.454092100218833e-05,
+      "icrs_pc": [
+        -0.47481565124324704,
+        -0.36292315816737014,
+        -1.156703999576596
+      ]
+    }
+  },
+  "epoch": {
+    "julian_year": 2016.0,
+    "scale": "TCB"
+  },
+  "frame": "ICRS",
+  "units": {
+    "angles": "deg",
+    "parallax": "mas",
+    "position": "pc",
+    "proper_motion": "mas/Julian_year",
+    "radial_velocity": "km/s"
+  },
+  "method": "inverse_parallax",
+  "sigma_method": "linearized_formal_parallax_only",
+  "attribution": "ESA/Gaia/DPAC; acquisition via ARI Gaia Services",
+  "source_urls": [
+    "https://gaia.ari.uni-heidelberg.de/help.html",
+    "https://gaia.aip.de/metadata/gaiadr3/gaia_source/",
+    "https://gaia.aip.de/cms/credit/"
+  ]
+}
