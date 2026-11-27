@@ -1,0 +1,7 @@
+{
+  "accepted": false,
+  "completed": false,
+  "new_asset_loaded": false,
+  "scope": "Read-only existing native Root/node positions and existing-star visibility only; no camera/clock/phase/control changes or new Gaia asset loading.",
+  "failure": "Traceback (most recent call last):\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\verify-c204-stars-scene-preflight-v1.py\", line 61, in main\n    for name in ['Root','Sun','Earth','Stars','SunStar','MilkyWayVolume']:assert nodes[name]['exists'],name\n                                                                                 ~~~~~~~~~~~^^^^^^^^^^\nAssertionError: Stars\n"
+}

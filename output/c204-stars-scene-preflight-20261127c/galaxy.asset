@@ -1,0 +1,37 @@
+-- Adapted from OpenSpace 0.22.0 volume.asset and digitaluniverse/stars.asset.
+-- Volume: NAOJ simulation model, not a photograph or a measured stellar census.
+-- Catalog: AMNH Digital Universe Hipparcos/Gaia compilation; see local license.
+local data = openspace.absPath("${COSMOS2}/data/galaxy/")
+local galaxy = {
+  Identifier = "MilkyWayVolume",
+  Transform = { Translation = { Type = "StaticTranslation", Position = {8 * 3.086e19,0,0} } },
+  Renderable = {
+    Type = "RenderableGalaxy", AbsorptionMultiply = 200, EmissionMultiply = 250,
+    Rotation = {math.pi,3.1248,4.45741},
+    Volume = { Filename = data .. "volume.raw", Dimensions = {1024,1024,128}, Size = {1.2e21,1.2e21,0.15e21}, Downscale = 0.4 },
+    Points = { Filename = data .. "points.off", EnabledPointsRatio = 0.3, Texture = data .. "halo.png" }
+  },
+  GUI = { Name = "Via Láctea — modelo volumétrico", Path = "/Cosmos2",
+    Description = "Visualização de modelo baseado em simulação NAOJ, distribuído pelo OpenSpace." }
+}
+local stars = {
+  Identifier = "CatalogStars",
+  Renderable = {
+    Type = "RenderableStars", File = data .. "stars.speck",
+    Core = { Texture = data .. "glare.png", Multiplier = 15, Gamma = 1.66, Scale = 0.18 },
+    Glare = { Texture = data .. "halo.png", Multiplier = 0.65 },
+    MagnitudeExponent = 6.325, ColorMap = data .. "colorbv.cmap", OtherDataColorMap = data .. "viridis.cmap",
+    SizeComposition = "Distance Modulus", DimInAtmosphere = true,
+    DataMapping = { Bv = "colorb_v", Luminance = "lum", AbsoluteMagnitude = "absmag", ApparentMagnitude = "appmag", Vx = "vx", Vy = "vy", Vz = "vz", Speed = "speed" }
+  },
+  GUI = { Name = "Estrelas — catálogo AMNH", Path = "/Cosmos2", Focusable = false }
+}
+asset.onInitialize(function()
+  openspace.addSceneGraphNode(galaxy)
+  openspace.addSceneGraphNode(stars)
+end)
+asset.onDeinitialize(function()
+  openspace.removeSceneGraphNode(stars.Identifier)
+  openspace.removeSceneGraphNode(galaxy.Identifier)
+end)
+asset.meta = { Name = "Via Láctea Cosmos2", Author = "Cosmos2 / OpenSpace Team / AMNH / NAOJ", Description = "Modelo volumétrico e catálogo estelar com origens distintas; sem dinâmica cosmológica." }

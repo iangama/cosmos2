@@ -1,0 +1,27 @@
+{
+  "accepted": true,
+  "completed": true,
+  "rows": 100000,
+  "actual_openspace_loading": false,
+  "returncode": 0,
+  "all300000float_values_bit_equal": true,
+  "all100000text_names_equal": true,
+  "maximum_relative_display_error": 5.7771611350471967e-08,
+  "maximum_position_error_m": 106874642458.71031,
+  "binary_sha256": "18eb77d5aa068194dad86e6f9c690dd9d70b26e69619f42e44055f6944b107fc",
+  "binary_bytes": 4183962,
+  "protected_sha256": {
+    "output/session.json": "7871487e33ab85ebe3aabfdff7da3dc09f248243d0f400f7841af92ebaef6da8",
+    "config/local-working-product.json": "847383f3bb3a64b40ad0e00dd4d750a8015ccdb6230890f297c100036aa268e1"
+  },
+  "source_sha256": {
+    "scripts/verify-c204-stars-cpp-parser-v1.py": "7fe80f503f7b2498ea15d1b60becb4ca464a0412a9f620f0de4aab84913bfeda",
+    "scripts/c204_stars_scene_admission_v1.py": "1eba63467028644de05a21a270a6b2394a6f5898e2a7b67bc2c5af0423242bb8",
+    "output/c204-stars-parser-build-v1/build-receipt.json": "af749043ed1108bfdfaf45b3e4e2d69b3254680fb7c49ffb95fa9a07e75f6e5f",
+    "evidence/c204-stars-scene-audit-20261127a.json": "bd0dd5c29ab42ecbadad10ed4d5deb61c96c5ea356014682c64f799bebc3d35c",
+    "output/c204-stars-scene-20261127a/scene.json": "b03589152f7ebbd5e6b2acb76243f0839ca14b57f1b79d34e946d77e08367e5c"
+  },
+  "executable_sha256": "a60f8fee3b9361a4b4223b52739e63f2c4f1aecfa0e8d01eeb7117ee8b831c90",
+  "compiler_sha256": "fe251ef50a1545b1b0835ee17b1e785459712b38d79e45b5c1d3d28970a36619",
+  "scope": "Standalone MSVC std::from_chars on generated simple CSV only:300kfloat values bit-equal to predicted rounding and100kName strings unchanged. Not full GhoulCSV/OpenSpace loading, graph, GPU, native UI, selection or performance acceptance."
+}

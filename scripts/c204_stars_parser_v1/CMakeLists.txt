@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.20)
+project(cosmos2_gaia_float_parser LANGUAGES CXX)
+add_executable(cosmos2_gaia_float_parser parser.cpp)
+target_compile_features(cosmos2_gaia_float_parser PRIVATE cxx_std_17)
+target_compile_options(cosmos2_gaia_float_parser PRIVATE /W4 /WX /fp:strict)

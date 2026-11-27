@@ -1,0 +1,13 @@
+﻿{
+    "compiler":  "C:\\Users\\Ian\\cosmos2\\.tooling\\vs-buildtools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+    "compiler_sha256":  "fe251ef50a1545b1b0835ee17b1e785459712b38d79e45b5c1d3d28970a36619",
+    "policy":  "Standalone MSVC float32 conversion probe only; not full Ghoul CSV, OpenSpace graph/GPU or product acceptance.",
+    "exe":  "build/c204-stars-parser-v1/Release/cosmos2_gaia_float_parser.exe",
+    "schema":  1,
+    "exe_sha256":  "a60f8fee3b9361a4b4223b52739e63f2c4f1aecfa0e8d01eeb7117ee8b831c90",
+    "source_sha256":  {
+                          "scripts/c204_stars_parser_v1/CMakeLists.txt":  "f193538ce53edb04f0a38a34b5b1877cca2cbc7b6ea9ed19df315865486ed5f8",
+                          "scripts/c204_stars_parser_v1/parser.cpp":  "c9979b9d420e4417859a84cb3b16800a6a478a30b3e21cf50f5565be96229cbf",
+                          "scripts/build-c204-stars-parser-v1.ps1":  "4a3c2572c2909047e7b5864dad1d9e739dba2cd95d5e09bc56dcd44fa8d255e0"
+                      }
+}

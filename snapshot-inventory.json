@@ -97,6 +97,16 @@
       "sha256": "fdb8f3b6f79b93310641e70955f5078180067bd50ee7402c7c91b5290827b640"
     },
     {
+      "path": "C2-04-ESTRELAS-CENA-CONTRATO-20261127.md",
+      "bytes": 3917,
+      "sha256": "8eafc4476dcde5e1463955e527054a0b4df04839efaf18e1d88362a90a85c7e0"
+    },
+    {
+      "path": "C2-04-ESTRELAS-CENA-PREPARACAO-20261127.md",
+      "bytes": 2380,
+      "sha256": "216f7ce6f2a01473f316b6c4941935ca5e2bd330395fd4fed0722f00904038cf"
+    },
+    {
       "path": "C2-04-ESTRELAS-CONSULTA-CONTRATO-20261127.md",
       "bytes": 1604,
       "sha256": "2b1475e996483981942ef001af056004d7094a332692f8f9deda604c9787a75d"
@@ -1633,8 +1643,8 @@
     },
     {
       "path": "LEIA-PRIMEIRO.md",
-      "bytes": 6432,
-      "sha256": "97514fb513ee5471ef816df000b89824b7d0073a70c5fc62984d903f878dc5fc"
+      "bytes": 6802,
+      "sha256": "a2cbe7504c9574caa9ca49ea430668e818983b49a8906819b536a581bc903459"
     },
     {
       "path": "MARES-EQUILIBRIO.md",
@@ -2577,6 +2587,11 @@
       "sha256": "9bd5070b7819d240a5c2b4eaad3af8f612f1fa6115bbcab15a053b3794c8f339"
     },
     {
+      "path": "evidence/c204-stars-cpp-parser-20261127a.json",
+      "bytes": 1742,
+      "sha256": "478de1718accfbe22092181cdbd6a9955a4eb5a19db5a56b93968d13f2572954"
+    },
+    {
       "path": "evidence/c204-stars-delivery-20261127a.json",
       "bytes": 51760,
       "sha256": "4ec38f2383e5c90e82d388faba32fe10ed2ad8a64cc1d166c1f965ef3c7a369f"
@@ -2605,6 +2620,31 @@
       "path": "evidence/c204-stars-queue-check-20261127a.json",
       "bytes": 324,
       "sha256": "cf26f1b57c13cf45640f3fdde1e6e483d2cf8686159fcc6d4e28d491fdf12cd8"
+    },
+    {
+      "path": "evidence/c204-stars-scene-audit-20261127a.json",
+      "bytes": 10428,
+      "sha256": "bd0dd5c29ab42ecbadad10ed4d5deb61c96c5ea356014682c64f799bebc3d35c"
+    },
+    {
+      "path": "evidence/c204-stars-scene-export-20261127a.json",
+      "bytes": 1287,
+      "sha256": "6d06481417a90620928f4fba5c1dc99aafab65999e266202cab5b4771b2e3636"
+    },
+    {
+      "path": "evidence/c204-stars-scene-preflight-20261127a.json",
+      "bytes": 635,
+      "sha256": "0db05f588c0cde1b04934d1d7d9b7a306150f39f061649ec1d6efe22311d58fc"
+    },
+    {
+      "path": "evidence/c204-stars-scene-preflight-20261127b.json",
+      "bytes": 785,
+      "sha256": "77010cb589718aba60ed10f6ea3f3ef83e9df10e0b9060b92c9e619781a54b9d"
+    },
+    {
+      "path": "evidence/c204-stars-scene-preflight-20261127c.json",
+      "bytes": 52063,
+      "sha256": "383dcedbcefdaebc397a96ff0457247dfc67f8984acd0e19ab07e816f5450c8e"
     },
     {
       "path": "evidence/c204-stars-schema-20261127a.json",
@@ -3635,6 +3675,11 @@
       "path": "evidence/github-source-local-20261127g.json",
       "bytes": 631,
       "sha256": "7b203a562c85ac7a6c599d9729024335771f306c39f79d18870a0276e7c2d145"
+    },
+    {
+      "path": "evidence/github-source-local-20261127h.json",
+      "bytes": 631,
+      "sha256": "9050d0af3c32f98892c2c972a9bb8e9fc1950863b734327d53cfc055369a0857"
     },
     {
       "path": "evidence/github-source-local-refusal-20261127a.json",
@@ -9257,6 +9302,21 @@
       "sha256": "90549efde9774ab54a41c2262de8fe4791951c02a371983f6b196381dba23c00"
     },
     {
+      "path": "output/c204-stars-cpp-parser-20261127a/parsed-float32.bin",
+      "bytes": 4183962,
+      "sha256": "18eb77d5aa068194dad86e6f9c690dd9d70b26e69619f42e44055f6944b107fc"
+    },
+    {
+      "path": "output/c204-stars-cpp-parser-20261127a/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "output/c204-stars-cpp-parser-20261127a/stdout.txt",
+      "bytes": 34,
+      "sha256": "2ef89ce1eeb4185cecb19ad440d67b91251a4737a1e10d40712ae2cf9d80d18d"
+    },
+    {
       "path": "output/c204-stars-http-20261127a/example-source.json",
       "bytes": 2179,
       "sha256": "b90f72fecfabbe6f2992aaa38d9f70ee54c56f355d7f4c85bc684e824f6453ef"
@@ -9295,6 +9355,121 @@
       "path": "output/c204-stars-job-followup-20261127a/phase.txt",
       "bytes": 7,
       "sha256": "3f448c7a81a3a16ecae1a04d0f38b232e25ca8f18616ec113326e69911a6d02e"
+    },
+    {
+      "path": "output/c204-stars-parser-build-v1/build-receipt.json",
+      "bytes": 1015,
+      "sha256": "af749043ed1108bfdfaf45b3e4e2d69b3254680fb7c49ffb95fa9a07e75f6e5f"
+    },
+    {
+      "path": "output/c204-stars-scene-20261127a/gaia-fixed.asset",
+      "bytes": 662,
+      "sha256": "b23d6a1fb7b9260dfcbd0b266e5bd04bb72f28de8057b639799434f80b5f901d"
+    },
+    {
+      "path": "output/c204-stars-scene-20261127a/native-contract-sources/csvloader.cpp",
+      "bytes": 11389,
+      "sha256": "23bae643ce39ac642c4d6fcdaff7aedce9b58b4b9b3fede2ce0036409709d4bb"
+    },
+    {
+      "path": "output/c204-stars-scene-20261127a/native-contract-sources/datamapping.cpp",
+      "bytes": 11089,
+      "sha256": "7574351bc5e26aafa9ab0d28ce347a6de4de938be1256a22b9ddf20ec70a548d"
+    },
+    {
+      "path": "output/c204-stars-scene-20261127a/native-contract-sources/distanceconstants.h",
+      "bytes": 2977,
+      "sha256": "b9bd68b7038232314219313dbfb2bacedf42fdd1576970f822c21c0979618a72"
+    },
+    {
+      "path": "output/c204-stars-scene-20261127a/native-contract-sources/renderablepointcloud.cpp",
+      "bytes": 75914,
+      "sha256": "8d2f69ac5243bc866b41d9a4bf26ed9b03675eda8ff7d129aa5ac496bfbb3175"
+    },
+    {
+      "path": "output/c204-stars-scene-20261127a/native-contract-sources/renderablepointcloud.h",
+      "bytes": 11583,
+      "sha256": "2d444792892fa3c72cedaaf475d8896e7b252ccd28bb0ae7188f51565822fd09"
+    },
+    {
+      "path": "output/c204-stars-scene-20261127a/scene.json",
+      "bytes": 3801,
+      "sha256": "b03589152f7ebbd5e6b2acb76243f0839ca14b57f1b79d34e946d77e08367e5c"
+    },
+    {
+      "path": "output/c204-stars-scene-20261127a/stars.csv",
+      "bytes": 9797396,
+      "sha256": "ae2720cdf28e30d7ea5b8ad92d91fe9e15c4a6eb88211f17725505154a676d05"
+    },
+    {
+      "path": "output/c204-stars-scene-audit-20261127a/bad_header.csv",
+      "bytes": 84,
+      "sha256": "4552280f328dd784e7514a6ab19ed3c261a7edae945241823dc3e9fc3504b76b"
+    },
+    {
+      "path": "output/c204-stars-scene-audit-20261127a/duplicate.csv",
+      "bytes": 76,
+      "sha256": "1782bf3baf07ed8f083f1cdfea2eeb426fb0a80c7a1e28f9390aaaf6e5ba00e2"
+    },
+    {
+      "path": "output/c204-stars-scene-audit-20261127a/extra_field.csv",
+      "bytes": 78,
+      "sha256": "093d5a1bb49970a96431e1478b2e65cdd607386920fd38c043156512cd47196b"
+    },
+    {
+      "path": "output/c204-stars-scene-audit-20261127a/inf.csv",
+      "bytes": 78,
+      "sha256": "8bd4e3053f81a836c07ce7c104727bd453ca3a06f2d23782d5e81e8bf56242de"
+    },
+    {
+      "path": "output/c204-stars-scene-audit-20261127a/missing_id.csv",
+      "bytes": 51,
+      "sha256": "f2ee0a79d3c09af895021928618430d590182faeaafec5fc35cacfec45add584"
+    },
+    {
+      "path": "output/c204-stars-scene-audit-20261127a/nan.csv",
+      "bytes": 78,
+      "sha256": "bb5b3aa979e2951a4cbb5bf3d0a571c8f23c64048613c4dc7d3ec3fdea9c6e4c"
+    },
+    {
+      "path": "output/c204-stars-scene-audit-20261127a/numeric_suffix_junk.csv",
+      "bytes": 80,
+      "sha256": "08891c4ea9a572f705c0f309b855fe6aa310112b55b8c35f08912c9add359bbf"
+    },
+    {
+      "path": "output/c204-stars-scene-audit-20261127a/text-identities.csv",
+      "bytes": 76,
+      "sha256": "e15714003c7725b45275f0c753436ca4a8940fe84328964b6fa08336db043c5c"
+    },
+    {
+      "path": "output/c204-stars-scene-audit-20261127a/truncated.csv",
+      "bytes": 43,
+      "sha256": "eb3b983a1e1cb62763412f32a6fcf932220839eb35db5b487bbf6cc858c56f98"
+    },
+    {
+      "path": "output/c204-stars-scene-node-discovery-20261127a.json",
+      "bytes": 509,
+      "sha256": "75c4928ce83d244b65449caa43c468090cb5248897c29ac1716a8cd506166e9c"
+    },
+    {
+      "path": "output/c204-stars-scene-preflight-20261127c/galaxy.asset",
+      "bytes": 2176,
+      "sha256": "f0483d3d53ef2a1c981690978199004903fd89dbf4fee7b782522157e1cc19c0"
+    },
+    {
+      "path": "output/c204-stars-scene-preflight-20261127c/pointcloud_gs.glsl",
+      "bytes": 7177,
+      "sha256": "bf3e267239eefa59bac5e9f2e80c92fae51c28f8c141888f152ca7815fbbb152"
+    },
+    {
+      "path": "output/c204-stars-scene-preflight-20261127c/pointcloud_vs.glsl",
+      "bytes": 2849,
+      "sha256": "9b0f12d102ec9a281e42aca937abd4b6a7a6354b3663feed4c42236c7cf86158"
+    },
+    {
+      "path": "output/c204-stars-scene-source-v1/star_scene_geometry.py",
+      "bytes": 865,
+      "sha256": "ba5e7273af342531c4137d74144f2395919b0bd0a8dbbb8676656385a3219351"
     },
     {
       "path": "output/c204-stars-schema-20261127a/request.json",
@@ -83017,6 +83192,11 @@
       "sha256": "28609ad2960a87c5dcb90bfa77dc729418e6f78784f6ef7764fb96518cb836e9"
     },
     {
+      "path": "scripts/audit-c204-stars-scene-v1.py",
+      "bytes": 9081,
+      "sha256": "1bff8577324c28d9c529e22ce2adcc7db4f9f629ee9bbe0b6215220ce1909918"
+    },
+    {
       "path": "scripts/audit-c214-evidence-reconciliation-v1.py",
       "bytes": 7890,
       "sha256": "315b1a150785aa28df84386f4851a87e9826e595ef6cdec41f78afb9b1392d2a"
@@ -83637,6 +83817,16 @@
       "sha256": "ca9521801e4839502ed7e7f4e36a820c226663e0f10321146aeeae3d6209e77e"
     },
     {
+      "path": "scripts/build-c204-stars-parser-v1.ps1",
+      "bytes": 1820,
+      "sha256": "4a3c2572c2909047e7b5864dad1d9e739dba2cd95d5e09bc56dcd44fa8d255e0"
+    },
+    {
+      "path": "scripts/build-c204-stars-scene-v1.py",
+      "bytes": 7180,
+      "sha256": "71f9171da22d289aa77027b314b5675f21c48e42f3139817b9639c46ebd5cab3"
+    },
+    {
       "path": "scripts/build-em-cloud-kernel.ps1",
       "bytes": 1647,
       "sha256": "cff3e50506b26841a00d8ffdd709ef6679a933facb9f802a57b356e534191c77"
@@ -83692,6 +83882,16 @@
       "sha256": "bf450c68ebc4dc30385756883850100939a4ec781f55f7510928401807c66ea2"
     },
     {
+      "path": "scripts/c204_stars_parser_v1/CMakeLists.txt",
+      "bytes": 286,
+      "sha256": "f193538ce53edb04f0a38a34b5b1877cca2cbc7b6ea9ed19df315865486ed5f8"
+    },
+    {
+      "path": "scripts/c204_stars_parser_v1/parser.cpp",
+      "bytes": 3387,
+      "sha256": "c9979b9d420e4417859a84cb3b16800a6a478a30b3e21cf50f5565be96229cbf"
+    },
+    {
       "path": "scripts/c204_stars_recipe_v1.py",
       "bytes": 1487,
       "sha256": "00b67b243100216f9c25e876474d51a653be00d8374e82765eaa91a21fa45106"
@@ -83710,6 +83910,11 @@
       "path": "scripts/c204_stars_recipe_v4.py",
       "bytes": 664,
       "sha256": "1dc70d8d98cb70ed66241b7d7e934934e505a3d83e2738b386b2aa4204744934"
+    },
+    {
+      "path": "scripts/c204_stars_scene_admission_v1.py",
+      "bytes": 2097,
+      "sha256": "1eba63467028644de05a21a270a6b2394a6f5898e2a7b67bc2c5af0423242bb8"
     },
     {
       "path": "scripts/c204_stars_transport_v1.py",
@@ -87427,6 +87632,11 @@
       "sha256": "fa9e8b18bf7bdc0e9fb88a164bbe143ec2e7e4179eae3968b49c0f461a01f480"
     },
     {
+      "path": "scripts/sync-github-source-snapshot-v47.py",
+      "bytes": 15314,
+      "sha256": "a3c1d950aab09993ca1498657981c6061ebdd6969bf799e491b648ec14358f61"
+    },
+    {
       "path": "scripts/sync-github-source-snapshot-v5.py",
       "bytes": 7092,
       "sha256": "55ea9e4472a93048b0f0d2a5e697573f3b2f0e258c39e3654e36f4caca780b17"
@@ -87612,6 +87822,11 @@
       "sha256": "2578b0080a12c243fc26538f612eea45f2a21a7de988f8790cbaaa51fa54b3ab"
     },
     {
+      "path": "scripts/verify-c204-stars-cpp-parser-v1.py",
+      "bytes": 4625,
+      "sha256": "7fe80f503f7b2498ea15d1b60becb4ca464a0412a9f620f0de4aab84913bfeda"
+    },
+    {
       "path": "scripts/verify-c204-stars-http-v1.py",
       "bytes": 8525,
       "sha256": "a83412e3f34f6f73d7ce5e19c0b8b867fc8ffeb1ef99515daa4d5431f39a54a9"
@@ -87620,6 +87835,21 @@
       "path": "scripts/verify-c204-stars-paging-v1.py",
       "bytes": 1629,
       "sha256": "6be9269ce6ff178a73eef74bc3a42009a6e6850ba0fb63ffbc66b5105f9a44b5"
+    },
+    {
+      "path": "scripts/verify-c204-stars-scene-preflight-v1.py",
+      "bytes": 5788,
+      "sha256": "78aa285e5e9d0663db4ddac82a7187f0d361a877b97352e5964d7b9ea26b2e5e"
+    },
+    {
+      "path": "scripts/verify-c204-stars-scene-preflight-v2.py",
+      "bytes": 6164,
+      "sha256": "514566ed1941754f0007c53e71efc724e2b69b79e60c8e61016cb4fd107887e5"
+    },
+    {
+      "path": "scripts/verify-c204-stars-scene-preflight-v3.py",
+      "bytes": 6441,
+      "sha256": "f591d106f0094387f5228185c172b9b36e9a168bc6b10fbde5954a45a0534392"
     },
     {
       "path": "scripts/verify-c204-stars-transport-v1.py",

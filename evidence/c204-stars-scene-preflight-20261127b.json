@@ -1,0 +1,7 @@
+{
+  "accepted": false,
+  "completed": false,
+  "new_asset_loaded": false,
+  "scope": "Read-only existing native Root/node positions and existing-star visibility only; no camera/clock/phase/control changes or new Gaia asset loading.",
+  "failure": "Traceback (most recent call last):\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\verify-c204-stars-scene-preflight-v2.py\", line 73, in main\n    destination=folder/p.name;shutil.copy2(p,destination);assert sha(p)==sha(destination)\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Ian\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\shutil.py\", line 460, in copy2\n    _winapi.CopyFile2(src_, dst_, flags)\nFileNotFoundError: [WinError 3] O sistema não pode encontrar o caminho especificado\n"
+}

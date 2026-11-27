@@ -1,0 +1,22 @@
+{
+  "accepted": false,
+  "completed": true,
+  "rows": 100000,
+  "scope": "Isolated new SI scene export only. No independent coordinate admission, actual native parser/renderer load, selection, performance or product change.",
+  "manifest": "output/c204-stars-scene-20261127a/scene.json",
+  "manifest_sha256": "b03589152f7ebbd5e6b2acb76243f0839ca14b57f1b79d34e946d77e08367e5c",
+  "source_sha256": {
+    "scripts/build-c204-stars-scene-v1.py": "71f9171da22d289aa77027b314b5675f21c48e42f3139817b9639c46ebd5cab3",
+    "output/c204-stars-scene-source-v1/star_scene_geometry.py": "ba5e7273af342531c4137d74144f2395919b0bd0a8dbbb8676656385a3219351",
+    "output/c204-stars-index-20261127a/index.json": "cc50eb675b232603d5808c303ba8e1356a7887eaabf588e079a2f38d089e7633",
+    "evidence/c204-stars-audit-20261127a.json": "ced5efd3e5e11297e36c492fc1bf35b23e38958cccd8033cf0402caeef103afb",
+    "C2-04-ESTRELAS-CENA-CONTRATO-20261127.md": "8eafc4476dcde5e1463955e527054a0b4df04839efaf18e1d88362a90a85c7e0"
+  },
+  "csv_bytes": 9797396,
+  "predicted_float32": {
+    "maximum_relative": 5.777161135047196e-08,
+    "maximum_position_error_m": 106874642458.71031,
+    "maximum_error_over_formal_radial_sigma": 0.0005133637225739222,
+    "actual_native_loading_measured": false
+  }
+}

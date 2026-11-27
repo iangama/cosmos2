@@ -1,0 +1,26 @@
+{
+  "nodes": {
+    "1": "Root",
+    "10": "Jupiter",
+    "11": "Mars",
+    "12": "Venus",
+    "13": "Mercury",
+    "14": "CatalogStars",
+    "15": "MilkyWayVolume",
+    "16": "MilkyWaySky",
+    "17": "CosmosFreeAnchor",
+    "18": "Saturn",
+    "19": "Moon",
+    "2": "Titan",
+    "20": "Earth",
+    "21": "EarthAtmosphere",
+    "22": "Sun",
+    "3": "Enceladus",
+    "4": "Callisto",
+    "5": "Ganymede",
+    "6": "Europa",
+    "7": "Io",
+    "8": "Neptune",
+    "9": "Uranus"
+  }
+}

@@ -49,24 +49,26 @@ Aquisições27a/b/c/d recusadas preservadas; UWS27b ABORTED, não retomar.
 27e recuperou prefixo íntegro27d e faixas0.25mas abaixo15mas. Fontes seladas
 (adapter/receitas/builders/auditores/contratos) não devem ser editadas.
 
-Próximo passo EXATO — C2-04 seleção/posição na cena, fora da tela
-Consulta está fechada. Agora contratar e preparar a visualização/seleção
-espacial das100mil fontes usando o índice aceito; sem refazer investigação
-original ou aquisição. Não alterar produto do dono durante preparação.
-Fontes locais pertinentes:
-.runtime-is4-stream/data/assets/examples/renderable/renderablepointcloud/
-pointcloud.asset,pointcloud_units.asset; .upstream/openspace/modules/base/
-rendering/pointcloud/renderablepointcloud.cpp/.h e src/data/datamapping.cpp.
-File CSV/SPECK,Unit=pc,DataMapping e tamanho de exibição estão documentados
-nesses fontes. Conferir parser/precisão e transformação ICRS→RootGALACTIC antes
-de exportar. Comparar com convenções existentes em moon_atlas→catalogue.
-Preservar IDs texto fora de canais numéricos; tamanho/cor de ponto não são
-raio/massa/luminosidade medidos. Fixar épocaJ2016.0,sem propagar RV ausente.
-Provar coordenadas/unidades/IDs independentemente em candidata separada;
-depois seleção/visita/retorno pelo caminho comum, contexto/erro/recuperação.
-Não introduzir viagem3D no botão de consulta já aceito sem essa nova prova.
-Ainda pendentes C2-04:percurso multiescala,30luas/50menores,100milna cena,
-ViaLáctea/Andrômeda com representação explícita. Final integrado sóC2-16/17.
+Próximo passo EXATO — integração da camadaGaia, fora da tela
+Ler C2-04-ESTRELAS-CENA-CONTRATO-20261127.md e CENA-PREPARACAO-20261127.md.
+scene-export27a concluído,scene-audit27a ACEITO100mil posiçõesSI/IDs/ordem,
+64referências80dps/6eixos/20recusas; máximo relativo4.914223891897153e-16.
+output/c204-stars-scene-20261127a/{stars.csv,scene.json,gaia-fixed.asset}.
+CSV9797396bytes. Asset proposto Enabled=false,NÃO carregado.
+Cpp-parser27a ACEITO300milfloat32 bitiguais/100milnomes exatos; standalone
+MSVCfrom_chars, não Ghoul/renderer/GPU. Quantização máxima~0.714AU e relativo
+5.777161135047196e-8. Seleção mantémdouble; resolver origem local/âncora antes
+de permitir aproximações estelares. Ponto não é esfera física/raio inventado.
+Preflight somente leitura27c ACEITO:Root0; CatalogStars/MilkyWaySky existem,
+Enabled=true; novaGaiaausente,câmera/época/fase intactos. Fontes reais
+user/data/assets/cosmos2/galaxy.asset.27a/b recusados(nomeupstream/caminhocópia)
+preservados. Não repetir descoberta/auditorias admitidas sem mudança.
+Preparar candidata separada com controle de camadaGaia,carregamento/erro/
+recuperação e restauração dos dois Enabled originais. Provar carga nativa
+NumberOfDataPoints100000 e depois seleção/posição/retorno pelo caminho comum.
+Não usar Lua direto no produto atual como entrega. Não alterar0.31.1 enquanto
+prepara. Guardar sessão pelo botãoSalvar antes de eventual troca. Integração
+finalC2-16/17 adiada; ainda faltam outras partes do percurso multiescalaC2-04.
 
 C2-14 — perfil dos dois mapas fechado, não repetir
 Revisão c214-maps-profile-review27f ACEITA captura27d conforme contrato prévio
@@ -78,17 +80,20 @@ aceite1080p/150%,todosmapas/solver ou integração. Funcional/visual26/11 aceito
 reconciliação científica26a aceita. C2-14/IS6/K5A seguem parciais.
 
 Cota/backup
-Telemetria real2026-11-27T23:29:30.641Z:48%5h/29%semana restantes; conferir nova.
+Telemetria real2026-11-27T23:44:48.024Z:5%5h/22%semana restantes; conferir nova.
 Filtrar limit_id=codex com primary/secondary; premium/null não informa janelas.
 ≤8%é checkpoint, não parada; continuar até esgotamento efetivo/conclusão/
 bloqueio. Não inferir por contexto/tempo, nunca contornar limite esgotado.
 Backup-v45 ACEITO16550arquivos/436blobs/106848002bytes,commit
 926e27210bfa5ba2987cf520fab701f290c6e4be,recibo github-source-local27g.
-Backup-v46 preparado para todos novos dados/código/recibos/UI/nativo,
-inclusive correção do pattern:recibo do índice chama c204-stars-audit27a.
-Executar scripts/sync-github-source-snapshot-v46.py --label20261127h após
-conferir não haver execução prévia/recibo. SQLite150MB excluído(reproduzível
-CSV42MBjábackup); preservar bruto/proveniência. Não copiar sessões privadas.
+Backup-v46 ACEITO18057arquivos/367blobs/25632772bytes,commit
+f963098a70f581227fa714033b0b7e5812acfc4e,recibo github-source-local27h.
+Backup-v47 preparado/emexecução:sync-github-source-snapshot-v47.py
+--label20261127i. Conferir evidence/github-source-local-20261127i.json e
+processo antes de duplicar; contém toda nova cena/fixtures/parser/preflight.
+SQLite150MB excluído(reproduzível),CSV científico e bináriofloat32de teste
+incluídos; nenhum.exe/.dll/sessão privada/push. Continuar depois do checkpoint
+até esgotamento efetivo;5% não é parada antecipada.
 Snapshot /mnt/c/Users/Ian/cosmos2-github-snapshot-20261103;Ian,
 113548582+iangama@users.noreply.github.com;hooks ativos. Sem push novo.
 Remoto republicado26/11 em4b404d10bb5519a677c8cf62d97b1fd076a33538.

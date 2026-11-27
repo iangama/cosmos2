@@ -1,0 +1,369 @@
+{
+  "accepted": true,
+  "completed": true,
+  "rows": 100000,
+  "refusals": [
+    "wrong_unit",
+    "wrong_frame",
+    "wrong_source_frame",
+    "wrong_origin",
+    "wrong_scale",
+    "wrong_epoch",
+    "numeric_id_mapping",
+    "transposed_rotation",
+    "invented_propagation",
+    "invalid_id_9007199254740993",
+    "invalid_id_gaia:dr3:01",
+    "invalid_id_gaia:dr3:9223372036854775808",
+    "duplicate",
+    "truncated",
+    "nan",
+    "inf",
+    "extra_field",
+    "missing_id",
+    "bad_header",
+    "numeric_suffix_junk"
+  ],
+  "high_precision": [
+    {
+      "ordinal": 0,
+      "id": "gaia:dr3:5853498713190525696",
+      "relative_error": 2.312179676231942e-16
+    },
+    {
+      "ordinal": 1587,
+      "id": "gaia:dr3:3552000252294347392",
+      "relative_error": 1.8096632715544864e-16
+    },
+    {
+      "ordinal": 3175,
+      "id": "gaia:dr3:5717361100375608960",
+      "relative_error": 1.0900784072655623e-16
+    },
+    {
+      "ordinal": 4762,
+      "id": "gaia:dr3:2035294983392947200",
+      "relative_error": 1.6525000530948943e-16
+    },
+    {
+      "ordinal": 6349,
+      "id": "gaia:dr3:1960631100090155008",
+      "relative_error": 2.2110823592247164e-16
+    },
+    {
+      "ordinal": 7936,
+      "id": "gaia:dr3:2604170651615629696",
+      "relative_error": 2.9524593241143366e-16
+    },
+    {
+      "ordinal": 9524,
+      "id": "gaia:dr3:819441178386727680",
+      "relative_error": 9.366345970420076e-17
+    },
+    {
+      "ordinal": 11111,
+      "id": "gaia:dr3:57406365376348928",
+      "relative_error": 2.4953037148271467e-16
+    },
+    {
+      "ordinal": 12698,
+      "id": "gaia:dr3:3675151911155986304",
+      "relative_error": 3.853658666627214e-16
+    },
+    {
+      "ordinal": 14286,
+      "id": "gaia:dr3:894958454481400320",
+      "relative_error": 2.5210476553801997e-16
+    },
+    {
+      "ordinal": 15873,
+      "id": "gaia:dr3:3755708798795886080",
+      "relative_error": 2.3576119486124537e-16
+    },
+    {
+      "ordinal": 17460,
+      "id": "gaia:dr3:5434958032765345280",
+      "relative_error": 1.3013342055024664e-16
+    },
+    {
+      "ordinal": 19047,
+      "id": "gaia:dr3:2558701997516159744",
+      "relative_error": 1.4657095360499263e-16
+    },
+    {
+      "ordinal": 20635,
+      "id": "gaia:dr3:491707784696611072",
+      "relative_error": 1.0846371543429691e-16
+    },
+    {
+      "ordinal": 22222,
+      "id": "gaia:dr3:1397457048152981632",
+      "relative_error": 1.7529537506400204e-16
+    },
+    {
+      "ordinal": 23809,
+      "id": "gaia:dr3:6513677071027209088",
+      "relative_error": 1.8795775301479604e-16
+    },
+    {
+      "ordinal": 25397,
+      "id": "gaia:dr3:615003994976760320",
+      "relative_error": 2.0652874069343248e-16
+    },
+    {
+      "ordinal": 26984,
+      "id": "gaia:dr3:4204468662915481728",
+      "relative_error": 2.703201845765214e-16
+    },
+    {
+      "ordinal": 28571,
+      "id": "gaia:dr3:1615680320668869248",
+      "relative_error": 1.8028575539356272e-16
+    },
+    {
+      "ordinal": 30158,
+      "id": "gaia:dr3:5442255869398848000",
+      "relative_error": 7.124750279078088e-17
+    },
+    {
+      "ordinal": 31746,
+      "id": "gaia:dr3:6392083248339691264",
+      "relative_error": 9.343933132712858e-17
+    },
+    {
+      "ordinal": 33333,
+      "id": "gaia:dr3:4764427429275671936",
+      "relative_error": 7.145378173037129e-17
+    },
+    {
+      "ordinal": 34920,
+      "id": "gaia:dr3:5249554980489616896",
+      "relative_error": 1.4743414536784385e-16
+    },
+    {
+      "ordinal": 36508,
+      "id": "gaia:dr3:164216120356193664",
+      "relative_error": 3.3954982479418407e-16
+    },
+    {
+      "ordinal": 38095,
+      "id": "gaia:dr3:6166897288378611968",
+      "relative_error": 8.704948783064552e-17
+    },
+    {
+      "ordinal": 39682,
+      "id": "gaia:dr3:5584375306431392128",
+      "relative_error": 9.305157522717452e-17
+    },
+    {
+      "ordinal": 41269,
+      "id": "gaia:dr3:6352498355840134016",
+      "relative_error": 1.2286103975024814e-16
+    },
+    {
+      "ordinal": 42857,
+      "id": "gaia:dr3:981008948890205184",
+      "relative_error": 1.0357705409431432e-16
+    },
+    {
+      "ordinal": 44444,
+      "id": "gaia:dr3:137701260011226240",
+      "relative_error": 2.2447225267920047e-16
+    },
+    {
+      "ordinal": 46031,
+      "id": "gaia:dr3:212927131166374400",
+      "relative_error": 2.241662445517253e-16
+    },
+    {
+      "ordinal": 47619,
+      "id": "gaia:dr3:5920369154895069824",
+      "relative_error": 1.5071760270567112e-16
+    },
+    {
+      "ordinal": 49206,
+      "id": "gaia:dr3:6082399201313881728",
+      "relative_error": 1.5572318979772407e-16
+    },
+    {
+      "ordinal": 50793,
+      "id": "gaia:dr3:694690245502330624",
+      "relative_error": 6.784990988421469e-17
+    },
+    {
+      "ordinal": 52380,
+      "id": "gaia:dr3:6502282140535941632",
+      "relative_error": 2.561220365063439e-16
+    },
+    {
+      "ordinal": 53968,
+      "id": "gaia:dr3:4472506366250521728",
+      "relative_error": 1.7508221712149144e-16
+    },
+    {
+      "ordinal": 55555,
+      "id": "gaia:dr3:1710386067532886272",
+      "relative_error": 1.636061266138798e-16
+    },
+    {
+      "ordinal": 57142,
+      "id": "gaia:dr3:5948144089936873856",
+      "relative_error": 4.4028229239314254e-16
+    },
+    {
+      "ordinal": 58730,
+      "id": "gaia:dr3:4937432182292222464",
+      "relative_error": 1.4220460473332836e-16
+    },
+    {
+      "ordinal": 60317,
+      "id": "gaia:dr3:375488069905212288",
+      "relative_error": 6.583688997581585e-17
+    },
+    {
+      "ordinal": 61904,
+      "id": "gaia:dr3:1019983474998705280",
+      "relative_error": 2.04848524309347e-16
+    },
+    {
+      "ordinal": 63491,
+      "id": "gaia:dr3:1675819895856546304",
+      "relative_error": 1.7364381615131584e-16
+    },
+    {
+      "ordinal": 65079,
+      "id": "gaia:dr3:290391642350429056",
+      "relative_error": 1.2343483773929867e-16
+    },
+    {
+      "ordinal": 66666,
+      "id": "gaia:dr3:6017378962723694464",
+      "relative_error": 3.2445946737610185e-16
+    },
+    {
+      "ordinal": 68253,
+      "id": "gaia:dr3:3164781394050692224",
+      "relative_error": 2.6287474010390817e-16
+    },
+    {
+      "ordinal": 69841,
+      "id": "gaia:dr3:1065430070145874048",
+      "relative_error": 2.157826327038167e-16
+    },
+    {
+      "ordinal": 71428,
+      "id": "gaia:dr3:6538412230063928704",
+      "relative_error": 2.1111043627325568e-16
+    },
+    {
+      "ordinal": 73015,
+      "id": "gaia:dr3:6425166728587911168",
+      "relative_error": 2.2390141005022144e-16
+    },
+    {
+      "ordinal": 74602,
+      "id": "gaia:dr3:5574111674620962688",
+      "relative_error": 5.599041463607296e-17
+    },
+    {
+      "ordinal": 76190,
+      "id": "gaia:dr3:1887901738803368064",
+      "relative_error": 5.610581794075926e-17
+    },
+    {
+      "ordinal": 77777,
+      "id": "gaia:dr3:4167403404353918848",
+      "relative_error": 3.254177699784518e-16
+    },
+    {
+      "ordinal": 79364,
+      "id": "gaia:dr3:2680265613696042752",
+      "relative_error": 4.409522881075458e-16
+    },
+    {
+      "ordinal": 80952,
+      "id": "gaia:dr3:5586206062012994176",
+      "relative_error": 1.8663086073168543e-16
+    },
+    {
+      "ordinal": 82539,
+      "id": "gaia:dr3:3578201163411253760",
+      "relative_error": 2.985709740432539e-16
+    },
+    {
+      "ordinal": 84126,
+      "id": "gaia:dr3:5821518146122229120",
+      "relative_error": 3.236990138686965e-16
+    },
+    {
+      "ordinal": 85713,
+      "id": "gaia:dr3:3824362614071823872",
+      "relative_error": 9.272804674737204e-17
+    },
+    {
+      "ordinal": 87301,
+      "id": "gaia:dr3:3739254744725683584",
+      "relative_error": 4.914223891897153e-16
+    },
+    {
+      "ordinal": 88888,
+      "id": "gaia:dr3:869913435026514688",
+      "relative_error": 1.9927109402326367e-16
+    },
+    {
+      "ordinal": 90475,
+      "id": "gaia:dr3:1493574228645449472",
+      "relative_error": 7.93028150960841e-17
+    },
+    {
+      "ordinal": 92063,
+      "id": "gaia:dr3:2978038930439585792",
+      "relative_error": 1.4528700892127202e-16
+    },
+    {
+      "ordinal": 93650,
+      "id": "gaia:dr3:1055508077216818432",
+      "relative_error": 5.992613731272154e-17
+    },
+    {
+      "ordinal": 95237,
+      "id": "gaia:dr3:4096572968452449920",
+      "relative_error": 2.8600276952443314e-16
+    },
+    {
+      "ordinal": 96824,
+      "id": "gaia:dr3:5338621572726212736",
+      "relative_error": 1.429679479279329e-16
+    },
+    {
+      "ordinal": 98412,
+      "id": "gaia:dr3:1814924536429228288",
+      "relative_error": 4.3970537807694417e-16
+    },
+    {
+      "ordinal": 99999,
+      "id": "gaia:dr3:1086605152268620160",
+      "relative_error": 7.494543512976921e-17
+    }
+  ],
+  "maximum_relative_science_error": 4.914223891897153e-16,
+  "parsec_relative_error": 2.5574265578212436e-17,
+  "orthogonality_error": 4.440892098500626e-16,
+  "determinant": 0.9999999999999997,
+  "axis_fixtures": 6,
+  "csv_bytes": 9797396,
+  "predicted_float32": {
+    "maximum_relative": 5.777161135047196e-08,
+    "maximum_position_error_m": 106874642458.71031,
+    "maximum_error_over_formal_radial_sigma": 0.0005133637225739222,
+    "actual_native_loading_measured": false
+  },
+  "source_sha256": {
+    "scripts/audit-c204-stars-scene-v1.py": "1bff8577324c28d9c529e22ce2adcc7db4f9f629ee9bbe0b6215220ce1909918",
+    "scripts/c204_stars_scene_admission_v1.py": "1eba63467028644de05a21a270a6b2394a6f5898e2a7b67bc2c5af0423242bb8",
+    "output/c204-stars-scene-source-v1/star_scene_geometry.py": "ba5e7273af342531c4137d74144f2395919b0bd0a8dbbb8676656385a3219351",
+    "evidence/c204-stars-scene-export-20261127a.json": "6d06481417a90620928f4fba5c1dc99aafab65999e266202cab5b4771b2e3636",
+    "output/c204-stars-scene-20261127a/scene.json": "b03589152f7ebbd5e6b2acb76243f0839ca14b57f1b79d34e946d77e08367e5c"
+  },
+  "scope": "Only new100k SI point-file geometry/IDs/order/envelope and64independent80dps references admitted;6axis fixtures/20refusals. Float32 error is predicted, actual native parser/renderer/selection/performance/product delivery still pending."
+}
