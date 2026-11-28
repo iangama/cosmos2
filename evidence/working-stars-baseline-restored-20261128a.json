@@ -1,0 +1,11 @@
+{
+  "accepted": false,
+  "completed": false,
+  "scope": "Restore accepted0311 owner selection/default browser after refused Gaia visual trials. Normal Save was preserved before close; new process/load from saved disk, no live-process continuity claim. New Gaia candidates remain isolated.",
+  "closed_processes": {
+    "app": 26304,
+    "server": 15204,
+    "launcher": 34100
+  },
+  "failure": "Traceback (most recent call last):\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\restore-working-stars-baseline-v1.py\", line 30, in main\n    idle=SourceFileLoader('restored_stars_idle',str(ROOT/'scripts/preserve-working-stars-layer-session-v1.py')).load_module();idle.idle()\n                                                                                                                              ^^^^^^^^^^^\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\preserve-working-stars-layer-session-v1.py\", line 33, in idle\n    assert not processes and not connected, 'Live session: preserve through its original Save button before switching.'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Live session: preserve through its original Save button before switching.\n"
+}

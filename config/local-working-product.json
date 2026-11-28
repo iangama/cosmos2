@@ -1,8 +1,7 @@
 {
   "schema": 1,
-  "product": "output/original-flow-hotfix-product0.32.2",
+  "product": "output/original-flow-hotfix-product0.31.1",
   "runtime": ".runtime-is4-stream",
-  "candidate": "0.32.2",
-  "scope": "Gaia scene layer with software browser texture trial; native visual review pending. C2-04 partial; prior browser performance profile does not measure this configuration.",
-  "browserRendering": "software"
+  "candidate": "0.31.1",
+  "scope": "GaiaDR3 data consultation with corrected data-page return; local native correction/150% journey pending. No3D stellar exploration or milestone promotion."
 }

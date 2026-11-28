@@ -1,3 +1,35 @@
+RESTAURAÇÃO CONCLUÍDA — evidence/working-stars-baseline-restored-20261128b.json
+ACEITO.0.31.1/entry-v9 e3cmd originais restaurados, browserdefault;0.32.* isolados.
+Sessão anteriorCPU foi salva/preservada28e e fechada. Abertura nova pelo cmd,
+Load original restaurou fase4corpos IDabe2511b219246869f3f8d493e78a9f5,
+revision3,t16.333333333333332;Atlas100%. Não há continuidade deprocesso.
+Sessãoatual:{"app": 7352, "server": 14200, "launcher": 35456, "started": "2026-11-28T18:12:03Z"}.
+Verificar processos antes deinteragir. PróximoCosmos:resolver defeito visual
+Gaia150% nas candidatas,sem repetir dados/ciência. CPU e CSStranslateZ não
+resolveram; hipótese deOnAcceleratedPaint não confirmada. Não reativartrialCPU.
+Backup-v49 preparado para fechar metadados/restauração,sem push.
+
+ATUALIZAÇÃO FINAL28/11 — DÁ-SE PRIORIDADE AO NOVO PEDIDO DO DONO SOBRE IA LOCAL
+
+Ensaio browserCPU também RECUSADO visualmente:prefixos/rótulos150% continuam
+sumindo. evidence/c204-stars-layer-visual-review-20261128d.json mantém falha;
+native-stars-browser-paint28a passou somente operações/contexto,semaceitevisual.
+Não insistir em DisableAcceleratedRendering nem alegar causa GPU confirmada.
+Restauração da versão aceita0.31.1 em andamento:preservaçãoSave28e ACEITA559
+arquivos. restore-working-stars-baseline-v1 recusou idle por launcher ainda
+encerrando depois deapp/server;nenhuma entrada alterada nessa tentativa.
+V2 espera também launcher e restaura4entradas da preservaçãoidle28a,abre pelo
+cmd e carrega fase4corpos pelo botãoLoad→Atlas100%. Conferir
+working-stars-baseline-restored-20261128b.json eprocesso antes de repetir.
+Candidatas0.32.* permanecem separadas. Próxima tarefaCosmos é corrigir pintura
+nativa150% deforma demonstrada,antes de entregarcamada/instalarseleção.
+Backup-v48 ACEITO20296arquivos/404blobs/39703379bytes,commit
+257e68f467db4f1fcc4640cf4a182935163dacf9,sem push. V49 deve guardar metadados
+finais/restauração e não repetir testescientíficos. Telemetria13:35:40.957Z:
+6%5h/7%semana restantes. Passagem salva antesdo esgotamento;novo pedido do
+usuário agora é orientação sobre IAopensource/pesosabertos no Ryzen5600,
+RX7600/8GB e32GBRAM. Não continuar manipulando tela durante essa resposta.
+
 COSMOS2 —28/11: CAMADA GAIA FUNCIONAL; TESTE DE PINTURA DA INTERFACE
 
 Implementação contínua autorizada, sem subagentes/push. AGENTS.md e Agora/

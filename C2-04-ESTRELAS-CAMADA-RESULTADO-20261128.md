@@ -16,3 +16,10 @@ configuração. Não há aceite visual final da camada nem marco promovido.
 Seleção/âncora/câmera preparadas e verificadas com transporte simulado; fonte
 v2 resolve retorno após reinício apenas com marcador. SemHTTP/UI ou nativo.
 Consultar LEIA-PRIMEIRO.md para processos,recibos e próximo passo exato.
+
+## Desfecho da tentativa de pintura
+
+TexturaCEF porCPU também não resolveu rótulos150%. Revisão28d recusada.
+Versão aceita0.31.1 foi restaurada pelo atalho original, comLoad da fase salva
+4corpos eAtlas100%;recibo baseline-restored28b aceito. Candidatas0.32.* ficam
+isoladas. Nenhuma entrega visual da camada foi promovida.

@@ -1,0 +1,33 @@
+{
+  "accepted": false,
+  "completed": true,
+  "reason": "Software CEF texture trial also loses150% label prefixes/checkbox labels after transitions. No visual delivery. Restore previously accepted0311 default configuration while candidates remain isolated.",
+  "native_receipt_sha256": "3ef846a0315a83547c79d6444b0312e9c7987e4c3f71f12a9391812734aae14a",
+  "visual_reviews": [
+    {
+      "path": "output/native-stars-browser-paint-20261128a/1-5-visible-after-2s.png",
+      "sha256": "bca0d7e172462386196f8cf710b892378c3e51405471327a6c00b13d41c949a1",
+      "review": "Recusado: rótulos ausentes/incompletos em150%."
+    },
+    {
+      "path": "output/native-stars-browser-paint-20261128a/1-5-hidden-after-2s.png",
+      "sha256": "cdb53f8bb306c1c1b07a446cd24cf22529b5bea469e8bdd9e29072f57a777061",
+      "review": "Recusado: rótulos ausentes/incompletos em150%."
+    },
+    {
+      "path": "output/native-stars-browser-paint-20261128a/1-5-hidden-after-5s.png",
+      "sha256": "cdb53f8bb306c1c1b07a446cd24cf22529b5bea469e8bdd9e29072f57a777061",
+      "review": "Recusado: rótulos ausentes/incompletos em150%."
+    },
+    {
+      "path": "output/native-stars-browser-paint-20261128a/1-5-visible-again-after-2s.png",
+      "sha256": "986797d0a73cfc4ea4129ae8f61d4151b4e570801be44e1ff6803ed5499a2291",
+      "review": "Recusado: rótulos ausentes/incompletos em150%."
+    },
+    {
+      "path": "output/native-stars-browser-paint-20261128a/1-5-restored-after-2s.png",
+      "sha256": "b24dc1f1228d1031ceedeed090a7b0f766a9d63c54f56626ce1ebfd6b23e5dee",
+      "review": "Recusado: rótulos ausentes/incompletos em150%."
+    }
+  ]
+}
