@@ -1,0 +1,56 @@
+{
+  "accepted": true,
+  "completed": true,
+  "checks": [
+    {
+      "scale": 1,
+      "state": "idle",
+      "stable_text_mutations_over_1800ms": 0
+    },
+    {
+      "scale": 1,
+      "state": "ready",
+      "stable_text_mutations_over_1800ms": 0
+    },
+    {
+      "scale": 1,
+      "state": "hidden",
+      "stable_text_mutations_over_1800ms": 0
+    },
+    {
+      "scale": 1,
+      "state": "restored",
+      "stable_text_mutations_over_1800ms": 0
+    },
+    {
+      "scale": 1.5,
+      "state": "idle",
+      "stable_text_mutations_over_1800ms": 0
+    },
+    {
+      "scale": 1.5,
+      "state": "ready",
+      "stable_text_mutations_over_1800ms": 0
+    },
+    {
+      "scale": 1.5,
+      "state": "hidden",
+      "stable_text_mutations_over_1800ms": 0
+    },
+    {
+      "scale": 1.5,
+      "state": "restored",
+      "stable_text_mutations_over_1800ms": 0
+    }
+  ],
+  "javascript_errors": [],
+  "native_user_flow_accepted": false,
+  "scope": "Only new panel polling repaint behavior in isolated actual Chromium100/150%, frozen layer states. MutationObserver proves no repeated text reconstruction. Not native paint or lifecycle re-test.",
+  "source_sha256": {
+    "scripts/verify-c204-stars-layer-paint-ui-v1.py": "1a48e60529c23a35e34670e911da73c482b28fff4415261dd00921187100fd89",
+    "output/c204-stars-layer-staging-v3/app/ui/star-layer.js": "439fab9fceec0c1522a8d34b865041c6bcd1ae9e1b79760155130db2cc7a461f",
+    "output/c204-stars-layer-staging-v3/app/ui/index.html": "3ac47a4e06d1745692e8c42e562fe46cbb2336bc7bfbc0846080c0f186aa51aa",
+    "output/c204-stars-layer-staging-v3/app/ui/star-layer.css": "107bef8e8d22db64e15f76355a3063b420910551d80b7ee1f88173c64d038673",
+    "output/c204-stars-layer-staging-v3/preparation.json": "b28c085891a981f175f3c37d927a45e023db0a2a284793cdac3c9113b25e1d93"
+  }
+}

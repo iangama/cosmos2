@@ -1,0 +1,22 @@
+{
+  "completed": true,
+  "accepted": false,
+  "scope": "Read-only source investigation, not proof of root cause. Upstream OnAcceleratedPaint uses dirtyRects[0] as texture extent and rejects partial extents; DisableAcceleratedRendering is a declared configuration option. Temporary translateZ CSS probe did not fix missing prefixes. Software browser texture trial pending native review.",
+  "source_copies": [
+    {
+      "source": ".upstream/openspace/modules/webbrowser/src/webrenderhandler.cpp",
+      "copy": "output/stars-browser-paint-investigation-20261128a/webrenderhandler.cpp",
+      "sha256": "fef6acc3d6f049fd41e75bf28ebdbd92d4f18d9cb2e9f9a16f3fb9ea9c5ebc72"
+    },
+    {
+      "source": ".upstream/openspace/modules/webbrowser/webbrowsermodule.cpp",
+      "copy": "output/stars-browser-paint-investigation-20261128a/webbrowsermodule.cpp",
+      "sha256": "626a3260bd50decb7fc6a9db2eea61516ddb47bd88a318fd4c3a3a167cdb04e1"
+    },
+    {
+      "source": ".upstream/openspace/modules/webbrowser/webbrowsermodule.h",
+      "copy": "output/stars-browser-paint-investigation-20261128a/webbrowsermodule.h",
+      "sha256": "1af0ddbd93e52b23b166a3f523cf0deb0ae917b8a1f60c7d6fc9c3370f10a8ed"
+    }
+  ]
+}

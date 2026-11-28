@@ -1,0 +1,25 @@
+{
+  "accepted": false,
+  "completed": true,
+  "functional_native_accepted": true,
+  "visual_accepted": false,
+  "native_receipt_sha256": "e89ec167965adfdcbe92e5e7103d759e31c5243a857afdcfdf4320e7fb34a34b",
+  "visual_reviews": [
+    {
+      "path": "output/native-working-stars-layer-20261128a/1-entry-before-load.png",
+      "sha256": "e3c5bb7e87513e444cb5592e70c00e4ed6343d848f4ca5d4d5449b2a47e904bb",
+      "review": "Estado funcional registrado; não supera recusa da representação visível."
+    },
+    {
+      "path": "output/native-working-stars-layer-20261128a/1-native-100000-visible.png",
+      "sha256": "12ac469d917dc6f5303870899408ad588c06a732ee5632cd111aa44c28dba4a8",
+      "review": "Recusado: círculos sobrepostos cobrem o céu; tamanho nativo padrão inadequado."
+    },
+    {
+      "path": "output/native-working-stars-layer-20261128a/1-native-gaia-hidden.png",
+      "sha256": "503563168318bf41651df903041cd7a93bb12a0bc897ddde13bbdfb15f89f1ef",
+      "review": "Estado funcional registrado; não supera recusa da representação visível."
+    }
+  ],
+  "reason": "Native default point sizes saturate the sky. Correct display-only angular sizing before delivery; do not promote the functional receipt to visual acceptance."
+}

@@ -1,0 +1,27 @@
+{
+  "accepted": true,
+  "completed": true,
+  "scope": "Idle reversible software-CEF texture trial only; product0322 bytes unchanged. No native visual or performance acceptance; prior map profile belongs to prior browser configuration.",
+  "idle_before": {
+    "utc": "2026-11-28T13:27:43.399312+00:00",
+    "processes": [],
+    "port4700_connected": false
+  },
+  "idle_after": {
+    "utc": "2026-11-28T13:27:46.418593+00:00",
+    "processes": [],
+    "port4700_connected": false
+  },
+  "entry_sha256": {
+    "config/local-working-product.json": "afa0bbe8a4e180eaabd7fbc81cbcf440345904643bfaca49f9f29b62c8705fe1",
+    "Iniciar-Cosmos2.cmd": "bd97e093104075c315553424dabfa174e78ce09818d8c4b95ec1943f6b81e47f",
+    "Abrir-Planetas.cmd": "bd97e093104075c315553424dabfa174e78ce09818d8c4b95ec1943f6b81e47f",
+    "Abrir-Planetas-e-Luas.cmd": "bd97e093104075c315553424dabfa174e78ce09818d8c4b95ec1943f6b81e47f"
+  },
+  "preservation_sha256": "f10f8c91dc6c88ba6fdec9a924c8695baa1d10473f5f5ff5854da7748c3b04ee",
+  "source_sha256": {
+    "scripts/open-working-cosmos2-v13.py": "52e0ff97ffcc708eb83af89fe16d982f8727e3ba1dab9995df1c0f6e62c4c97d",
+    "scripts/launch-working-cosmos2-v13.py": "1501410d0609f08f9a0758afe83674166ea478bd2665d903e3a54a1d3b2f8423",
+    "scripts/select-working-stars-browser-v1.py": "172c402fee69ccd88219ce60ff3646a43d6859c6966e9923083c21cd39f4b1ff"
+  }
+}

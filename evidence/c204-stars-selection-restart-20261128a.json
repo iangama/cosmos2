@@ -1,0 +1,17 @@
+{
+  "accepted": true,
+  "completed": true,
+  "checks": [
+    "all_other_source_bytes_exactly_equal_to_accepted_selection_v1",
+    "marker_only_restart_existing",
+    "marker_only_restart_missing",
+    "marker_only_restart_wrong-label"
+  ],
+  "scope": "Only marker-only return after backend restart and missing/mismatched native marker refusals. Fake native transport; no HTTP/UI or renderer acceptance.",
+  "source_sha256": {
+    "scripts/verify-c204-stars-selection-restart-v1.py": "eee450967129fa59e214291db2d5b9528a11e95eb39aba3ccb76f90a14bd6775",
+    "output/c204-stars-selection-source-v2/star_selection.py": "db1737b101672a44fec689156306928700e5d971600f6f961f09c7be4a6c1204",
+    "scripts/verify-c204-stars-selection-v1.py": "d489dcb74f0a74bb6ca589262da0947d2f36ccbfae3e5fbf5be9b58ecfef0bc4",
+    "evidence/c204-stars-selection-20261128a.json": "a31f05f4537669d82262979727cd7628cf48e18e6e16c0c486ba3efcacb2f807"
+  }
+}

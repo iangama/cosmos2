@@ -1,0 +1,10 @@
+{
+  "accepted": false,
+  "completed": true,
+  "point_size_corrected": true,
+  "reason": "Corrected points are suitable; repeated150% native text repaint can lose label portions even after2s. Native paint probe retained. UI deduplication candidate prepared; no visual delivery yet.",
+  "source_sha256": {
+    "evidence/native-working-stars-layer-size-20261128a.json": "761c1d2f4fade68c2bb3f4a61e49c62a10669dd423b857e711dc33d122353498",
+    "evidence/native-stars-layer-paint-20261128a.json": "e0b805be17511879da1e4f48690139da8f941fca37d2db335c62da3bb3d2e46a"
+  }
+}

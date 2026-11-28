@@ -1,0 +1,9 @@
+{
+  "accepted": false,
+  "completed": false,
+  "scope": "First isolated HTTP/Chromium attempt; no native or owner journey acceptance.",
+  "failure": "Playwright cleanup called after its event loop closed, masking the original browser assertion/timeout. No acceptance claimed. Isolated server shut down through its own API afterwards.",
+  "original_failure_recoverable": false,
+  "script_sha256": "f3261a0069a20bc6100f7946a7c8c50a2dc37c0485ccdce79747ac71d546ac5d",
+  "server_log_sha256": "e593814bb69cc91cc5a724210ae440213c88d4190f3b2ece658aec0bc086259f"
+}

@@ -1,0 +1,9 @@
+{
+  "accepted": false,
+  "completed": true,
+  "reason": "UI deduplication prevents repeated DOM text reconstruction but native150% still loses label prefixes after transitions. This is a remaining visual defect, not an accepted delivered layer. Temporary compositor CSS probe next; selection backend remains isolated.",
+  "source_sha256": {
+    "evidence/native-stars-layer-paint-20261128c.json": "c742f938afb0d971bbf7be8b1edf2226030a1924ecaf4b6812088121c6eb2c67",
+    "evidence/c204-stars-layer-paint-ui-20261128a.json": "edb5dbb2a01ea3f9dee19807c2944ba9317d18b2f7e62d1c0189349986191205"
+  }
+}

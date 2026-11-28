@@ -1,99 +1,113 @@
-COSMOS2 —27/11: CONSULTA GAIA100MIL ENTREGUE LOCALMENTE; C2-04 CENA É O PRÓXIMO
+COSMOS2 —28/11: CAMADA GAIA FUNCIONAL; TESTE DE PINTURA DA INTERFACE
 
-Implementação contínua autorizada. Sem subagentes/push. Preservar Cosmos e
-Revenant. AGENTS.md e Agora/aceite21/11 de CAMADAS-QUATRO-FORCAS.md governam.
-Não repetir verificação completa a cada retomada. Dono perguntou e reiterou
-27/11:usar aceites existentes para bytes inalterados, testar só mudanças e
-percursos afetados. Hash de integridade não é repetição de testes científicos.
-Integração geral fica para C2-16/17. V1=7/21; nenhum marco promovido aqui.
+Implementação contínua autorizada, sem subagentes/push. AGENTS.md e Agora/
+aceite21/11 de CAMADAS-QUATRO-FORCAS.md governam. Não repetir ciência ou
+jornadas inalteradas; verificar só mudanças e percursos afetados. V1=7/21,
+C2-04 parcial, integração finalC2-16/17 adiada. Cosmos/Revenant preservados.
 
-Produto/sessão atual
-Selecionado0.31.1:output/original-flow-hotfix-product0.31.1;3.cmd usam
-open-working-cosmos2-v9.py/launch-v9, runtime.is4-stream. Sessão app31684/server7856/launcher23532.
-Confirmar processos. Após curadoria:Atlas100%,4corpos pausados, fase
-abe2511b219246869f3f8d493e78a9f5,t16.333333333333332,revision3. Câmera/época/
-fase iguais durante a jornada. Antes de qualquer troca, Salvar pelo botão
-original e preservar mutáveis; não alegar continuidade de processo fechado.
-0.30.1 e0.31.0 intactos. stars-session-preservation27a ACEITO553arquivos idle;
-27b ACEITO554arquivos/Salvar real0.31.0; fechamento app0/server0 e cópia146
-mutáveis na troca-stars27c. Rollback0311 sóidle. Config/atalhos preservados.
+Estado atual e próximo passo EXATO
+Produto0.32.2 selecionado:output/original-flow-hotfix-product0.32.2.3cmd usam
+open/launch-v13; choice.browserRendering=software. Mesmo app/data de0.32.2;
+launcher acrescenta ModuleConfigurations.WebBrowser.DisableAcceleratedRendering
+=true após copiar cfg. É tentativa de corrigir rótulos nativos incompletos.
+Sessão nova:{"app": 26304, "server": 15204, "launcher": 34100, "started": "2026-11-28T13:28:21Z", "browserRendering": "software"}. Confirmar processos.
+Não alegar continuidade dos processos fechados. Salvar original e preservar
+antes de qualquer troca. Sessão retornará ao Atlas100%,Gaia removida/céu
+original ao terminar o probe, se aceito. Fase salvaIDabe2511b219246869f3f8d493e78a9f5,
+revision3,4corpos,t16.333333333333332; comparar recibos.
 
-C2-04 — consulta entregue, não marco completo
-Ler C2-04-ESTRELAS-RESULTADO-20261127.md e contrato-CONSULTA-20261127.md.
-Entrega evidence/c204-stars-delivery-20261127a.json ACEITA, revisão visual9
-capturas nativas1440x900. Caminho original.cmd→Dados e fontes→GaiaDR3;
-busca/páginas/ficha/IDs/nulos/unidades/época/rolagem/erro/recuperação/retorno
-100/150%.8grupos nativos novos+5grupos100% herdados sócom bytesGaiaidênticos.
-Native27a continua recusado no todo:retornoData falhou porque coverage.states
-do pacote science:decays é TEXTO,semN/Z/A e renderer chamava c.N.join.
-Fix UI-only em0.31.1:content-package-coverage.js;content-ui27a ACEITO14schemas
-reais/retorno100/150%. native27b ACEITO corrige retorno100% e concluiGaia150%,
-sem repetir bateriaGaia100%jáconcluída.146Python científicos+3novos Gaia iguais.
-Entries27a/27b ACEITOS3atalhos/uma sessão. Erroentry-v7(string por variável de
-loop)na troca27a preservado,repair27b aceito;v8/9corrigidos.
+Agora:verify-native-stars-browser-paint-v1.py está executando; comando foi
+iniciado uma vez. Ver evidence/native-stars-browser-paint-20261128a.json,
+capturas emoutput/native-stars-browser-paint-20261128a e processo antes de
+repetir. Se funcional aceito,REVISAR capturas100/150% de visível/oculto/
+visível novamente/restaurado. Só aceitar visual se textos e controles inteiros
+persistirem. Não converter receipt.accepted funcional em aceite visual.
+CPU de texturaCEF não é mudança no renderer3D científico, mas perfilC2-14
+anterior não mede esta configuração de browser; não herdar desempenho.
 
-Dados congelados — não baixar/reconstruir/re-auditar sem motivo novo
-Aquisição27e terminou100mil/33campos:107páginas/13faixas,100lotes completos,
-50314764bytes de respostas; CSV42029126bytes SHA256
-9aa6cc0158c43841cd4f98b734c07e2678897cea2264c8ceb579b698675b4ab7.
-SQLite150269952bytes; CSV+índice192299078bytes<256MiB. Índice aceito
-output/c204-stars-index-20261127a/{index.json,catalogue.sqlite3}.
-Recibos acquisition-audit27e e c204-stars-audit27a ACEITOS:100mil linhas
-reconciliadas/64comparações80dps, máximo relativo5.002369871572852e-16.
-Browser27a ACEITO11grupos/9recusas/8threads64leituras. HTTP27a ACEITO
-novos endpoints/48leituras/14recusas/recuperação/reinício. UIisolada27a ACEITA.
-IDs SEMPREtexto64bits; ICRS,J2016.0TCB; paralaxe inversa/sigma formal radial.
-Sem zero-point/prior/sistemáticas/covariância3D/cinemática inventada; nulos
-permanecem nulos. CréditoESA/Gaia/DPAC/ARI. Não é censo completo.
-Aquisições27a/b/c/d recusadas preservadas; UWS27b ABORTED, não retomar.
-27e recuperou prefixo íntegro27d e faixas0.25mas abaixo15mas. Fontes seladas
-(adapter/receitas/builders/auditores/contratos) não devem ser editadas.
+Camada — realizado e recusas preservadas
+0.31.1 intacta;27/11 já estava fechado. Preservação idle28a ACEITA556arquivos.
+0.32.0:camada explícita,assetCSV admitidos,NumberOfDataPoints100000 nativo;
+native-working-stars-layer28a funcional ACEITO10grupos100/150%:descoberta por
+atalho→Dados e fontes→Gaia→Atlas,erroCSV/recuperação,visibilidade,colapso,
+volta à ficha/restauração exata de CatalogStars/MilkyWaySky. MilkyWayVolume
+independente;câmera/época/fase/favoritos intactos. Revisão visual28a RECUSOU
+pontos padrão enormes cobrindo céu. Não entregar0.32.0 como visual aceito.
+0.32.1:apenasstar_layer.py configura Sizing.EnableMaxSizeControl=true,
+MaxSize0.06grau,ScaleExponent18 antesEnabled=true;asset/CSV/ciência/UI iguais.
+Sizing nativo confirmou0.05999999865889549,18,100mil. Pontos corrigidos,
+mas alguns textos150%perdem prefixos depois de transições. Revisão28b recusada.
+0.32.2:apenasstar-layer.js evita reconstruir textos/estado iguais a cada400ms;
+headless-paint-ui28a ACEITO8estados100/150%,zero mutaçõestextuais estáveis.
+Native-paint28c funcional aceito,mas revisão28c RECUSOU prefixos ainda ausentes.
+TranslateZ CSS injetado sópara diagnóstico NÃO resolveu e não é entrega;
+probe CSS28a guardado. Nenhuma alteraçãoCSS ficou nos arquivos do produto.
+Native-paint28b recusado antes de entrada por assumir física não nula num
+processo recém aberto;v3 corrige carregar pelo botão original.
 
-Próximo passo EXATO — integração da camadaGaia, fora da tela
-Ler C2-04-ESTRELAS-CENA-CONTRATO-20261127.md e CENA-PREPARACAO-20261127.md.
-scene-export27a concluído,scene-audit27a ACEITO100mil posiçõesSI/IDs/ordem,
-64referências80dps/6eixos/20recusas; máximo relativo4.914223891897153e-16.
-output/c204-stars-scene-20261127a/{stars.csv,scene.json,gaia-fixed.asset}.
-CSV9797396bytes. Asset proposto Enabled=false,NÃO carregado.
-Cpp-parser27a ACEITO300milfloat32 bitiguais/100milnomes exatos; standalone
-MSVCfrom_chars, não Ghoul/renderer/GPU. Quantização máxima~0.714AU e relativo
-5.777161135047196e-8. Seleção mantémdouble; resolver origem local/âncora antes
-de permitir aproximações estelares. Ponto não é esfera física/raio inventado.
-Preflight somente leitura27c ACEITO:Root0; CatalogStars/MilkyWaySky existem,
-Enabled=true; novaGaiaausente,câmera/época/fase intactos. Fontes reais
-user/data/assets/cosmos2/galaxy.asset.27a/b recusados(nomeupstream/caminhocópia)
-preservados. Não repetir descoberta/auditorias admitidas sem mudança.
-Preparar candidata separada com controle de camadaGaia,carregamento/erro/
-recuperação e restauração dos dois Enabled originais. Provar carga nativa
-NumberOfDataPoints100000 e depois seleção/posição/retorno pelo caminho comum.
-Não usar Lua direto no produto atual como entrega. Não alterar0.31.1 enquanto
-prepara. Guardar sessão pelo botãoSalvar antes de eventual troca. Integração
-finalC2-16/17 adiada; ainda faltam outras partes do percurso multiescalaC2-04.
+Motor:fontes upstream de WebRenderHandler eWebBrowserModule copiadas em
+output/stars-browser-paint-investigation-20261128a. OnAcceleratedPaint assume
+extensão dirtyRects[0] e descarta retângulos parciais. Isso é hipótese de causa,
+não prova. DisableAcceleratedRendering é configuração declarada. Teste atual
+usa caminhoCPU da textura do browser,com launcher/cfg próprios,sem novo.exe.
 
-C2-14 — perfil dos dois mapas fechado, não repetir
-Revisão c214-maps-profile-review27f ACEITA captura27d conforme contrato prévio
-1440x900/100%,36sondas/2250nós,200amostras/6486polls pareados. Mediana13.33ms,
-p95≤14.54ms,p99≤15.24ms,zero>100ms,RAM1.081GiB/GPUdedicada2.841GiB amostrados.
-Ler resultado-20261127.md sóse necessário. Auditororiginal27d recusado por
-1080p indevido,27e recusou foreground; demais recusas preservadas. Sem novo
-aceite1080p/150%,todosmapas/solver ou integração. Funcional/visual26/11 aceito,
-reconciliação científica26a aceita. C2-14/IS6/K5A seguem parciais.
+Preservações/trocas
+Salvar e snapshots vivos28b/c/d ACEITOS556/557/558arquivos,respectivamente;
+AltF4 normal nas trocas. Switches camada28a/b/c ACEITOS146/148/149mutáveis.
+Entries camada28a/b/c ACEITOS3atalhos/uma sessão. Preservação28d cobre
+0.32.2 e entry-v12 anteriores à tentativaCPU. Switch-browser28a ACEITO;
+entry-browser28a ACEITO3atalhos. Restorecfg default apenas idle:repor config
+local e3cmd a partir de stars-layer-session-preservation28d (entry-v12),ou
+0.31.1 via stars-layer-session-preservation28a/rollback0320.py apósSalvar e
+fechar. Preservar todos os bytes mutáveis antes.0.30.1/0.31.0/0.31.1 intactos.
+
+Seleção — preparada fora da tela, NÃO instalada
+Contrato C2-04-ESTRELAS-SELECAO-CONTRATO-20261128.md. Backend isolado
+output/c204-stars-selection-staging-v1/app/star_selection.py;150módulos antigos
+iguais e cópia exata da geometria admitida27a. Selection28a ACEITO6grupos/
+13recusas com transporte FAKE:3payloads reais,ID textual,âncorafloat64,
+1/0.1/0.01pc locais,retorno da câmera/relógio/follow,erro/reinício/concorrência.
+Não é teste de parser/renderer/GPU/controle comum,seleção nativa ou interface.
+Revisão detectou caso de reinício sócom marcador e semvista:original_return
+não recarregava selected. Corrigido em
+output/c204-stars-selection-source-v2/star_selection.py (fontev1 selada igual).
+Selection-restart28a ACEITO4grupos:demaisbytesiguais e3casos(marcador presente,
+ausente ou rótulo divergente). V2 é o próximo fonte para integração.
+Após resolver pintura:preparar serviçoHTTP/UI separados a partir de0.32.2+
+selection-v2,guardas mútuas com camada/instrumentos,entrada pela ficha,botão
+Pausar e ver posição e retorno. Nenhum HTTP/UI de seleção foi criado ainda.
+Depoisprovar worldPosition/ID/marcador nativos e journey100/150% pelo atalho.
+
+Dados congelados — não reconstruir/reauditar
+100mil fontes/33campos,ICRSJ2016.0TCB,índiceadmitido27a,ID sempretexto.
+CSV SHA2569aa6cc0158c43841cd4f98b734c07e2678897cea2264c8ceb579b698675b4ab7.
+output/c204-stars-index-20261127a:SQLite150269952bytes,CSV+índice<256MiB.
+Consulta0.31.1 entregue:receipt c204-stars-delivery27a; não repetir bateria.
+Cena27a:100mil posiçõesSI/SSB/GALACTIC/17dígitos,CSV9797396bytes,
+scene-audit27a ACEITO64referências80dps/6eixos/20recusas. Parserstandalone
+27a ACEITO300milfloat32 bitiguais+100milnomes,semalegarGPU. Máximoquantização
+~0.714AU;seleção/câmera precisamâncorafloat64. Asset/CSV/manifesto originais
+intactos. Fontes/receitas/auditores/contratos científicos selados não editar.
+Sem cinemática,zero-point,prior,sistemáticas,covariância3D ou massa/raio
+inventados. Pontos/tamanho/cor de exibição. CréditoESA/Gaia/DPAC/ARI.
+Ainda faltam seleção nativa,precisão/viagem,LOD,hierarquia,perfil da camada,
+30luas/50menores,galáxias e outros percursosC2-04. Semmarco novo.
+
+C2-14 preservado
+Perfil dos2mapas aceito27f sob configuraçãoANTERIOR:1440x900/100%,36sondas,
+2250nós,200amostras/6486polls pareados,p95≤14.54ms,p99≤15.24ms,zero>100ms,
+RAM1.081GiB/GPUdedicada2.841GiB amostrados. Não repetir nem atribuir esse
+perfil ao browserCPU novo semmedição. C2-14/IS6/K5A parciais.
 
 Cota/backup
-Telemetria real2026-11-27T23:44:48.024Z:5%5h/22%semana restantes; conferir nova.
-Filtrar limit_id=codex com primary/secondary; premium/null não informa janelas.
-≤8%é checkpoint, não parada; continuar até esgotamento efetivo/conclusão/
-bloqueio. Não inferir por contexto/tempo, nunca contornar limite esgotado.
-Backup-v45 ACEITO16550arquivos/436blobs/106848002bytes,commit
-926e27210bfa5ba2987cf520fab701f290c6e4be,recibo github-source-local27g.
-Backup-v46 ACEITO18057arquivos/367blobs/25632772bytes,commit
-f963098a70f581227fa714033b0b7e5812acfc4e,recibo github-source-local27h.
-Backup-v47 preparado/emexecução:sync-github-source-snapshot-v47.py
---label20261127i. Conferir evidence/github-source-local-20261127i.json e
-processo antes de duplicar; contém toda nova cena/fixtures/parser/preflight.
-SQLite150MB excluído(reproduzível),CSV científico e bináriofloat32de teste
-incluídos; nenhum.exe/.dll/sessão privada/push. Continuar depois do checkpoint
-até esgotamento efetivo;5% não é parada antecipada.
-Snapshot /mnt/c/Users/Ian/cosmos2-github-snapshot-20261103;Ian,
-113548582+iangama@users.noreply.github.com;hooks ativos. Sem push novo.
-Remoto republicado26/11 em4b404d10bb5519a677c8cf62d97b1fd076a33538.
+Telemetria real13:34:29.191Z:9%5h/7%semana restantes;conferir atual.≤8%é
+checkpoint de passagem, não parada. Continuar até esgotamento efetivo,
+conclusão/bloqueio real/pedido. Nunca inferir por contexto/tokens/tempo.
+Backup-v47 ACEITO18103arquivos/48blobs/17789467bytes,commit
+87520b157e7e1cc369fd2ea85195017dddf73ae4,sem push.
+Backup-v48 preparado:scripts/sync-github-source-snapshot-v48.py --label20261128a.
+Conferir recibo/processo antes de iniciar/duplicar. Padrões explícitos incluem
+novos fontes/contratos/produtos/recibos/capturas e excluem mutáveis privados,
+runtime/binários/SQLite. Acrescentar artefatos finais se saírem depois.
+Checkoutbackup:/mnt/c/Users/Ian/cosmos2-github-snapshot-20261103,Ian,
+113548582+iangama@users.noreply.github.com,hooks ativos.Sem push novo.
