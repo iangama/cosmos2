@@ -1,0 +1,87 @@
+{
+  "format": "c204.gaia-scene-positions/0.1.0",
+  "rows": 100000,
+  "frame": "GALACTIC",
+  "origin": "Solar System Barycenter",
+  "epoch": {
+    "julian_year": 2016.0,
+    "scale": "TCB"
+  },
+  "unit": "m",
+  "source_frame": "ICRS",
+  "rotation": [
+    [
+      -0.054875539395742516,
+      -0.8734371047275961,
+      -0.4838349917700252
+    ],
+    [
+      0.49410945362774383,
+      -0.44482959429757496,
+      0.7469822486998919
+    ],
+    [
+      -0.8676661356833737,
+      -0.19807638961301985,
+      0.4559837945214199
+    ]
+  ],
+  "rotation_definition": "SPICE built-in J2000→GALACTIC; existing Atlas display convention",
+  "parsec_m": 3.085677581491367e+16,
+  "parsec_definition": "648000*149597870700/pi m",
+  "file": "stars.csv",
+  "file_sha256": "ae2720cdf28e30d7ea5b8ad92d91fe9e15c4a6eb88211f17725505154a676d05",
+  "asset": "gaia-fixed.asset",
+  "asset_sha256": "b23d6a1fb7b9260dfcbd0b266e5bd04bb72f28de8057b639799434f80b5f901d",
+  "columns": [
+    "x",
+    "y",
+    "z",
+    "id"
+  ],
+  "id_column": "id",
+  "native_name_mapping": "Name=id; original string preserved",
+  "ordered_ids_sha256": "a024c7f403263135e6c20dbd88b588fe40d610994871e2d522f1d31d7ec855cf",
+  "source_manifest_sha256": "cc50eb675b232603d5808c303ba8e1356a7887eaabf588e079a2f38d089e7633",
+  "source_database_sha256": "982355edcb8c59c74a67f9194955cb17e3c43935371915f81d26288b68f35aaf",
+  "native_contract_sources": {
+    "src/data/csvloader.cpp": {
+      "copy": "output/c204-stars-scene-20261127a/native-contract-sources/csvloader.cpp",
+      "sha256": "23bae643ce39ac642c4d6fcdaff7aedce9b58b4b9b3fede2ce0036409709d4bb"
+    },
+    "src/data/datamapping.cpp": {
+      "copy": "output/c204-stars-scene-20261127a/native-contract-sources/datamapping.cpp",
+      "sha256": "7574351bc5e26aafa9ab0d28ce347a6de4de938be1256a22b9ddf20ec70a548d"
+    },
+    "include/openspace/util/distanceconstants.h": {
+      "copy": "output/c204-stars-scene-20261127a/native-contract-sources/distanceconstants.h",
+      "sha256": "b9bd68b7038232314219313dbfb2bacedf42fdd1576970f822c21c0979618a72"
+    },
+    "modules/base/rendering/pointcloud/renderablepointcloud.cpp": {
+      "copy": "output/c204-stars-scene-20261127a/native-contract-sources/renderablepointcloud.cpp",
+      "sha256": "8d2f69ac5243bc866b41d9a4bf26ed9b03675eda8ff7d129aa5ac496bfbb3175"
+    },
+    "modules/base/rendering/pointcloud/renderablepointcloud.h": {
+      "copy": "output/c204-stars-scene-20261127a/native-contract-sources/renderablepointcloud.h",
+      "sha256": "2d444792892fa3c72cedaaf475d8896e7b252ccd28bb0ae7188f51565822fd09"
+    }
+  },
+  "predicted_float32": {
+    "maximum_relative": 5.777161135047196e-08,
+    "maximum_position_error_m": 106874642458.71031,
+    "maximum_error_over_formal_radial_sigma": 0.0005133637225739222,
+    "actual_native_loading_measured": false
+  },
+  "position_method": "inverse_parallax_at_catalogue_epoch",
+  "kinematic_propagation": false,
+  "display": "Fixed illustrative point markers; size/color are display choices, not measured radius/luminosity",
+  "source_sha256": {
+    "scripts/build-c204-stars-scene-v1.py": "71f9171da22d289aa77027b314b5675f21c48e42f3139817b9639c46ebd5cab3",
+    "output/c204-stars-scene-source-v1/star_scene_geometry.py": "ba5e7273af342531c4137d74144f2395919b0bd0a8dbbb8676656385a3219351",
+    "output/c204-stars-index-20261127a/index.json": "cc50eb675b232603d5808c303ba8e1356a7887eaabf588e079a2f38d089e7633",
+    "evidence/c204-stars-audit-20261127a.json": "ced5efd3e5e11297e36c492fc1bf35b23e38958cccd8033cf0402caeef103afb",
+    "C2-04-ESTRELAS-CENA-CONTRATO-20261127.md": "8eafc4476dcde5e1463955e527054a0b4df04839efaf18e1d88362a90a85c7e0"
+  },
+  "spice_version": "CSPICE_N0067",
+  "spiceypy_version": "8.2.0"
+}

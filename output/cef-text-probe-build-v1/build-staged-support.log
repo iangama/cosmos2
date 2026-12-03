@@ -1,0 +1,5 @@
+Versão do MSBuild 17.14.60+43b635718 para .NET Framework
+
+  libcef_dll_wrapper.vcxproj -> C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\libcef_dll_wrapper\Release\libcef_dll_wrapper.lib
+  cefclient.vcxproj -> C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\Release\cefclient.exe
+  Adding manifest...												

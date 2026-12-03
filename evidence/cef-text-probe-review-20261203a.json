@@ -1,0 +1,12 @@
+{
+  "accepted": true,
+  "completed": true,
+  "visual_delivery_accepted": false,
+  "reviewed_sha256": {
+    "output/cef-text-probe-20261203d/original-visible-again-native-before.png": "94784aa966970d66ab03e226f8108b0fbd67978b23c9505a41ed77d1d24cc83d",
+    "output/cef-text-probe-20261203d/original-restored-native-before.png": "667e557502870e93bf0f07eae9141b4b1ec242081c695f0cde2144aafcc26c49",
+    "output/cef-text-probe-20261203d/original-restored.png": "25a976b985630726f41d98e8fc94852ce7032d53b645f4c22aee58a83a3dc034"
+  },
+  "finding": "The official standalone CEF127 sample reproduces missing summary and shared status prefix in the restored Windows-before frame; CEF capture then repaints intact. Reproduced with frozen original0322 HTML/CSS and scripted state changes without OpenSpace, scientific backend, GPU renderer integration or private cache. This is a successful reduction, not a product fix.",
+  "next_step": "Test removing inherited body CSS zoom in this isolated document via transform scale, with native-before/CEF/native-after. Keep0311 restored."
+}

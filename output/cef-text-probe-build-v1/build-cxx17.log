@@ -1,0 +1,395 @@
+Versão do MSBuild 17.14.60+43b635718 para .NET Framework
+
+  1>Checking Build System
+  shutdown_checker.cc
+  transfer_util.cc
+  cef_atomic_flag.cc
+  cef_callback_helpers.cc
+  cef_callback_internal.cc
+  cef_lock.cc
+  cef_lock_impl.cc
+  cef_logging.cc
+  cef_ref_counted.cc
+  cef_thread_checker_impl.cc
+  cef_weak_ptr.cc
+  accessibility_handler_cpptoc.cc
+  app_cpptoc.cc
+  audio_handler_cpptoc.cc
+  base_ref_counted_cpptoc.cc
+  base_scoped_cpptoc.cc
+  browser_process_handler_cpptoc.cc
+  client_cpptoc.cc
+  command_handler_cpptoc.cc
+  completion_callback_cpptoc.cc
+  context_menu_handler_cpptoc.cc
+  cookie_access_filter_cpptoc.cc
+  cookie_visitor_cpptoc.cc
+  delete_cookies_callback_cpptoc.cc
+  dev_tools_message_observer_cpptoc.cc
+  dialog_handler_cpptoc.cc
+  display_handler_cpptoc.cc
+  domvisitor_cpptoc.cc
+  download_handler_cpptoc.cc
+  download_image_callback_cpptoc.cc
+  drag_handler_cpptoc.cc
+  end_tracing_callback_cpptoc.cc
+  extension_handler_cpptoc.cc
+  find_handler_cpptoc.cc
+  focus_handler_cpptoc.cc
+  frame_handler_cpptoc.cc
+  jsdialog_handler_cpptoc.cc
+  keyboard_handler_cpptoc.cc
+  life_span_handler_cpptoc.cc
+  load_handler_cpptoc.cc
+  media_observer_cpptoc.cc
+  media_route_create_callback_cpptoc.cc
+  media_sink_device_info_callback_cpptoc.cc
+  menu_model_delegate_cpptoc.cc
+  navigation_entry_visitor_cpptoc.cc
+  pdf_print_callback_cpptoc.cc
+  permission_handler_cpptoc.cc
+  print_handler_cpptoc.cc
+  read_handler_cpptoc.cc
+  render_handler_cpptoc.cc
+  render_process_handler_cpptoc.cc
+  request_context_handler_cpptoc.cc
+  request_handler_cpptoc.cc
+  resolve_callback_cpptoc.cc
+  resource_bundle_handler_cpptoc.cc
+  resource_handler_cpptoc.cc
+  resource_request_handler_cpptoc.cc
+  response_filter_cpptoc.cc
+  run_file_dialog_callback_cpptoc.cc
+  scheme_handler_factory_cpptoc.cc
+  server_handler_cpptoc.cc
+  set_cookie_callback_cpptoc.cc
+  string_visitor_cpptoc.cc
+  task_cpptoc.cc
+  urlrequest_client_cpptoc.cc
+  v8accessor_cpptoc.cc
+  v8array_buffer_release_callback_cpptoc.cc
+  v8handler_cpptoc.cc
+  v8interceptor_cpptoc.cc
+  write_handler_cpptoc.cc
+  test_server_handler_cpptoc.cc
+  translator_test_ref_ptr_client_child_cpptoc.cc
+  translator_test_ref_ptr_client_cpptoc.cc
+  translator_test_scoped_client_child_cpptoc.cc
+  translator_test_scoped_client_cpptoc.cc
+  browser_view_delegate_cpptoc.cc
+  button_delegate_cpptoc.cc
+  menu_button_delegate_cpptoc.cc
+  panel_delegate_cpptoc.cc
+  textfield_delegate_cpptoc.cc
+  view_delegate_cpptoc.cc
+  window_delegate_cpptoc.cc
+  auth_callback_ctocpp.cc
+  before_download_callback_ctocpp.cc
+  binary_value_ctocpp.cc
+  browser_ctocpp.cc
+  browser_host_ctocpp.cc
+  callback_ctocpp.cc
+  command_line_ctocpp.cc
+  context_menu_params_ctocpp.cc
+  cookie_manager_ctocpp.cc
+  dictionary_value_ctocpp.cc
+  domdocument_ctocpp.cc
+  domnode_ctocpp.cc
+  download_item_callback_ctocpp.cc
+  download_item_ctocpp.cc
+  drag_data_ctocpp.cc
+  extension_ctocpp.cc
+  file_dialog_callback_ctocpp.cc
+  frame_ctocpp.cc
+  get_extension_resource_callback_ctocpp.cc
+  image_ctocpp.cc
+  jsdialog_callback_ctocpp.cc
+  list_value_ctocpp.cc
+  media_access_callback_ctocpp.cc
+  media_route_ctocpp.cc
+  media_router_ctocpp.cc
+  media_sink_ctocpp.cc
+  media_source_ctocpp.cc
+  menu_model_ctocpp.cc
+  navigation_entry_ctocpp.cc
+  permission_prompt_callback_ctocpp.cc
+  post_data_ctocpp.cc
+  post_data_element_ctocpp.cc
+  preference_manager_ctocpp.cc
+  preference_registrar_ctocpp.cc
+  print_dialog_callback_ctocpp.cc
+  print_job_callback_ctocpp.cc
+  print_settings_ctocpp.cc
+  process_message_ctocpp.cc
+  registration_ctocpp.cc
+  request_context_ctocpp.cc
+  request_ctocpp.cc
+  resource_bundle_ctocpp.cc
+  resource_read_callback_ctocpp.cc
+  resource_skip_callback_ctocpp.cc
+  response_ctocpp.cc
+  run_context_menu_callback_ctocpp.cc
+  run_quick_menu_callback_ctocpp.cc
+  scheme_registrar_ctocpp.cc
+  select_client_certificate_callback_ctocpp.cc
+  server_ctocpp.cc
+  shared_memory_region_ctocpp.cc
+  shared_process_message_builder_ctocpp.cc
+  sslinfo_ctocpp.cc
+  sslstatus_ctocpp.cc
+  stream_reader_ctocpp.cc
+  stream_writer_ctocpp.cc
+  task_runner_ctocpp.cc
+  thread_ctocpp.cc
+  unresponsive_process_callback_ctocpp.cc
+  urlrequest_ctocpp.cc
+  v8context_ctocpp.cc
+  v8exception_ctocpp.cc
+  v8stack_frame_ctocpp.cc
+  v8stack_trace_ctocpp.cc
+  v8value_ctocpp.cc
+  value_ctocpp.cc
+  waitable_event_ctocpp.cc
+  x509cert_principal_ctocpp.cc
+  x509certificate_ctocpp.cc
+  xml_reader_ctocpp.cc
+  zip_reader_ctocpp.cc
+  test_server_connection_ctocpp.cc
+  test_server_ctocpp.cc
+  translator_test_ctocpp.cc
+  translator_test_ref_ptr_library_child_child_ctocpp.cc
+  translator_test_ref_ptr_library_child_ctocpp.cc
+  translator_test_ref_ptr_library_ctocpp.cc
+  translator_test_scoped_library_child_child_ctocpp.cc
+  translator_test_scoped_library_child_ctocpp.cc
+  translator_test_scoped_library_ctocpp.cc
+  box_layout_ctocpp.cc
+  browser_view_ctocpp.cc
+  button_ctocpp.cc
+  display_ctocpp.cc
+  fill_layout_ctocpp.cc
+  label_button_ctocpp.cc
+  layout_ctocpp.cc
+  menu_button_ctocpp.cc
+  menu_button_pressed_lock_ctocpp.cc
+  overlay_controller_ctocpp.cc
+  panel_ctocpp.cc
+  scroll_view_ctocpp.cc
+  textfield_ctocpp.cc
+  view_ctocpp.cc
+  window_ctocpp.cc
+  cef_byte_read_handler.cc
+  cef_closure_task.cc
+  cef_message_router.cc
+  cef_message_router_utils.cc
+  cef_resource_manager.cc
+  cef_scoped_temp_dir.cc
+  cef_stream_resource_handler.cc
+  cef_xml_object.cc
+  cef_zip_archive.cc
+  libcef_dll_wrapper.cc
+  libcef_dll_wrapper2.cc
+  libcef_dll_wrapper.vcxproj -> C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\libcef_dll_wrapper\Release\libcef_dll_wrapper.lib
+  Building Custom Rule C:/Users/Ian/cosmos2/build/openspace/modules/webbrowser/ext/cef/cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64/tests/cefclient/CMakeLists.txt
+  base_client_handler.cc
+  binary_transfer_test.cc
+  binding_test.cc
+  browser_window.cc
+  bytes_write_handler.cc
+  client_app_delegates_browser.cc
+  client_browser.cc
+  client_handler.cc
+  client_handler_osr.cc
+  client_handler_std.cc
+  client_prefs.cc
+  default_client_handler.cc
+  dialog_test.cc
+  hang_test.cc
+  image_cache.cc
+  main_context.cc
+  main_context_impl.cc
+  media_router_test.cc
+  osr_renderer.cc
+  preferences_test.cc
+  response_filter_test.cc
+  root_window.cc
+  root_window_create.cc
+  root_window_manager.cc
+  root_window_views.cc
+  scheme_test.cc
+  server_test.cc
+  test_runner.cc
+  urlrequest_test.cc
+  views_menu_bar.cc
+  views_overlay_controls.cc
+  views_style.cc
+  views_window.cc
+  window_test.cc
+  window_test_runner.cc
+  window_test_runner_views.cc
+  client_app_browser.cc
+  file_util.cc
+  geometry_util.cc
+  main_message_loop.cc
+  main_message_loop_external_pump.cc
+  main_message_loop_std.cc
+  client_app_delegates_common.cc
+  scheme_test_common.cc
+  binary_value_utils.cc
+  client_app.cc
+  client_app_other.cc
+  client_switches.cc
+  string_util.cc
+  client_app_delegates_renderer.cc
+  client_renderer.cc
+  ipc_performance_test.cc
+  performance_test.cc
+  performance_test_tests.cc
+  client_app_renderer.cc
+  cefclient_win.cc
+  browser_window_osr_win.cc
+  browser_window_std_win.cc
+  main_context_impl_win.cc
+  main_message_loop_multithreaded_win.cc
+  osr_accessibility_helper.cc
+  osr_accessibility_node.cc
+  osr_accessibility_node_win.cc
+  osr_d3d11_win.cc
+  osr_dragdrop_win.cc
+  osr_ime_handler_win.cc
+  osr_render_handler_win.cc
+  osr_render_handler_win_d3d11.cc
+  osr_render_handler_win_gl.cc
+  osr_window_win.cc
+  resource_util_win_idmap.cc
+  root_window_win.cc
+  temp_window_win.cc
+  window_test_runner_win.cc
+  main_message_loop_external_pump_win.cc
+  resource_util_win.cc
+  util_win.cc
+LINK : warning LNK4199: /DELAYLOAD:glu32.dll ignorado; nenhuma importação encontrada a partir de glu32.dll [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+LINK : warning LNK4199: /DELAYLOAD:oleaut32.dll ignorado; nenhuma importação encontrada a partir de oleaut32.dll [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+  cefclient.vcxproj -> C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\Release\cefclient.exe
+  Adding manifest...												
+  
+mt.exe : general error c101008d: Failed to write the updated manifest to the resource of file "\\?\C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\Release\cefclient.exe". O sistema n├úo pode abrir o dispositivo ou arquivo especificado. [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+  
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: O comando "setlocal [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: mt.exe -nologo -manifest "C:/Users/Ian/cosmos2/build/openspace/modules/webbrowser/ext/cef/cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64/tests/cefclient/win/cefclient.exe.manifest" "C:/Users/Ian/cosmos2/build/openspace/modules/webbrowser/ext/cef/cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64/tests/cefclient/win/compatibility.manifest" -outputresource:"C:/Users/Ian/cosmos2/output/cef-text-probe-build-v1/tests/cefclient/Release/cefclient.exe";#1 [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmErrorLevel [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: exit /b %1 [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :VCEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: setlocal [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: C:\Users\Ian\cosmos2\.tooling\python\Lib\site-packages\cmake\data\bin\cmake.exe -E copy_if_different C:/Users/Ian/cosmos2/build/openspace/modules/webbrowser/ext/cef/cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64/Release/chrome_elf.dll C:/Users/Ian/cosmos2/output/cef-text-probe-build-v1/tests/cefclient/Release/chrome_elf.dll [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmErrorLevel [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: exit /b %1 [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :VCEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: setlocal [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: C:\Users\Ian\cosmos2\.tooling\python\Lib\site-packages\cmake\data\bin\cmake.exe -E copy_if_different C:/Users/Ian/cosmos2/build/openspace/modules/webbrowser/ext/cef/cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64/Release/d3dcompiler_47.dll C:/Users/Ian/cosmos2/output/cef-text-probe-build-v1/tests/cefclient/Release/d3dcompiler_47.dll [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmErrorLevel [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: exit /b %1 [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :VCEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: setlocal [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: C:\Users\Ian\cosmos2\.tooling\python\Lib\site-packages\cmake\data\bin\cmake.exe -E copy_if_different C:/Users/Ian/cosmos2/build/openspace/modules/webbrowser/ext/cef/cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64/Release/libcef.dll C:/Users/Ian/cosmos2/output/cef-text-probe-build-v1/tests/cefclient/Release/libcef.dll [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmErrorLevel [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: exit /b %1 [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :VCEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: setlocal [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: C:\Users\Ian\cosmos2\.tooling\python\Lib\site-packages\cmake\data\bin\cmake.exe -E copy_if_different C:/Users/Ian/cosmos2/build/openspace/modules/webbrowser/ext/cef/cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64/Release/libEGL.dll C:/Users/Ian/cosmos2/output/cef-text-probe-build-v1/tests/cefclient/Release/libEGL.dll [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmErrorLevel [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: exit /b %1 [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :VCEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: setlocal [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: C:\Users\Ian\cosmos2\.tooling\python\Lib\site-packages\cmake\data\bin\cmake.exe -E copy_if_different C:/Users/Ian/cosmos2/build/openspace/modules/webbrowser/ext/cef/cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64/Release/libGLESv2.dll C:/Users/Ian/cosmos2/output/cef-text-probe-build-v1/tests/cefclient/Release/libGLESv2.dll [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmErrorLevel [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: exit /b %1 [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :VCEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: setlocal [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: C:\Users\Ian\cosmos2\.tooling\python\Lib\site-packages\cmake\data\bin\cmake.exe -E copy_if_different C:/Users/Ian/cosmos2/build/openspace/modules/webbrowser/ext/cef/cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64/Release/snapshot_blob.bin C:/Users/Ian/cosmos2/output/cef-text-probe-build-v1/tests/cefclient/Release/snapshot_blob.bin [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmErrorLevel [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: exit /b %1 [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :VCEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: setlocal [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: C:\Users\Ian\cosmos2\.tooling\python\Lib\site-packages\cmake\data\bin\cmake.exe -E copy_if_different C:/Users/Ian/cosmos2/build/openspace/modules/webbrowser/ext/cef/cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64/Release/v8_context_snapshot.bin C:/Users/Ian/cosmos2/output/cef-text-probe-build-v1/tests/cefclient/Release/v8_context_snapshot.bin [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmErrorLevel [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: exit /b %1 [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :VCEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: setlocal [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: C:\Users\Ian\cosmos2\.tooling\python\Lib\site-packages\cmake\data\bin\cmake.exe -E copy_if_different C:/Users/Ian/cosmos2/build/openspace/modules/webbrowser/ext/cef/cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64/Resources/chrome_100_percent.pak C:/Users/Ian/cosmos2/output/cef-text-probe-build-v1/tests/cefclient/Release/chrome_100_percent.pak [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmErrorLevel [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: exit /b %1 [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :VCEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: setlocal [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: C:\Users\Ian\cosmos2\.tooling\python\Lib\site-packages\cmake\data\bin\cmake.exe -E copy_if_different C:/Users/Ian/cosmos2/build/openspace/modules/webbrowser/ext/cef/cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64/Resources/chrome_200_percent.pak C:/Users/Ian/cosmos2/output/cef-text-probe-build-v1/tests/cefclient/Release/chrome_200_percent.pak [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmErrorLevel [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: exit /b %1 [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :VCEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: setlocal [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: C:\Users\Ian\cosmos2\.tooling\python\Lib\site-packages\cmake\data\bin\cmake.exe -E copy_if_different C:/Users/Ian/cosmos2/build/openspace/modules/webbrowser/ext/cef/cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64/Resources/resources.pak C:/Users/Ian/cosmos2/output/cef-text-probe-build-v1/tests/cefclient/Release/resources.pak [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmErrorLevel [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: exit /b %1 [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :VCEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: setlocal [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: C:\Users\Ian\cosmos2\.tooling\python\Lib\site-packages\cmake\data\bin\cmake.exe -E copy_if_different C:/Users/Ian/cosmos2/build/openspace/modules/webbrowser/ext/cef/cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64/Resources/icudtl.dat C:/Users/Ian/cosmos2/output/cef-text-probe-build-v1/tests/cefclient/Release/icudtl.dat [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmErrorLevel [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: exit /b %1 [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :VCEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: setlocal [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: C:\Users\Ian\cosmos2\.tooling\python\Lib\site-packages\cmake\data\bin\cmake.exe -E copy_directory C:/Users/Ian/cosmos2/build/openspace/modules/webbrowser/ext/cef/cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64/Resources/locales C:/Users/Ian/cosmos2/output/cef-text-probe-build-v1/tests/cefclient/Release/locales [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmErrorLevel [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: exit /b %1 [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :cmDone [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: if %errorlevel% neq 0 goto :VCEnd [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]
+C:\Users\Ian\cosmos2\.tooling\vs-buildtools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :VCEnd" foi encerrado com o código 31. [C:\Users\Ian\cosmos2\output\cef-text-probe-build-v1\tests\cefclient\cefclient.vcxproj]

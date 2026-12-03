@@ -1,3 +1,81 @@
+CHECKPOINT SEMANAL —18:34:49.341Z,1%semana/68%5h restantes.
+Continuar somenteenquanto atelemetria nãoesgotar;passagem jágravada.
+A varianteCSSlocal-scale/headless28a terminou(verreceipt);preparador
+prepare-working-product-v18.py iniciado para congelar0.32.3 SEMselecionar.
+Conferir manifestoprocesso antes derepetir.Product0311segueativo,Gaia não
+entreguevisual.Nativo daCSSnovapendente.Não repetir diagnóstico/ciênciavelhos.
+
+PIXELS PAREADOS CONCLUÍDOS —28/11
+Gaia-browser-pixels28b ACEITO diagnóstico/restauração:12capturas pareadas150%,
+NumberOfDataPoints100000,ocultar/exibir/restaurar porWindows,inputoriginal.
+Falha deglifos JÁ aparece no bitmapCEF;algunsWindows-antes estão íntegros,
+restauradoWindows-antes eCEF faltam prefixos;Windows-depois pode repintar.
+Nãoatribuir exclusivamente ao uploadGL/capturaWindows.Não éaceitevisual.
+Review gaia-browser-pixels-review28a registra observação e hipótese limitada.
+Salvar0311 snapshot28f eSalvar0322 snapshot28g ACEITOS;0311/defaultentry-v9
+restaurada eLoad da fase atual comprovado.Finalsession:{"app": 29892, "server": 30996, "launcher": 6712, "started": "2026-11-28T18:27:56Z"}.
+Atlas100%,mesmafase4corpos/revision3/t16.333333333333332.Camera/época preservadas
+nosrecortes;processos de cada troca são novos,não continuidade fechada.
+
+Próximo EXATO:CSS-only output/c204-stars-layer-staging-v4 preparado por
+prepare-c204-stars-layer-local-scale-v1.py:painelGaia cancela zoomfracionário
+herdado e escala métricas/fontes reais.Todos150Python eCSV/asset/JS iguais.
+verify-c204-stars-layer-local-scale-ui-v1.py --label20261128a iniciado;conferir
+receipt/processo antes de duplicar.Headless nãoaceitaCEF nemcaminho comum.
+Seisoladoaceito:congelar candidata separada,Salvar/preservar0311 antes troca,
+validar glyphs/controles150%comWindows+CEF e100%seafetado;restaurarbaseline
+sefalhar.Não repetir dadosGaia/ciência ou jornada funcional inalterada.
+Backup-v50 --label20261128c preparado;iniciar apósreceiptisolado fechar.
+
+ATUALIZAÇÃO DO DIAGNÓSTICO —28/11
+Tentativa gaia-browser-pixels28a RECUSOU antes de fechar0311:hashes dos saves
+binários divergiam embora a fase visível fosse igual.Nenhuma troca nessa tentativa.
+V2 iniciado --receipt gaia-browser-pixels28b:reusaSave0311/snapshot28f ACEITO,
+confere preservação anterior0322/snapshot28e e copia os bytes exatos do Save
+atual para gravity-sessions0322 mutável antes deLoad (registrado no receipt).
+App/data científicos e manifestos intactos;finally restaura0311 eLoad porbotões.
+Conferir processo/receipt28b antes deduplicar.Scriptsv1/v2 e recusamantidos.
+Telemetria18:32:04.497Z:79%5h/2%semana restantes.Passagem salva≤8%semanal;
+seguir atéesgotamento efetivo,sem inferir pelocontexto.
+
+DIAGNÓSTICO DE PIXELS EM EXECUÇÃO —28/11
+browser-pixels28a ACEITO:12capturas pareadas100/150%,bitmapCEF acessível;
+Atlas0.31.1 comVerficha mostrou textos íntegros e contexto/escala restaurados.
+Agora diagnose-gaia-browser-pixels-v1.py iniciado uma vez:Salvar0311 snapshot28f,
+abrir0322 DEFAULT pelo cmd,150%Gaia com pares Windowsantes/CEF/Windowsdepois,
+restaurar céu,Salvar0322 snapshot28g,fechar/esperar3processos,repor0311 eLoad
+pelo caminho comum. Finally tenta voltar0311 mesmo se diagnóstico recusar.
+Conferir evidence/gaia-browser-pixels-20261128a.json eprocessos ANTES de duplicar.
+Não alegarvisualaceito;compararCEF eWindows para localizarperda deglifos.
+Backup-v50 preparado --label20261128c;iniciar sóapós finalizar os artefatos.
+Cota semanal≤4%,checkpoint salvo;conferir telemetria,continuar até esgotamento.
+
+RETOMADA COSMOS2 AUTORIZADA —28/11 APÓS ORIENTAÇÃO DE IA
+
+Produto aceito0.31.1 vivo,app7352/server14200/launcher35456 confirmados;
+Atlas100%,fase4corposIDabe2511b219246869f3f8d493e78a9f5,revision3,t16.333333333333332.
+Backup-v49 confirmadoACEITO20306arquivos/15blobs/4822167bytes,commit
+5ff5793033238b56ab3f418050b1de912097cce7,sem push.
+Próximo diagnóstico:comparar bitmapCEF(Page.captureScreenshot) com captura
+Windows antes/depois,para separar rasterização de upload/composição nativa.
+Script diagnose-native-browser-pixels-v1.py --label20261128a iniciado uma vez;
+conferir receipt browser-pixels28a/processo antes de duplicar. Testa apenas
+escala100/150 eVerficha já existente,com mouse real e guardas de contexto;
+retorna escala/painel anteriores. Sem troca deproduto ou novoasset carregado.
+Novo fato:engine.log confirma AMD Radeon RX7600/AMD-ATI. Código upstream
+isAccelerated exige Nvidia;hipótese anterior do caminhoOnAcceleratedPaint
+não se aplica aAMD conforme esse código. Não repetirtrialCPU/CSStranslateZ.
+Dados ebackendGaia permanecemselados;seleçãofontev2isolada,semHTTP/UI.
+Telemetria18:28:48.313Z:92%5h/4%semana restantes;conferir atual. Passagem
+salva no checkpoint semanal≤8%,continuar até esgotamento efetivo.
+
+Cota atualizada durante o novo pedido do dono:telemetria2026-11-28T18:18:21.601Z
+mostra nova janela5h97%restantes e5%semana;limite semanal segue relevante.
+A orientação dehardware/IA é o pedido ativo. Cosmos salvo/0.31.1restaurada;
+não confundir novo saldo5h com autorização para ignorar o pedido atual.
+Backup-v49 iniciado--label20261128b;conferir evidence/github-source-local-20261128b.json
+ouprocesso antes deduplicar.
+
 RESTAURAÇÃO CONCLUÍDA — evidence/working-stars-baseline-restored-20261128b.json
 ACEITO.0.31.1/entry-v9 e3cmd originais restaurados, browserdefault;0.32.* isolados.
 Sessão anteriorCPU foi salva/preservada28e e fechada. Abertura nova pelo cmd,

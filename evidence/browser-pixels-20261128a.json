@@ -1,0 +1,244 @@
+{
+  "accepted": true,
+  "completed": true,
+  "visual_accepted": false,
+  "captures": [
+    {
+      "path": "C:\\Users\\Ian\\cosmos2\\output\\browser-pixels-20261128a\\100-initial-native-before.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "01b0ec72e84c35fa4ffdeb2e121996cbb03872df55c5b04c83e64835d9c07b2e"
+    },
+    {
+      "path": "C:\\Users\\Ian\\cosmos2\\output\\browser-pixels-20261128a\\100-initial-cef.png",
+      "sha256": "79874663ed48a5e0d5c922b6602bafc4f95fc8be657c9ff5c4081e23a758d4eb",
+      "method": "Unedited CEF CDP bitmap"
+    },
+    {
+      "path": "C:\\Users\\Ian\\cosmos2\\output\\browser-pixels-20261128a\\100-initial-native-after.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "01b0ec72e84c35fa4ffdeb2e121996cbb03872df55c5b04c83e64835d9c07b2e"
+    },
+    {
+      "path": "C:\\Users\\Ian\\cosmos2\\output\\browser-pixels-20261128a\\150-initial-native-before.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "eb1a73fe635952243015c5c170f505bc59abcf1371fedfe4505e07769a31c351"
+    },
+    {
+      "path": "C:\\Users\\Ian\\cosmos2\\output\\browser-pixels-20261128a\\150-initial-cef.png",
+      "sha256": "a275a433d68230491df0a87b5c28fd59935026b1eb551f5f3d525b5125d4413c",
+      "method": "Unedited CEF CDP bitmap"
+    },
+    {
+      "path": "C:\\Users\\Ian\\cosmos2\\output\\browser-pixels-20261128a\\150-initial-native-after.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "eb1a73fe635952243015c5c170f505bc59abcf1371fedfe4505e07769a31c351"
+    },
+    {
+      "path": "C:\\Users\\Ian\\cosmos2\\output\\browser-pixels-20261128a\\150-toggle-native-before.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "1b86001e5db247335a060db8c5a4198daeb924f0bf060e413813aface223570d"
+    },
+    {
+      "path": "C:\\Users\\Ian\\cosmos2\\output\\browser-pixels-20261128a\\150-toggle-cef.png",
+      "sha256": "fa8f5ac408d74076fa362760d9e3dcf83dd14247408ca69ae676c86462e9e50d",
+      "method": "Unedited CEF CDP bitmap"
+    },
+    {
+      "path": "C:\\Users\\Ian\\cosmos2\\output\\browser-pixels-20261128a\\150-toggle-native-after.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "1b86001e5db247335a060db8c5a4198daeb924f0bf060e413813aface223570d"
+    },
+    {
+      "path": "C:\\Users\\Ian\\cosmos2\\output\\browser-pixels-20261128a\\150-restored-native-before.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "eb1a73fe635952243015c5c170f505bc59abcf1371fedfe4505e07769a31c351"
+    },
+    {
+      "path": "C:\\Users\\Ian\\cosmos2\\output\\browser-pixels-20261128a\\150-restored-cef.png",
+      "sha256": "a275a433d68230491df0a87b5c28fd59935026b1eb551f5f3d525b5125d4413c",
+      "method": "Unedited CEF CDP bitmap"
+    },
+    {
+      "path": "C:\\Users\\Ian\\cosmos2\\output\\browser-pixels-20261128a\\150-restored-native-after.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "eb1a73fe635952243015c5c170f505bc59abcf1371fedfe4505e07769a31c351"
+    }
+  ],
+  "actions": [
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#ui-scale-choice",
+      "x": 1240,
+      "y": 849
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"1.5\"][aria-disabled=\"false\"]",
+      "x": 1321,
+      "y": 806
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#panel-toggle",
+      "x": 1127,
+      "y": 93
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#panel-toggle",
+      "x": 1140,
+      "y": 93
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#ui-scale-choice",
+      "x": 1141,
+      "y": 824
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"1\"][aria-disabled=\"false\"]",
+      "x": 1264,
+      "y": 674
+    }
+  ],
+  "scope": "Focused existing Atlas100/150% panel toggle: genuine Windows input with paired unedited Windows capture and CDP-produced CEF bitmap. Read-only pixel localization, not Gaia delivery or prior feature/science re-audit.",
+  "session": {
+    "app": 7352,
+    "server": 14200,
+    "launcher": 35456,
+    "runtime": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream",
+    "runtimeVariant": "is4-stream",
+    "runtimeSelectionReason": "Local-working-product-0.31.1-functional-review",
+    "serverScript": "C:\\Users\\Ian\\cosmos2\\output\\original-flow-hotfix-product0.31.1\\app\\server.py",
+    "storage": "C:\\Users\\Ian\\cosmos2\\output\\original-flow-hotfix-product0.31.1\\gravity-sessions",
+    "started": "2026-11-28T18:12:03Z",
+    "launcher_script": "C:\\Users\\Ian\\cosmos2\\scripts\\launch-working-cosmos2-v9.py",
+    "localWorkingProduct": true,
+    "localProductVersion": "0.31.1",
+    "is6ExpandedJourneyCandidate": true,
+    "is6LayersCandidate": true,
+    "is6SpatialImportCandidate": true,
+    "is6LayerImportCandidate": true,
+    "is6PlanetNavigationCandidate": true,
+    "is6PrincipalMoonsCandidate": true,
+    "is6Dynamics16Candidate": true,
+    "gaiaDataBrowserCandidate": true,
+    "promoted": false,
+    "offline": false,
+    "coldCache": false,
+    "cache": null
+  },
+  "source_sha256": {
+    "scripts/diagnose-native-browser-pixels-v1.py": "6008cb58af133bd428d9924a2651c4f54c78e32ab15bd61e2342817d7fe3d2fa",
+    "output/original-flow-hotfix-product0.31.1/build-manifest.json": "542269ea7684c3265a25b6edf3aaf5979e481d9f8b80892b3d6594d2fdd9c0bf",
+    "scripts/cef_page_v2.py": "6e6899c8d557ca9b444aeebfd454a5a9ed43eb9b7abc371a871ddd1f94f41cbe",
+    "scripts/ordinary_native_input_v9.py": "1875847942957a7aca1e30f95500875b29234211107e8b45fc27219da06110b1"
+  },
+  "native_context_before": {
+    "et": 844992069.1823514,
+    "navigation": {
+      "Anchor": "Earth",
+      "Position": [
+        -24025811.588363647,
+        2567114.749847412,
+        -7821144.378005981
+      ],
+      "ReferenceFrame": "Root",
+      "Timestamp": "2026 OCT 11 12:00:00",
+      "Up": [
+        -0.1212728796083355,
+        0.7707304953390799,
+        0.6255137026683577
+      ]
+    },
+    "paused": true,
+    "rate": 0.0,
+    "utc": "2026-10-11T12:00:00.000"
+  },
+  "DOM_readings": {
+    "100-initial": {
+      "scale": "1",
+      "notice": "Atlas restaurado. O experimento foi pausado.",
+      "panel": "Ver ficha",
+      "expanded": "false"
+    },
+    "150-initial": {
+      "scale": "1.5",
+      "notice": "Atlas restaurado. O experimento foi pausado.",
+      "panel": "Ver ficha",
+      "expanded": "false"
+    },
+    "150-toggle": {
+      "scale": "1.5",
+      "notice": "Atlas restaurado. O experimento foi pausado.",
+      "panel": "Ver catálogo",
+      "expanded": "true"
+    },
+    "150-restored": {
+      "scale": "1.5",
+      "notice": "Atlas restaurado. O experimento foi pausado.",
+      "panel": "Ver ficha",
+      "expanded": "false"
+    }
+  },
+  "native_context_after": {
+    "et": 844992069.1823514,
+    "navigation": {
+      "Anchor": "Earth",
+      "Position": [
+        -24025811.588363647,
+        2567114.749847412,
+        -7821144.378005981
+      ],
+      "ReferenceFrame": "Root",
+      "Timestamp": "2026 OCT 11 12:00:00",
+      "Up": [
+        -0.1212728796083355,
+        0.7707304953390799,
+        0.6255137026683577
+      ]
+    },
+    "paused": true,
+    "rate": 0.0,
+    "utc": "2026-10-11T12:00:00.000"
+  }
+}

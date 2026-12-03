@@ -1,0 +1,26 @@
+{
+  "accepted": false,
+  "completed": true,
+  "functional_150_accepted": true,
+  "visual_delivery_accepted": false,
+  "reviewed_sha256": {
+    "output/native-stars-local-scale-20261203a/1-hidden-native-before.png": "31b974858e7049f3142367c810d43fe042fcbc12efc9c3f64c797fe5059aa95e",
+    "output/native-stars-local-scale-20261203a/1-hidden-cef.png": "82ab5bb9606ac8df5846376a60cec619212fe0197dbe88c9e39caf5cfa03e937",
+    "output/native-stars-local-scale-20261203b/1-5-visible-native-before.png": "119083b8038c834d202e9eff19e802f65640f9de0da7af79e57fa63214351d6e",
+    "output/native-stars-local-scale-20261203b/1-5-hidden-native-before.png": "6a2c5d0a9fbd75d34b43fb7ae8087555fd430163b16c91a1f19a89d76d24f9d3",
+    "output/native-stars-local-scale-20261203b/1-5-hidden-cef.png": "0bc71bd720177c1d59cbdcb273b2ddaec1e28659fdeb75ccc9589422c4284f6b",
+    "output/native-stars-local-scale-20261203b/1-5-visible-again-cef.png": "f94d747de92097a1820fdf3d42c278ff0870c5c218b95a8a06ad2c6870230b46",
+    "output/native-stars-local-scale-20261203b/1-5-restored-native-before.png": "b14e535242f15a1ea0a04e52e97080ebf12d911413038878d7791a2a4f9eefd7"
+  },
+  "receipts_sha256": {
+    "evidence/native-stars-local-scale-20261203a.json": "fb67d0b872a0d9b1e8a511d3c0ca3ac625eada6ead9c06e837b1afa9e3d6cda2",
+    "evidence/native-stars-local-scale-20261203b.json": "1fc97a6e3495b60b6faf2dbbeb45d02af842ce20d8ce8f282bc5ca810a6f25d4"
+  },
+  "findings": [
+    "100% native/CEF hidden panel text intact in the reviewed frames.",
+    "150% initial visible and hidden text intact; visible-again CEF loses status prefix, showing only suffix a visível.; restored Windows-before loses summary name and status prefix.",
+    "Capture-image button text also intermittently absent outside the Gaia panel. Net local zoom1/scaled metrics does not solve the native glyph defect.",
+    "v1 reached all100% operations then refused an automation coordinate assumption in150%. v2 helper accounts for nested zoom using read-only geometry and genuine Windows clicks;150% controls/context/sky/phase pass, independently of refused visual delivery."
+  ],
+  "next_step": "Save/preserve0323, normal close, restore0311 entries and Load saved owner phase. Then investigate text rendering independently; do not deliver0323 or install selection."
+}

@@ -1,0 +1,224 @@
+{
+  "accepted": true,
+  "completed": true,
+  "visual_accepted": false,
+  "captures": [
+    {
+      "path": "output/cef-text-probe-20261203c/original-visible.png",
+      "sha256": "ba1f6fc425aed8391aa11afff66250341ce776511ae690c272f1174fae0c361e",
+      "method": "Unedited isolated CEF CDP bitmap"
+    },
+    {
+      "path": "output/cef-text-probe-20261203c/original-hidden.png",
+      "sha256": "18b91e471e74539d7a960b0dc15c6f9f66afcde8ff83eb8611176425d6ccd9f6",
+      "method": "Unedited isolated CEF CDP bitmap"
+    },
+    {
+      "path": "output/cef-text-probe-20261203c/original-visible-again.png",
+      "sha256": "2fb234ddbd55ca8695f05dbd7be944aaad773777afccf05753cf795115e27030",
+      "method": "Unedited isolated CEF CDP bitmap"
+    },
+    {
+      "path": "output/cef-text-probe-20261203c/original-restored.png",
+      "sha256": "25a976b985630726f41d98e8fc94852ce7032d53b645f4c22aee58a83a3dc034",
+      "method": "Unedited isolated CEF CDP bitmap"
+    },
+    {
+      "path": "output/cef-text-probe-20261203c/arial-visible.png",
+      "sha256": "cf662c824705817cef2e956ea88cb0d647163406a491e9f8288bde4272f07465",
+      "method": "Unedited isolated CEF CDP bitmap"
+    },
+    {
+      "path": "output/cef-text-probe-20261203c/arial-hidden.png",
+      "sha256": "7d5bc66b236f37d83b1b3bf8ded5670ff152165c919ef0be2e13bdd439faa99a",
+      "method": "Unedited isolated CEF CDP bitmap"
+    },
+    {
+      "path": "output/cef-text-probe-20261203c/arial-visible-again.png",
+      "sha256": "292770c88ab24e6b52c4650b17e476528995ff3865ce9da5077a2ee895458faf",
+      "method": "Unedited isolated CEF CDP bitmap"
+    },
+    {
+      "path": "output/cef-text-probe-20261203c/arial-restored.png",
+      "sha256": "dc8260b9ff116e679faa566f1b4eb96832a569cc48beca6b448b3dd115906ffd",
+      "method": "Unedited isolated CEF CDP bitmap"
+    },
+    {
+      "path": "output/cef-text-probe-20261203c/noShaping-visible.png",
+      "sha256": "312e2daddfef99d6e3ce6b122a893ffb1c6ce7b1b2ef569b3bd1e4e4581d9c0a",
+      "method": "Unedited isolated CEF CDP bitmap"
+    },
+    {
+      "path": "output/cef-text-probe-20261203c/noShaping-hidden.png",
+      "sha256": "8d3d615520d01fbe3828fc85fa387fa25801e5f4c549b9cfaee68f60f27c1ab9",
+      "method": "Unedited isolated CEF CDP bitmap"
+    },
+    {
+      "path": "output/cef-text-probe-20261203c/noShaping-visible-again.png",
+      "sha256": "75af58d334151d245ebec32878dbccc9b8dc8d6145e8385ca8aac4fa4f3a1cad",
+      "method": "Unedited isolated CEF CDP bitmap"
+    },
+    {
+      "path": "output/cef-text-probe-20261203c/noShaping-restored.png",
+      "sha256": "93db990a89750701f86c1209c3a9ebf9d32d489cb4ab56e8b3e0f94ae4390bdb",
+      "method": "Unedited isolated CEF CDP bitmap"
+    },
+    {
+      "path": "output/cef-text-probe-20261203c/opaque-visible.png",
+      "sha256": "b978263657d9424f5c1f32e6f58d4103ebe7591a2466ac9ff72569ef936f4483",
+      "method": "Unedited isolated CEF CDP bitmap"
+    },
+    {
+      "path": "output/cef-text-probe-20261203c/opaque-hidden.png",
+      "sha256": "fef38b5b29fd5397929db6a88470a75aa1596ce283281d1bdfaf95ccad8eaa53",
+      "method": "Unedited isolated CEF CDP bitmap"
+    },
+    {
+      "path": "output/cef-text-probe-20261203c/opaque-visible-again.png",
+      "sha256": "273b55eb71ef88d5b7c46371c005b082d8ff6aef33c3153f126909933bde5d63",
+      "method": "Unedited isolated CEF CDP bitmap"
+    },
+    {
+      "path": "output/cef-text-probe-20261203c/opaque-restored.png",
+      "sha256": "e3930dd32e6db6923b1148b7056f8851c67d3b52f2c0c835b4a4a55e3daed3fe",
+      "method": "Unedited isolated CEF CDP bitmap"
+    }
+  ],
+  "states": [
+    {
+      "scale": 1.5,
+      "state": "visible",
+      "variant": "original",
+      "status": "100.000 posições Gaia confirmadas na cena · J2016.0 TCB."
+    },
+    {
+      "scale": 1.5,
+      "state": "hidden",
+      "variant": "original",
+      "status": "Camada Gaia oculta. O céu anterior será devolvido ao sair."
+    },
+    {
+      "scale": 1.5,
+      "state": "visible-again",
+      "variant": "original",
+      "status": "Camada Gaia visível."
+    },
+    {
+      "scale": 1.5,
+      "state": "restored",
+      "variant": "original",
+      "status": "Camada Gaia removida; as duas camadas anteriores do céu foram restauradas."
+    },
+    {
+      "scale": 1.5,
+      "state": "visible",
+      "variant": "arial",
+      "status": "100.000 posições Gaia confirmadas na cena · J2016.0 TCB."
+    },
+    {
+      "scale": 1.5,
+      "state": "hidden",
+      "variant": "arial",
+      "status": "Camada Gaia oculta. O céu anterior será devolvido ao sair."
+    },
+    {
+      "scale": 1.5,
+      "state": "visible-again",
+      "variant": "arial",
+      "status": "Camada Gaia visível."
+    },
+    {
+      "scale": 1.5,
+      "state": "restored",
+      "variant": "arial",
+      "status": "Camada Gaia removida; as duas camadas anteriores do céu foram restauradas."
+    },
+    {
+      "scale": 1.5,
+      "state": "visible",
+      "variant": "noShaping",
+      "status": "100.000 posições Gaia confirmadas na cena · J2016.0 TCB."
+    },
+    {
+      "scale": 1.5,
+      "state": "hidden",
+      "variant": "noShaping",
+      "status": "Camada Gaia oculta. O céu anterior será devolvido ao sair."
+    },
+    {
+      "scale": 1.5,
+      "state": "visible-again",
+      "variant": "noShaping",
+      "status": "Camada Gaia visível."
+    },
+    {
+      "scale": 1.5,
+      "state": "restored",
+      "variant": "noShaping",
+      "status": "Camada Gaia removida; as duas camadas anteriores do céu foram restauradas."
+    },
+    {
+      "scale": 1.5,
+      "state": "visible",
+      "variant": "opaque",
+      "status": "100.000 posições Gaia confirmadas na cena · J2016.0 TCB."
+    },
+    {
+      "scale": 1.5,
+      "state": "hidden",
+      "variant": "opaque",
+      "status": "Camada Gaia oculta. O céu anterior será devolvido ao sair."
+    },
+    {
+      "scale": 1.5,
+      "state": "visible-again",
+      "variant": "opaque",
+      "status": "Camada Gaia visível."
+    },
+    {
+      "scale": 1.5,
+      "state": "restored",
+      "variant": "opaque",
+      "status": "Camada Gaia removida; as duas camadas anteriores do céu foram restauradas."
+    }
+  ],
+  "protected_sha256": {
+    "config/local-working-product.json": "847383f3bb3a64b40ad0e00dd4d750a8015ccdb6230890f297c100036aa268e1",
+    "output/session.json": "08c5ed7c8d8b07fcd806eb14d8671014621802e2fbb4b3b999fb64b15c118011",
+    "output/original-flow-hotfix-product0.31.1/gravity-sessions/latest.json": "f4875bc38975d5d93f438808707f9912354d79935644421699766cdb9bb2f854",
+    "output/original-flow-hotfix-product0.31.1/navigation/favorites.json": "ae655fc73c34d0682ba651db5cc3ea4c3238ad43994cac3e14a60cdc6b25d209"
+  },
+  "scope": "Only isolated official CEF127 sample OSR painting of frozen0322 HTML/CSS. Scripted states/font variants, no scientific backend or owner input path. No product acceptance.",
+  "argv": [
+    "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1\\tests\\cefclient\\Release\\cefclient.exe",
+    "--url=file:///C:/Users/Ian/cosmos2/output/cef-text-probe-source-v1/probe.html",
+    "--off-screen-rendering-enabled",
+    "--transparent-painting-enabled",
+    "--window-size=1440,900",
+    "--remote-debugging-port=8089",
+    "--no-sandbox",
+    "--no-activate",
+    "--cache-path=C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-20261203c\\cache",
+    "--disable-background-networking",
+    "--proxy-server=http://127.0.0.1:9"
+  ],
+  "pid": 29572,
+  "initial_metrics": [
+    1424,
+    670,
+    1
+  ],
+  "viewport": [
+    1438,
+    898,
+    1
+  ],
+  "source_sha256": {
+    "scripts/verify-cef-text-probe-v3.py": "79519edabd30631578956e717544e89045ed2ea5933595e6cb916b4cb5addf17",
+    "evidence/cef-text-probe-build-20261203d.json": "e3c3fa1c8b2ebfe744428a4f92a2edd1d973baf12eaaaf22438597f67ce22a9d",
+    "output/cef-text-probe-source-v1/preparation.json": "82056455fae7853ffc9722ed510b8660dc61be95df050ef2ea9c5c0cc2804863",
+    "output/cef-text-probe-source-v1/probe.html": "a200eeeea62488fa1fcd311b4dc4b24189b6b6ce92d03471311f5bdf7be553cd"
+  },
+  "sample_exit": 0,
+  "owner_bytes_preserved": true
+}

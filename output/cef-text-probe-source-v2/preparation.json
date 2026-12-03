@@ -1,0 +1,9 @@
+{
+  "accepted": true,
+  "completed": true,
+  "generated_sha256": "da25d91d1124fdb955df824bbfd5557eea63a68d0cbc35ae234686f3587090b4",
+  "source_sha256": {
+    "output/cef-text-probe-source-v1/probe.html": "a200eeeea62488fa1fcd311b4dc4b24189b6b6ce92d03471311f5bdf7be553cd"
+  },
+  "scope": "Isolated transform-scale hypothesis only, bodyzoom1. No product changes."
+}

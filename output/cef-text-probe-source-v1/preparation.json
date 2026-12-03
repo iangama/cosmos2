@@ -1,0 +1,18 @@
+{
+  "accepted": true,
+  "completed": true,
+  "source_sha256": {
+    "output/original-flow-hotfix-product0.32.2/app/ui/index.html": "3ac47a4e06d1745692e8c42e562fe46cbb2336bc7bfbc0846080c0f186aa51aa",
+    "output/original-flow-hotfix-product0.32.2/app/ui/style.css": "d6e31cde789bcc781e241ed95d02c2a15556d5e4e23d01756445e0ce7ba0281e",
+    "output/original-flow-hotfix-product0.32.2/app/ui/is4-particle.css": "a1f832c1a2b7395863846520e08ddfb8e464428c5d1a4e7787a8aaa824b55792",
+    "output/original-flow-hotfix-product0.32.2/app/ui/is5-zone.css": "97a7a8ee5c1aab3527b622f5bd678a6947baf7c23f526c328e585cb38ca7122b",
+    "output/original-flow-hotfix-product0.32.2/app/ui/stellar-reference.css": "846af8965445a164fa2bbb5e6ebb898a6733634d0f3e6c51a21747dc77267563",
+    "output/original-flow-hotfix-product0.32.2/app/ui/is6-spatial.css": "07937492945de7225e0d593b8ac9bdc21c3da647f9310d76eb6218411fdaceef",
+    "output/original-flow-hotfix-product0.32.2/app/ui/is6-layers.css": "cb6f01fa1b9b8b7baf889723132c532329033099d6392e7b723d99d432dfa1b7",
+    "output/original-flow-hotfix-product0.32.2/app/ui/option-controls.css": "5f497f6332c2efcc909393ebe43ef5d9add9f63cbc2e473921f4577a4a72a938",
+    "output/original-flow-hotfix-product0.32.2/app/ui/star-layer.css": "107bef8e8d22db64e15f76355a3063b420910551d80b7ee1f88173c64d038673",
+    "scripts/prepare-cef-text-probe-v1.py": "4c2b0fc50aa03c4cad666631de405b0ce2a1100f1a8c2b11fc122fb7c6e57815"
+  },
+  "generated_sha256": "a200eeeea62488fa1fcd311b4dc4b24189b6b6ce92d03471311f5bdf7be553cd",
+  "scope": "Isolated diagnostic document only: exact0322 HTML/CSS inlined, scripts removed, synchronous frozen layer-state rendering and optional font/opaque variants. No server, data, scientific state or product launcher connected; not native owner-flow acceptance."
+}

@@ -1,0 +1,132 @@
+{
+  "accepted": true,
+  "completed": true,
+  "commands": [
+    {
+      "name": "retry_sample_manifest",
+      "argv": [
+        "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64\\mt.exe",
+        "-nologo",
+        "-manifest",
+        "C:\\Users\\Ian\\cosmos2\\build\\openspace\\modules\\webbrowser\\ext\\cef\\cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64\\tests\\cefclient\\win\\cefclient.exe.manifest",
+        "C:\\Users\\Ian\\cosmos2\\build\\openspace\\modules\\webbrowser\\ext\\cef\\cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64\\tests\\cefclient\\win\\compatibility.manifest",
+        "-outputresource:C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1\\tests\\cefclient\\Release\\cefclient.exe;#1"
+      ],
+      "attempts": 1,
+      "returncode": 0
+    },
+    {
+      "name": "stage_existing_sdk_support",
+      "files": 12,
+      "staged": [
+        {
+          "source": "C:\\Users\\Ian\\cosmos2\\build\\openspace\\modules\\webbrowser\\ext\\cef\\cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64\\Release\\chrome_elf.dll",
+          "destination": "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1\\tests\\cefclient\\Release\\chrome_elf.dll",
+          "operation": "copy_if_different"
+        },
+        {
+          "source": "C:\\Users\\Ian\\cosmos2\\build\\openspace\\modules\\webbrowser\\ext\\cef\\cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64\\Release\\d3dcompiler_47.dll",
+          "destination": "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1\\tests\\cefclient\\Release\\d3dcompiler_47.dll",
+          "operation": "copy_if_different"
+        },
+        {
+          "source": "C:\\Users\\Ian\\cosmos2\\build\\openspace\\modules\\webbrowser\\ext\\cef\\cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64\\Release\\libcef.dll",
+          "destination": "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1\\tests\\cefclient\\Release\\libcef.dll",
+          "operation": "copy_if_different"
+        },
+        {
+          "source": "C:\\Users\\Ian\\cosmos2\\build\\openspace\\modules\\webbrowser\\ext\\cef\\cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64\\Release\\libEGL.dll",
+          "destination": "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1\\tests\\cefclient\\Release\\libEGL.dll",
+          "operation": "copy_if_different"
+        },
+        {
+          "source": "C:\\Users\\Ian\\cosmos2\\build\\openspace\\modules\\webbrowser\\ext\\cef\\cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64\\Release\\libGLESv2.dll",
+          "destination": "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1\\tests\\cefclient\\Release\\libGLESv2.dll",
+          "operation": "copy_if_different"
+        },
+        {
+          "source": "C:\\Users\\Ian\\cosmos2\\build\\openspace\\modules\\webbrowser\\ext\\cef\\cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64\\Release\\snapshot_blob.bin",
+          "destination": "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1\\tests\\cefclient\\Release\\snapshot_blob.bin",
+          "operation": "copy_if_different"
+        },
+        {
+          "source": "C:\\Users\\Ian\\cosmos2\\build\\openspace\\modules\\webbrowser\\ext\\cef\\cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64\\Release\\v8_context_snapshot.bin",
+          "destination": "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1\\tests\\cefclient\\Release\\v8_context_snapshot.bin",
+          "operation": "copy_if_different"
+        },
+        {
+          "source": "C:\\Users\\Ian\\cosmos2\\build\\openspace\\modules\\webbrowser\\ext\\cef\\cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64\\Resources\\chrome_100_percent.pak",
+          "destination": "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1\\tests\\cefclient\\Release\\chrome_100_percent.pak",
+          "operation": "copy_if_different"
+        },
+        {
+          "source": "C:\\Users\\Ian\\cosmos2\\build\\openspace\\modules\\webbrowser\\ext\\cef\\cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64\\Resources\\chrome_200_percent.pak",
+          "destination": "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1\\tests\\cefclient\\Release\\chrome_200_percent.pak",
+          "operation": "copy_if_different"
+        },
+        {
+          "source": "C:\\Users\\Ian\\cosmos2\\build\\openspace\\modules\\webbrowser\\ext\\cef\\cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64\\Resources\\resources.pak",
+          "destination": "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1\\tests\\cefclient\\Release\\resources.pak",
+          "operation": "copy_if_different"
+        },
+        {
+          "source": "C:\\Users\\Ian\\cosmos2\\build\\openspace\\modules\\webbrowser\\ext\\cef\\cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64\\Resources\\icudtl.dat",
+          "destination": "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1\\tests\\cefclient\\Release\\icudtl.dat",
+          "operation": "copy_if_different"
+        },
+        {
+          "source": "C:\\Users\\Ian\\cosmos2\\build\\openspace\\modules\\webbrowser\\ext\\cef\\cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64\\Resources\\locales",
+          "destination": "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1\\tests\\cefclient\\Release\\locales",
+          "operation": "copy_directory"
+        }
+      ]
+    },
+    {
+      "name": "configure",
+      "argv": [
+        "C:\\Users\\Ian\\cosmos2\\.tooling\\python\\Scripts\\cmake.exe",
+        "-S",
+        "C:\\Users\\Ian\\cosmos2\\build\\openspace\\modules\\webbrowser\\ext\\cef\\cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64",
+        "-B",
+        "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1",
+        "-G",
+        "Visual Studio 17 2022",
+        "-A",
+        "x64",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_CXX_STANDARD=17",
+        "-DCMAKE_CXX_STANDARD_REQUIRED=ON"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 1.4220000000000255,
+      "log": "output/cef-text-probe-build-v1/configure-staged-support.log",
+      "sha256": "c0c9f995407be6b509780c119ca4d813d079a25befcb33a9577010e6a652a399"
+    },
+    {
+      "name": "build",
+      "argv": [
+        "C:\\Users\\Ian\\cosmos2\\.tooling\\python\\Scripts\\cmake.exe",
+        "--build",
+        "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1",
+        "--config",
+        "Release",
+        "--target",
+        "cefclient",
+        "--parallel",
+        "6"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 5.094000000000051,
+      "log": "output/cef-text-probe-build-v1/build-staged-support.log",
+      "sha256": "5062f554736c248c668f7260dbf1789dfdec68612dc311abba82fa1a2966eea3"
+    }
+  ],
+  "executable": "output/cef-text-probe-build-v1/tests/cefclient/Release/cefclient.exe",
+  "executable_sha256": "cdcd0c5e323799bf7070c9c449601a0c32090de06cde18d0568cb8949bd0467c",
+  "source_sha256": {
+    "scripts/build-cef-text-probe-v4.py": "1a949c48f3d8a4459d88c660be495d0a0886edca1cfeb9cbcb2caa64ac1d100a",
+    "build/openspace/modules/webbrowser/ext/cef/cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64/include/cef_version.h": "068ee7be8b562dd24d8a08b6c23c6888d9bcc1fd11dbaa7d79dc3c67372f40a6",
+    "build/openspace/modules/webbrowser/ext/cef/cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64/CMakeLists.txt": "af8a7928b53e193e7671b6548f2717869d401bb53246bc05bd1c9f09b8aa291c"
+  },
+  "scope": "Official CEF127 cefclient sample compiled from previously downloaded SDK, isolated output directory. Diagnostic only, no OpenSpace build/runtime/data/launcher edits, no new network download or native product acceptance."
+}

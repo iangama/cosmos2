@@ -1,0 +1,64 @@
+CMake Deprecation Warning at CMakeLists.txt:113 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26200.
+CMake Warning (dev) at CMakeLists.txt:187 (find_package):
+  Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+  Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+
+  CMake variable CEF_ROOT is set to:
+
+    C:/Users/Ian/cosmos2/build/openspace/modules/webbrowser/ext/cef/cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64
+
+  For compatibility, CMake is ignoring the variable.
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning at cmake/cef_variables.cmake:391 (message):
+  CEF sandbox is not compatible with the current MSVC version (1944)
+Call Stack (most recent call first):
+  cmake/FindCEF.cmake:38 (include)
+  CMakeLists.txt:187 (find_package)
+
+
+CMake Warning at cmake/cef_variables.cmake:533 (message):
+  ATL is not supported by your VC installation.
+Call Stack (most recent call first):
+  cmake/FindCEF.cmake:38 (include)
+  CMakeLists.txt:187 (find_package)
+
+
+-- *** CEF CONFIGURATION SETTINGS ***
+-- Generator:                    Visual Studio 17 2022
+-- Platform:                     Windows
+-- Project architecture:         x86_64
+-- Binary distribution root:     C:/Users/Ian/cosmos2/build/openspace/modules/webbrowser/ext/cef/cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64
+-- Visual Studio ATL support:    OFF
+-- CEF sandbox:                  OFF
+-- Standard libraries:           comctl32.lib;rpcrt4.lib;shlwapi.lib;ws2_32.lib
+-- Compile defines:              __STDC_CONSTANT_MACROS;__STDC_FORMAT_MACROS;WIN32;_WIN32;_WINDOWS;UNICODE;_UNICODE;WINVER=0x0601;_WIN32_WINNT=0x601;NOMINMAX;WIN32_LEAN_AND_MEAN;_HAS_EXCEPTIONS=0
+-- Compile defines (Debug):      
+-- Compile defines (Release):    NDEBUG;_NDEBUG
+-- C compile flags:              /MP;/Gy;/W4;/wd4100;/wd4127;/wd4244;/wd4481;/wd4512;/wd4701;/wd4702;/wd4996;/Zi 
+-- C compile flags (Debug):      /MDd;/RTC1;/Od 
+-- C compile flags (Release):    /MD;/O2;/Ob2;/GF 
+-- C++ compile flags:            /MP;/Gy;/W4;/wd4100;/wd4127;/wd4244;/wd4481;/wd4512;/wd4701;/wd4702;/wd4996;/Zi 
+-- C++ compile flags (Debug):    /MDd;/RTC1;/Od 
+-- C++ compile flags (Release):  /MD;/O2;/Ob2;/GF 
+-- Exe link flags:                /MANIFEST:NO;/LARGEADDRESSAWARE
+-- Exe link flags (Debug):       /DEBUG 
+-- Exe link flags (Release):      
+-- Shared link flags:             
+-- Shared link flags (Debug):    /DEBUG 
+-- Shared link flags (Release):   
+-- CEF Binary files:             chrome_elf.dll;d3dcompiler_47.dll;libcef.dll;libEGL.dll;libGLESv2.dll;snapshot_blob.bin;v8_context_snapshot.bin
+-- CEF Resource files:           chrome_100_percent.pak;chrome_200_percent.pak;resources.pak;icudtl.dat;locales
+-- Configuring done (0.1s)
+-- Generating done (0.3s)
+-- Build files have been written to: C:/Users/Ian/cosmos2/output/cef-text-probe-build-v1

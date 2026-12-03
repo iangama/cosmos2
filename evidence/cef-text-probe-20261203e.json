@@ -1,0 +1,132 @@
+{
+  "accepted": true,
+  "completed": true,
+  "visual_accepted": false,
+  "captures": [
+    {
+      "path": "output/cef-text-probe-20261203e/transform-visible-native-before.png",
+      "sha256": "af121448e22ae5edef0ab228e32db9a21bdf54bee461d4100987d65f7ca061c2",
+      "method": "Unedited actual diagnostic client-area Windows capture; window raised without activation"
+    },
+    {
+      "path": "output/cef-text-probe-20261203e/transform-visible.png",
+      "sha256": "51f76a5d0d300b2aaf81de48ebfbba3444d729776fac2598b1180ff543ca8c8f",
+      "method": "Unedited isolated CEF CDP bitmap"
+    },
+    {
+      "path": "output/cef-text-probe-20261203e/transform-visible-native-after.png",
+      "sha256": "af121448e22ae5edef0ab228e32db9a21bdf54bee461d4100987d65f7ca061c2",
+      "method": "Unedited actual diagnostic client-area Windows capture after CEF capture"
+    },
+    {
+      "path": "output/cef-text-probe-20261203e/transform-hidden-native-before.png",
+      "sha256": "0519dc84b3f3bad0cf41d21ba4c6d8e952cc4f978a2841fd3ec947521bcfdfab",
+      "method": "Unedited actual diagnostic client-area Windows capture; window raised without activation"
+    },
+    {
+      "path": "output/cef-text-probe-20261203e/transform-hidden.png",
+      "sha256": "30c6c19da72732b4a7f18b82d959ce03e16d97f20050f8f33f58cf1bc563eb7d",
+      "method": "Unedited isolated CEF CDP bitmap"
+    },
+    {
+      "path": "output/cef-text-probe-20261203e/transform-hidden-native-after.png",
+      "sha256": "0519dc84b3f3bad0cf41d21ba4c6d8e952cc4f978a2841fd3ec947521bcfdfab",
+      "method": "Unedited actual diagnostic client-area Windows capture after CEF capture"
+    },
+    {
+      "path": "output/cef-text-probe-20261203e/transform-visible-again-native-before.png",
+      "sha256": "94c702eb69497a2b3a84ba5720bc227c62d70ed7eff2cdba304445be159f49eb",
+      "method": "Unedited actual diagnostic client-area Windows capture; window raised without activation"
+    },
+    {
+      "path": "output/cef-text-probe-20261203e/transform-visible-again.png",
+      "sha256": "55ad06716249b9a6a0aa731dc3f33ab48dc5f2155afde0c65396b2e4eb244bcc",
+      "method": "Unedited isolated CEF CDP bitmap"
+    },
+    {
+      "path": "output/cef-text-probe-20261203e/transform-visible-again-native-after.png",
+      "sha256": "94c702eb69497a2b3a84ba5720bc227c62d70ed7eff2cdba304445be159f49eb",
+      "method": "Unedited actual diagnostic client-area Windows capture after CEF capture"
+    },
+    {
+      "path": "output/cef-text-probe-20261203e/transform-restored-native-before.png",
+      "sha256": "ace8e0866d7f6250dcf0f2b7da62d7b5959211c4b383cdeb3bb00d6c601ed723",
+      "method": "Unedited actual diagnostic client-area Windows capture; window raised without activation"
+    },
+    {
+      "path": "output/cef-text-probe-20261203e/transform-restored.png",
+      "sha256": "2f3b42f3520db2bcf197e5c082baffea13fad850c40c40b845ae6b504ec3857b",
+      "method": "Unedited isolated CEF CDP bitmap"
+    },
+    {
+      "path": "output/cef-text-probe-20261203e/transform-restored-native-after.png",
+      "sha256": "ace8e0866d7f6250dcf0f2b7da62d7b5959211c4b383cdeb3bb00d6c601ed723",
+      "method": "Unedited actual diagnostic client-area Windows capture after CEF capture"
+    }
+  ],
+  "states": [
+    {
+      "scale": 1.5,
+      "state": "visible",
+      "variant": "transform",
+      "status": "100.000 posições Gaia confirmadas na cena · J2016.0 TCB."
+    },
+    {
+      "scale": 1.5,
+      "state": "hidden",
+      "variant": "transform",
+      "status": "Camada Gaia oculta. O céu anterior será devolvido ao sair."
+    },
+    {
+      "scale": 1.5,
+      "state": "visible-again",
+      "variant": "transform",
+      "status": "Camada Gaia visível."
+    },
+    {
+      "scale": 1.5,
+      "state": "restored",
+      "variant": "transform",
+      "status": "Camada Gaia removida; as duas camadas anteriores do céu foram restauradas."
+    }
+  ],
+  "protected_sha256": {
+    "config/local-working-product.json": "847383f3bb3a64b40ad0e00dd4d750a8015ccdb6230890f297c100036aa268e1",
+    "output/session.json": "08c5ed7c8d8b07fcd806eb14d8671014621802e2fbb4b3b999fb64b15c118011",
+    "output/original-flow-hotfix-product0.31.1/gravity-sessions/latest.json": "f4875bc38975d5d93f438808707f9912354d79935644421699766cdb9bb2f854",
+    "output/original-flow-hotfix-product0.31.1/navigation/favorites.json": "ae655fc73c34d0682ba651db5cc3ea4c3238ad43994cac3e14a60cdc6b25d209"
+  },
+  "scope": "Only isolated official CEF127 sample OSR painting of frozen0322 HTML/CSS. Scripted states/font variants, no scientific backend or owner input path. No product acceptance.",
+  "argv": [
+    "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1\\tests\\cefclient\\Release\\cefclient.exe",
+    "--url=file:///C:/Users/Ian/cosmos2/output/cef-text-probe-source-v2/probe.html",
+    "--off-screen-rendering-enabled",
+    "--transparent-painting-enabled",
+    "--window-size=1440,900",
+    "--remote-debugging-port=8089",
+    "--no-sandbox",
+    "--no-activate",
+    "--cache-path=C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-20261203e\\cache",
+    "--disable-background-networking",
+    "--proxy-server=http://127.0.0.1:9"
+  ],
+  "pid": 24252,
+  "initial_metrics": [
+    1424,
+    670,
+    1
+  ],
+  "viewport": [
+    1438,
+    898,
+    1
+  ],
+  "source_sha256": {
+    "scripts/verify-cef-text-probe-v5.py": "a4cb27b750bbb71a6cbbeac36bd03714e9c1cab707a34ac877abc7efb2f4e165",
+    "evidence/cef-text-probe-build-20261203d.json": "e3c3fa1c8b2ebfe744428a4f92a2edd1d973baf12eaaaf22438597f67ce22a9d",
+    "output/cef-text-probe-source-v2/preparation.json": "0c9cb072e990b6e67fe230be31da1ab11a76607a2f0b661fc18c4e43fb953110",
+    "output/cef-text-probe-source-v2/probe.html": "da25d91d1124fdb955df824bbfd5557eea63a68d0cbc35ae234686f3587090b4"
+  },
+  "sample_exit": 0,
+  "owner_bytes_preserved": true
+}

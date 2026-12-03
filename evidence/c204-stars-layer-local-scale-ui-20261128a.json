@@ -1,0 +1,104 @@
+{
+  "accepted": true,
+  "completed": true,
+  "checks": [
+    {
+      "scale": 1,
+      "state": "idle",
+      "stable_text_mutations_over_1800ms": 0,
+      "bounds": {
+        "x": 49,
+        "y": 117.375,
+        "width": 268,
+        "height": 361.1875
+      }
+    },
+    {
+      "scale": 1,
+      "state": "ready",
+      "stable_text_mutations_over_1800ms": 0,
+      "bounds": {
+        "x": 49,
+        "y": 117.375,
+        "width": 268,
+        "height": 443.875
+      }
+    },
+    {
+      "scale": 1,
+      "state": "hidden",
+      "stable_text_mutations_over_1800ms": 0,
+      "bounds": {
+        "x": 49,
+        "y": 117.375,
+        "width": 268,
+        "height": 443.875
+      }
+    },
+    {
+      "scale": 1,
+      "state": "restored",
+      "stable_text_mutations_over_1800ms": 0,
+      "bounds": {
+        "x": 49,
+        "y": 117.375,
+        "width": 268,
+        "height": 380.375
+      }
+    },
+    {
+      "scale": 1.5,
+      "state": "idle",
+      "stable_text_mutations_over_1800ms": 0,
+      "bounds": {
+        "x": 73,
+        "y": 174.59375,
+        "width": 403,
+        "height": 538.390625
+      }
+    },
+    {
+      "scale": 1.5,
+      "state": "ready",
+      "stable_text_mutations_over_1800ms": 0,
+      "bounds": {
+        "x": 73,
+        "y": 174.59375,
+        "width": 403,
+        "height": 661.4375
+      }
+    },
+    {
+      "scale": 1.5,
+      "state": "hidden",
+      "stable_text_mutations_over_1800ms": 0,
+      "bounds": {
+        "x": 73,
+        "y": 174.59375,
+        "width": 403,
+        "height": 661.4375
+      }
+    },
+    {
+      "scale": 1.5,
+      "state": "restored",
+      "stable_text_mutations_over_1800ms": 0,
+      "bounds": {
+        "x": 73,
+        "y": 174.59375,
+        "width": 403,
+        "height": 567.1875
+      }
+    }
+  ],
+  "javascript_errors": [],
+  "native_user_flow_accepted": false,
+  "scope": "Only new panel polling repaint behavior in isolated actual Chromium100/150%, frozen layer states. MutationObserver proves no repeated text reconstruction. Not native paint or lifecycle re-test.",
+  "source_sha256": {
+    "scripts/verify-c204-stars-layer-local-scale-ui-v1.py": "f954e508be4ff4f2de455e5312a493c55c13508ad2e166b132847308ced201de",
+    "output/c204-stars-layer-staging-v4/app/ui/star-layer.js": "439fab9fceec0c1522a8d34b865041c6bcd1ae9e1b79760155130db2cc7a461f",
+    "output/c204-stars-layer-staging-v4/app/ui/index.html": "3ac47a4e06d1745692e8c42e562fe46cbb2336bc7bfbc0846080c0f186aa51aa",
+    "output/c204-stars-layer-staging-v4/app/ui/star-layer.css": "4bafc5667abb831696c6fa3b9e44b0d274247ebe32c462c2cfdee4136902ee1a",
+    "output/c204-stars-layer-staging-v4/preparation.json": "cbcc1fde874c35196f472bb48c05ab4d91ddbb247879f0cf2ca468be99636b70"
+  }
+}

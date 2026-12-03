@@ -1,0 +1,31 @@
+{
+  "accepted": false,
+  "completed": false,
+  "visual_accepted": false,
+  "captures": [],
+  "states": [],
+  "protected_sha256": {
+    "config/local-working-product.json": "847383f3bb3a64b40ad0e00dd4d750a8015ccdb6230890f297c100036aa268e1",
+    "output/session.json": "08c5ed7c8d8b07fcd806eb14d8671014621802e2fbb4b3b999fb64b15c118011",
+    "output/original-flow-hotfix-product0.31.1/gravity-sessions/latest.json": "f4875bc38975d5d93f438808707f9912354d79935644421699766cdb9bb2f854",
+    "output/original-flow-hotfix-product0.31.1/navigation/favorites.json": "ae655fc73c34d0682ba651db5cc3ea4c3238ad43994cac3e14a60cdc6b25d209"
+  },
+  "scope": "Only isolated official CEF127 sample OSR painting of frozen0322 HTML/CSS. Scripted states/font variants, no scientific backend or owner input path. No product acceptance.",
+  "argv": [
+    "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1\\tests\\cefclient\\Release\\cefclient.exe",
+    "--url=file:///C:/Users/Ian/cosmos2/output/cef-text-probe-source-v1/probe.html",
+    "--off-screen-rendering-enabled",
+    "--transparent-painting-enabled",
+    "--window-size=1440,900",
+    "--remote-debugging-port=8089",
+    "--no-sandbox",
+    "--no-activate",
+    "--cache-path=C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-20261203b\\cache",
+    "--disable-background-networking",
+    "--proxy-server=http://127.0.0.1:9"
+  ],
+  "pid": 17080,
+  "failure": "Traceback (most recent call last):\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\verify-cef-text-probe-v2.py\", line 76, in main\n    page.wait_for_function('innerWidth===1440&&innerHeight===900',timeout=10000)\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\cef_page_v2.py\", line 40, in wait_for_function\n    raise TimeoutError(expression)\nTimeoutError: (() => {try {return Boolean(innerWidth===1440&&innerHeight===900);}catch {return false;}})()\n",
+  "sample_exit": 0,
+  "owner_bytes_preserved": true
+}

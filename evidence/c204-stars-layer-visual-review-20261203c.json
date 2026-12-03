@@ -1,0 +1,17 @@
+{
+  "accepted": false,
+  "completed": true,
+  "functional_accepted": true,
+  "visual_delivery_accepted": false,
+  "source_sha256": {
+    "evidence/native-stars-software-20261203a.json": "abe6bba816aee316637f94c9f8d7f51dbe5e687deb17d614ab6e3ce62f597239",
+    "evidence/cef-renderer-observation-20261203c.json": "9353fb7652aaa26a8151f5b7edcdcb8ded6eab254e513d4572bc1782e05397da"
+  },
+  "reviewed_sha256": {
+    "output/native-stars-software-20261203a/1-5-visible-again-cef.png": "8d0d47977b91a3661a9d48cc481a4c33d69f368f657e1079c4bbd0520c7da858",
+    "output/native-stars-software-20261203a/1-5-restored-native-before.png": "def035a2004c4275e9c1e42695b121da21a8cd859c0eb2a56dffd83903404012",
+    "output/native-stars-software-20261203a/1-5-restored-cef.png": "780174d1475d03c9ba1fc46dd9b521201fd77eade90c0c3270c9edb72d6a500e"
+  },
+  "finding": "Chromium --disable-gpu confirmed all canvas/compositor/raster features in software/disabled; glRenderer Disabled.150% visible-again CEF still loses text, restored Windows-before loses the summary name and shared status prefix; subsequent CEF restored image repaints intact. The tested GPU paths do not explain or solve the defect. No GPU cause claim.",
+  "next_step": "Save/preserve0325 and return0311. Reduce transparent/offscreen Chromium text repaint to a separate diagnostic; do not repeat GPU flags or promote layer/selection."
+}

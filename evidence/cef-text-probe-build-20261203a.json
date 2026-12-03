@@ -1,0 +1,44 @@
+{
+  "accepted": false,
+  "completed": true,
+  "commands": [
+    {
+      "name": "configure",
+      "argv": [
+        "C:\\Users\\Ian\\cosmos2\\.tooling\\python\\Scripts\\cmake.exe",
+        "-S",
+        "C:\\Users\\Ian\\cosmos2\\build\\openspace\\modules\\webbrowser\\ext\\cef\\cef_binary_127.3.5+g114ea2a+chromium-127.0.6533.120_windows64",
+        "-B",
+        "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1",
+        "-G",
+        "Visual Studio 17 2022",
+        "-A",
+        "x64",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 14.391000000000076,
+      "log": "output/cef-text-probe-build-v1/configure.log",
+      "sha256": "508fac3df5975cb6542306d756c3c57d5d39bd927cbc5640760a309ece521f3b"
+    },
+    {
+      "name": "build",
+      "argv": [
+        "C:\\Users\\Ian\\cosmos2\\.tooling\\python\\Scripts\\cmake.exe",
+        "--build",
+        "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1",
+        "--config",
+        "Release",
+        "--target",
+        "cefclient",
+        "--parallel",
+        "6"
+      ],
+      "returncode": 1,
+      "elapsed_seconds": 25.375,
+      "log": "output/cef-text-probe-build-v1/build.log",
+      "sha256": "5c65d23e0f1fc590c3113498a7a0a07867e56fff5baf3708287c2729e73ab7d9"
+    }
+  ],
+  "scope": "Standalone official CEF sample only. No runtime, selection, owner session or scientific files modified."
+}

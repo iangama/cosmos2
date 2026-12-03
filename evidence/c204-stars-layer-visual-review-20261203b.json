@@ -1,0 +1,18 @@
+{
+  "accepted": false,
+  "completed": true,
+  "functional_accepted": true,
+  "visual_delivery_accepted": false,
+  "source_sha256": {
+    "evidence/native-stars-rasterization-20261203a.json": "b077ebea6e32c74ad86f569084758d1982f4a8234d1ba68e16c61fa64e147369",
+    "evidence/cef-renderer-observation-20261203b.json": "dbcfcca4fb1f6096b37634501547fff2e97613d0620a80643417d160ae80fee6"
+  },
+  "reviewed_sha256": {
+    "output/native-stars-rasterization-20261203a/1-visible-again-cef.png": "3ed64fbeb886c47374b59a52fea7a64985737384b4c849e0ca415fe1bbe2152f",
+    "output/native-stars-rasterization-20261203a/1-5-hidden-native-before.png": "9f98e09b505f40b76744a76c2909b992f30b2b328e8eb7af2f16268089411da2",
+    "output/native-stars-rasterization-20261203a/1-5-visible-again-cef.png": "fcb74bf3a1daf27ce9b0b1d42d78a3fcb366bef0434bc9e96a5fbdac4c292c8c",
+    "output/native-stars-rasterization-20261203a/1-5-visible-again-native-after.png": "54107d24327920351fc0195db7e57c46704fb6fc7a465453f40a7216625a56b5"
+  },
+  "finding": "Chromium confirms rasterization disabled_software while GPU compositing enabled.150% visible-again CEF still loses the status prefix and capture-image text. Windows-after can repaint intact. CPU rasterization alone does not solve observed missing glyphs. No cause attribution beyond tested state.",
+  "next_step": "PreserveSave0324. Separate unchanged-app candidate with Chromium --disable-gpu; confirm compositor and raster status before repeating only affected native pixels. Baseline0311 preserved03c for rollback."
+}
