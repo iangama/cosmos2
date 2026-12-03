@@ -1,0 +1,6 @@
+{
+  "accepted": false,
+  "completed": true,
+  "image_sha256": "bc948340479f57358bff3cafbf8bfd2bc18e2de52211154f80b5be622cd7b364",
+  "finding": "--disable-lcd-text still loses summary name and shared status prefix on ordinary native restore. No LCD-text workaround accepted."
+}

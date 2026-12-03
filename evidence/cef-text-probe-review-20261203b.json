@@ -1,0 +1,11 @@
+{
+  "accepted": false,
+  "completed": true,
+  "visual_delivery_accepted": false,
+  "reviewed_sha256": {
+    "output/cef-text-probe-20261203e/transform-visible-again-native-before.png": "94c702eb69497a2b3a84ba5720bc227c62d70ed7eff2cdba304445be159f49eb",
+    "output/cef-text-probe-20261203e/transform-restored-native-before.png": "ace8e0866d7f6250dcf0f2b7da62d7b5959211c4b383cdeb3bb00d6c601ed723"
+  },
+  "finding": "Replacing whole-body CSS zoom by transform scale in the isolated CEF127 document still loses the summary name and shared status prefix in restored native-before. Do not carry this global CSS change into product staging.",
+  "next_step": "Compare Alloy bootstrap using the same official CEF127 sample and original document, paired native/CEF captures. Owner0311 preserved."
+}

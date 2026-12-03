@@ -1,0 +1,61 @@
+{
+  "accepted": true,
+  "completed": true,
+  "candidate": "0.32.6",
+  "selected": true,
+  "session": {
+    "app": 37772,
+    "server": 26628,
+    "launcher": 37516,
+    "runtime": "C:\\Users\\Ian\\cosmos2\\.runtime-is4-stream",
+    "runtimeVariant": "is4-stream",
+    "runtimeSelectionReason": "Local-working-product-0.32.6-functional-review",
+    "serverScript": "C:\\Users\\Ian\\cosmos2\\output\\original-flow-hotfix-product0.32.6\\app\\server.py",
+    "storage": "C:\\Users\\Ian\\cosmos2\\output\\original-flow-hotfix-product0.32.6\\gravity-sessions",
+    "started": "2026-12-03T16:24:37Z",
+    "launcher_script": "C:\\Users\\Ian\\cosmos2\\scripts\\launch-working-cosmos2-v17.py",
+    "localWorkingProduct": true,
+    "localProductVersion": "0.32.6",
+    "is6ExpandedJourneyCandidate": true,
+    "is6LayersCandidate": true,
+    "is6SpatialImportCandidate": true,
+    "is6LayerImportCandidate": true,
+    "is6PlanetNavigationCandidate": true,
+    "is6PrincipalMoonsCandidate": true,
+    "is6Dynamics16Candidate": true,
+    "gaiaDataBrowserCandidate": true,
+    "promoted": false,
+    "offline": false,
+    "coldCache": false,
+    "cache": null
+  },
+  "admissions_sha256": {
+    "evidence/native-stars-layer-text-20261203b.json": "ec73432676ba8657e35594d6f45b2734a4d53f9323deb58f1ded7aa31e0eb6a5",
+    "evidence/working-stars-layer-entry-20261203h.json": "48d5c573d4208be3c3a0859bde207cdb6d21935909315d67574f33a8e3cbbc9f",
+    "evidence/native-text-review-audit-20261203a.json": "42357ffbcbd725e71c56cfcdb83052302c75e0b25588902ef8c66681dfcd1467",
+    "C2-04-ESTRELAS-PINTURA-ERRATA-20261203.md": "20995fc17ab298c81977fd2e328ca796ff3fa9ad268eeb65e6220dedfce0edd0",
+    "output/original-flow-hotfix-product0.32.6/build-manifest.json": "0d812fb073138499cd6a8142b4d8f46d557f6bb4d4b8b2b8bf7847e27b067720",
+    "evidence/native-working-stars-layer-20261128a.json": "e89ec167965adfdcbe92e5e7103d759e31c5243a857afdcfdf4320e7fb34a34b",
+    "evidence/native-working-stars-layer-size-20261128a.json": "761c1d2f4fade68c2bb3f4a61e49c62a10669dd423b857e711dc33d122353498"
+  },
+  "entry_sha256": {
+    "Iniciar-Cosmos2.cmd": "527114e80a6542d6ff768384353fa266836ede3bfe7879301b21339b2694463e",
+    "Abrir-Planetas.cmd": "527114e80a6542d6ff768384353fa266836ede3bfe7879301b21339b2694463e",
+    "Abrir-Planetas-e-Luas.cmd": "527114e80a6542d6ff768384353fa266836ede3bfe7879301b21339b2694463e",
+    "config/local-working-product.json": "a6366201110e89ed9513617190157ecf50cce796e9402c59078b335faf4d3572"
+  },
+  "source_relation": "app/data byte-identical to0322; no renderer, browser flag, CSS or scientific change.",
+  "delivered": [
+    "Original3cmd start/reuse one native session; normal Load returns saved4-body phase.",
+    "Actual Windows mouse catalogue→Gaia panel→load/hide/show/restore→catalogue→Atlas100/150%.",
+    "Native count100000; phase/camera/epoch/rate/sky/favorites guarded during journey.",
+    "Independent full-string OCR150%; small100% OCR limitations retained alongside exact DOM/native checks.",
+    "Original28a error/retry and corrected native angular display sizing retained, unchanged source."
+  ],
+  "limits": [
+    "New process after saved baseline shutdown, not continuity of old process.",
+    "No point picking, individual stellar selection, travel, propagated coordinates or new layer performance profile.",
+    "C2-04 partial; V1=7/21; final integrated visualization pendingC2-16/17."
+  ],
+  "next_step": "Integrate isolated selection source-v2 into separate HTTP/UI staging, mutual instrument/layer guards, then native worldPosition/local view and owner-path acceptance."
+}

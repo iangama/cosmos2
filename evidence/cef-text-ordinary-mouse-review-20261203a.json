@@ -1,0 +1,9 @@
+{
+  "accepted": false,
+  "completed": true,
+  "reviewed_sha256": {
+    "output/cef-text-ordinary-mouse-20261203a/visible-again.png": "6f8825f0cfe99c37e6bf6b6922c1f6cacef7fb8eab8c3778bba22f9a5ec57208",
+    "output/cef-text-ordinary-mouse-20261203a/restored.png": "c2da422bfc706929b6966656e5263042c1980dfacf7967a2723257ba06ecc285"
+  },
+  "finding": "Without remote debugging or CDP connection, genuine Windows mouse hide/show/restore still reproduces missing summary name and shared status prefix in restored screenshot. Visible-again intact. The defect is not contingent on CDP or injected actions. Owner0311 bytes protected."
+}

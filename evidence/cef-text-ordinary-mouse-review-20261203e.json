@@ -1,0 +1,6 @@
+{
+  "accepted": false,
+  "completed": true,
+  "image_sha256": "aed70460302ab10e2c89d1e440360402a9a11f220e64618df02a0dfc9e7844df",
+  "finding": "--disable-skia-runtime-opts still fails the no-CDP native mouse restored frame: dynamic status and summary text missing. No scalar-Skia workaround accepted."
+}

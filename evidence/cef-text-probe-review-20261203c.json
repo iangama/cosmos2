@@ -1,0 +1,10 @@
+{
+  "accepted": false,
+  "completed": true,
+  "reviewed_sha256": {
+    "output/cef-text-probe-20261203f/original-hidden-native-before.png": "9f6c286d852f5ec04837396c3aedff40902c64951227eed3a29e936e9e97995f",
+    "output/cef-text-probe-20261203f/original-visible-again-native-before.png": "94784aa966970d66ab03e226f8108b0fbd67978b23c9505a41ed77d1d24cc83d",
+    "output/cef-text-probe-20261203f/original-restored-native-before.png": "667e557502870e93bf0f07eae9141b4b1ec242081c695f0cde2144aafcc26c49"
+  },
+  "finding": "Alloy bootstrap also loses the shared status prefix in visible-again native-before, though restored is intact. No bootstrap fix accepted. Check no-debugging ordinary-mouse sample before changing production renderer."
+}

@@ -1,0 +1,10 @@
+{
+  "accepted": false,
+  "completed": true,
+  "reviewed_sha256": {
+    "output/cef-text-ordinary-mouse-20261203c/hidden.png": "c06b2825217019aec34635c6528c6462f286022e36fd9c09123de7ec060e7640",
+    "output/cef-text-ordinary-mouse-20261203c/visible-again.png": "b06911b25b913d335ff04d5cd4ab7e9d2c500c8c1a4146b87962d652a325e9c1",
+    "output/cef-text-ordinary-mouse-20261203c/restored.png": "992d6bf3ab7971fa3d2aebd7a674b96a260bed9348070d9c8c3eba299b45c90e"
+  },
+  "finding": "Opaque-body variant still loses summary/status prefix in hidden and visible-again, although restored is intact. Transparency alone is not established as necessary for this defect; no opaque workaround accepted."
+}

@@ -1,0 +1,120 @@
+{
+  "accepted": true,
+  "completed": true,
+  "cases": [
+    {
+      "image": "output/native-stars-local-scale-20261203b/1-5-restored-native-before.png",
+      "sha256": "b14e535242f15a1ea0a04e52e97080ebf12d911413038878d7791a2a4f9eefd7",
+      "original_receipt": "evidence/native-stars-local-scale-20261203b.json",
+      "ocr_receipt": "evidence/screenshot-ocr-20261203a.json",
+      "ocr_sha256": "4bb3094c3442a8efa16a7a92b25634ff79a936bb1719cc90065a6d976b512ba8",
+      "expected": [
+        "Estrelas Gaia DR3",
+        "Camada Gaia removida",
+        "Exibir posições Gaia",
+        "Capturar imagem"
+      ],
+      "unconfirmed": [],
+      "text_complete": true
+    },
+    {
+      "image": "output/native-stars-software-20261203a/1-5-visible-again-cef.png",
+      "sha256": "8d0d47977b91a3661a9d48cc481a4c33d69f368f657e1079c4bbd0520c7da858",
+      "original_receipt": "evidence/native-stars-software-20261203a.json",
+      "ocr_receipt": "evidence/screenshot-ocr-20261203b.json",
+      "ocr_sha256": "241868298c25ab3546019bbcdf6aa7ad345c8b8cad9ed2c1495217de8877003d",
+      "expected": [
+        "Estrelas Gaia DR3",
+        "Camada Gaia visível",
+        "Exibir posições Gaia",
+        "Capturar imagem"
+      ],
+      "unconfirmed": [],
+      "text_complete": true
+    },
+    {
+      "image": "output/cef-text-ordinary-mouse-20261203g/restored.png",
+      "sha256": "366bf567ad5f232a9eba72200028a449f26b5b60290a78029d6a41ef1945bcad",
+      "original_receipt": "evidence/cef-text-ordinary-mouse-20261203g.json",
+      "ocr_receipt": "evidence/screenshot-ocr-20261203c.json",
+      "ocr_sha256": "8283fa2773def8f4bea1a0c390fef3a7559f30ddbc5f90cf536414edcab6aa42",
+      "expected": [
+        "Estrelas Gaia DR3",
+        "Camada Gaia removida",
+        "Exibir posições Gaia",
+        "Capturar imagem"
+      ],
+      "unconfirmed": [],
+      "text_complete": true
+    },
+    {
+      "image": "output/cef-text-ordinary-mouse-20261203a/restored.png",
+      "sha256": "c2da422bfc706929b6966656e5263042c1980dfacf7967a2723257ba06ecc285",
+      "original_receipt": "evidence/cef-text-ordinary-mouse-20261203a.json",
+      "ocr_receipt": "evidence/screenshot-ocr-20261203d.json",
+      "ocr_sha256": "92cca4495e324e25e13d3dfe1e1ab6610f5e682ed0bac30160a34c2a97a66757",
+      "expected": [
+        "Estrelas Gaia DR3",
+        "Camada Gaia removida",
+        "Exibir posições Gaia",
+        "Capturar imagem"
+      ],
+      "unconfirmed": [],
+      "text_complete": true
+    },
+    {
+      "image": "output/native-stars-layer-paint-20261128c/1-5-restored-after-2s.png",
+      "sha256": "b24dc1f1228d1031ceedeed090a7b0f766a9d63c54f56626ce1ebfd6b23e5dee",
+      "original_receipt": "evidence/native-stars-layer-paint-20261128c.json",
+      "ocr_receipt": "evidence/screenshot-ocr-20261203e.json",
+      "ocr_sha256": "73bc3118ca1bfb829237801386d387d7846d499ef7f20d81916430ba048f8bb2",
+      "expected": [
+        "Estrelas Gaia DR3",
+        "Camada Gaia removida",
+        "Exibir posições Gaia",
+        "Capturar imagem"
+      ],
+      "unconfirmed": [],
+      "text_complete": true
+    },
+    {
+      "image": "output/native-stars-layer-paint-20261128c/1-5-visible-again-after-2s.png",
+      "sha256": "986797d0a73cfc4ea4129ae8f61d4151b4e570801be44e1ff6803ed5499a2291",
+      "original_receipt": "evidence/native-stars-layer-paint-20261128c.json",
+      "ocr_receipt": "evidence/screenshot-ocr-20261203f.json",
+      "ocr_sha256": "df650fcee66198702541c0c5956efb632f8436502a45fbf4e1270b1dd174b46d",
+      "expected": [
+        "Estrelas Gaia DR3",
+        "Camada Gaia visível",
+        "Exibir posições Gaia",
+        "Capturar imagem"
+      ],
+      "unconfirmed": [],
+      "text_complete": true
+    }
+  ],
+  "protected_sha256": {
+    "config/local-working-product.json": "847383f3bb3a64b40ad0e00dd4d750a8015ccdb6230890f297c100036aa268e1",
+    "output/session.json": "08c5ed7c8d8b07fcd806eb14d8671014621802e2fbb4b3b999fb64b15c118011",
+    "output/original-flow-hotfix-product0.31.1/gravity-sessions/latest.json": "f4875bc38975d5d93f438808707f9912354d79935644421699766cdb9bb2f854",
+    "output/original-flow-hotfix-product0.31.1/navigation/favorites.json": "ae655fc73c34d0682ba651db5cc3ea4c3238ad43994cac3e14a60cdc6b25d209"
+  },
+  "scope": "Read original unedited PNG files, verify hashes against capture receipts, run independent Windows.Media.Ocr and compare raw pixels. Audits specific prior claims of missing text; no product/code/renderer change, no new owner journey or scientific acceptance.",
+  "summary_name_pixels": {
+    "box": [
+      93,
+      223,
+      248,
+      247
+    ],
+    "hidden_image_sha256": "2e3b8b9832c9f9f2613f6a28e2b062b1d9dd178b1f4a6a14e2f88e9e04a0b13e",
+    "restored_image_sha256": "366bf567ad5f232a9eba72200028a449f26b5b60290a78029d6a41ef1945bcad",
+    "identical": true,
+    "bright_pixels": 790
+  },
+  "source_sha256": {
+    "scripts/verify-native-text-review-v1.py": "9b9e577b29a82617551a57415de541eaf76ce2444c1eeff5dd00660d0d996c08",
+    "scripts/read-native-screenshot-text-v3.ps1": "9c3505f408c5fb8738add60cd7ae4cdeba010296275568c1656623f5dbbbf437"
+  },
+  "finding": "Original PNG text presence is independently measurable; prior visual interpretations must yield to these specific OCR/hash/pixel results. Matching summary-name pixels cannot establish disappearance in restored frame. Broader visual/functional acceptance still requires the original product journey."
+}

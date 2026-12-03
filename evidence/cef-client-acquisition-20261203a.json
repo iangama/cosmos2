@@ -1,0 +1,72 @@
+{
+  "accepted": true,
+  "completed": true,
+  "index_url": "https://cef-builds.spotifycdn.com/index.json",
+  "index_sha256": "cc74f4b2f4455c34d6a39ba00ef599e44f7b90f93f6042f1dc847a10d989932f",
+  "publisher_version": {
+    "cef_version": "158.0.7+g8900448+chromium-158.0.8127.108",
+    "channel": "stable",
+    "chromium_version": "158.0.8127.108",
+    "files": [
+      {
+        "last_modified": "2026-12-03T06:06:49.027000Z",
+        "name": "cef_binary_158.0.7+g8900448+chromium-158.0.8127.108_windows64_signed.tar.xz",
+        "sha1": "4fa981d4e0ca96554fa055845651cf75155a3bd1",
+        "size": 145473732,
+        "type": "signed"
+      },
+      {
+        "last_modified": "2026-12-03T06:06:38.924000Z",
+        "name": "cef_binary_158.0.7+g8900448+chromium-158.0.8127.108_windows64_tools.tar.bz2",
+        "sha1": "0f6e7cc96a7ceefdeb5c21a016ed0b5dd60f29ca",
+        "size": 223124716,
+        "type": "tools"
+      },
+      {
+        "last_modified": "2026-12-03T06:06:14.355000Z",
+        "name": "cef_binary_158.0.7+g8900448+chromium-158.0.8127.108_windows64_release_symbols.tar.bz2",
+        "sha1": "fbfc5e207f64329297fcd42f81bfebb89d68560a",
+        "size": 931203555,
+        "type": "release_symbols"
+      },
+      {
+        "last_modified": "2026-12-03T06:04:54.922000Z",
+        "name": "cef_binary_158.0.7+g8900448+chromium-158.0.8127.108_windows64_minimal.tar.bz2",
+        "sha1": "2b5634cb982bdac9463a161e009240fcb2601726",
+        "size": 181219954,
+        "type": "minimal"
+      },
+      {
+        "last_modified": "2026-12-03T06:04:31.532000Z",
+        "name": "cef_binary_158.0.7+g8900448+chromium-158.0.8127.108_windows64_debug_symbols.tar.bz2",
+        "sha1": "10830dded8a17a9a14d9dfe7a769c4a9292b7d9d",
+        "size": 1027838865,
+        "type": "debug_symbols"
+      },
+      {
+        "last_modified": "2026-12-03T06:02:39.123000Z",
+        "name": "cef_binary_158.0.7+g8900448+chromium-158.0.8127.108_windows64_client.tar.bz2",
+        "sha1": "98dcc87ef261ada3c5ebbaf9bd4b8a65d096713f",
+        "size": 178833414,
+        "type": "client"
+      },
+      {
+        "last_modified": "2026-12-03T06:02:26.507000Z",
+        "name": "cef_binary_158.0.7+g8900448+chromium-158.0.8127.108_windows64.tar.bz2",
+        "sha1": "b6d85537648a55226a158301d9f9668d3fd027fc",
+        "size": 371287712,
+        "type": "standard"
+      }
+    ],
+    "sandbox_compat": "289b33a8be8a12a3"
+  },
+  "download_url": "https://cef-builds.spotifycdn.com/cef_binary_158.0.7%2Bg8900448%2Bchromium-158.0.8127.108_windows64_client.tar.bz2",
+  "publisher_sha1": "98dcc87ef261ada3c5ebbaf9bd4b8a65d096713f",
+  "archive_sha256": "c366b8ddbf10458cb77640a0050f5ee2248eb6f562152c9ddb8e770ed22dd55c",
+  "bytes": 178833414,
+  "executable": ".tooling/cef-text-clients/client-158.0.8127.108/cef_binary_158.0.7+g8900448+chromium-158.0.8127.108_windows64_client/Release/cefclient.exe",
+  "executable_sha256": "d7a441c1671c4a580b0aca064949a3e4403854ef0104b6b6df2ed32f1b0394d0",
+  "libcef_sha256": "75d159c9ed66a0425742e417a9dbda917dc521f9a4275c51c6a9b1690cd23184",
+  "script_sha256": "ad75e7336088f93c26a164e7532e755f32e0cb506213496670fb407b16fbb64d",
+  "scope": "Official prebuilt Windows64 stable CEF demo, publisher checksum verified, isolated .tooling directory. Comparison only; no OpenSpace source/build/runtime/product/dependency upgrade or new scientific acceptance."
+}

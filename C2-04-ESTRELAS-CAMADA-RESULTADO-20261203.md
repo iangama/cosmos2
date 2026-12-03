@@ -1,3 +1,23 @@
+## Entrega local confirmada depois da errata
+
+A candidata0.32.6 mantém app/data idênticos à0.32.2 e o navegador padrão.
+O recibo c204-stars-layer-delivery-20261203a consolida os três atalhos e a
+jornada por mouse em100/150%:carregar100mil pontos,ocultar,exibir,restaurar
+céu e voltar aoAtlas. Fase/câmera/época/ritmo/céu/favoritos foram guardados
+durante a jornada. A fase salva de quatro corpos foi carregada no processo
+novo; não há alegação de continuidade do processo encerrado.
+
+A auditoria OCR150% confirmou as mensagens e rótulos completos. Em100%,
+a transcrição OCR de texto pequeno é imperfeita; os registros conservam essa
+limitação e as verificações exatas de DOM/contagem nativa/controles comuns.
+Não foi aplicada correção de GPU,CSS,CEF ou física. A errata abaixo corrige
+as antigas interpretações visuais; os artefatos históricos permanecem.
+
+Ainda faltam seleção/vista local,perfil próprio da camada e demais recortes
+C2-04. Próximo:HTTP/UI da seleção isolada-v2,guardas mútuas e aceite nativo.
+
+A interpretação de textos ausentes abaixo é histórica e foi corrigida em [C2-04-ESTRELAS-PINTURA-ERRATA-20261203.md](C2-04-ESTRELAS-PINTURA-ERRATA-20261203.md). Consulte a auditoria independente antes de usar as recusas visuais.
+
 # Camada Gaia — pintura nativa em 03/12
 
 A candidata 0.32.3 preserva os 150 módulos Python, dados, CSV e comportamento

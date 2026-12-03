@@ -1,0 +1,6 @@
+{
+  "accepted": false,
+  "completed": true,
+  "image_sha256": "202868a0363cf210d0b063da205ee05f2290eebaa91fe1a3fffc5b6c055170d0",
+  "finding": "Fresh inline spans for status/badge/summary-name still fail in native no-CDP restored frame, now losing the dynamic text entirely. Do not integrate this DOM workaround."
+}

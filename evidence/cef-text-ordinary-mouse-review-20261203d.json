@@ -1,0 +1,6 @@
+{
+  "accepted": false,
+  "completed": true,
+  "image_sha256": "55b0d83769ae23ec02bb3e6d1365dff307dd9337b43b176d9132f0123a39bdd0",
+  "finding": "--disable-partial-raster, present in CEF127 binary and passed to official sample, still shows missing summary/status prefix in restored native screenshot. No partial-raster workaround accepted."
+}

@@ -1,0 +1,103 @@
+{
+  "accepted": true,
+  "completed": true,
+  "visual_accepted": false,
+  "pid": 36400,
+  "created": 1796313867.2010722,
+  "executable": "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1\\tests\\cefclient\\Release\\cefclient.exe",
+  "argv": [
+    "C:\\Users\\Ian\\cosmos2\\output\\cef-text-probe-build-v1\\tests\\cefclient\\Release\\cefclient.exe",
+    "--url=file:///C:/Users/Ian/cosmos2/output/cef-text-ordinary-mouse-20261203b/probe.html",
+    "--off-screen-rendering-enabled",
+    "--transparent-painting-enabled",
+    "--no-sandbox",
+    "--off-screen-frame-rate=60",
+    "--cache-path=C:\\Users\\Ian\\cosmos2\\output\\cef-text-ordinary-mouse-20261203b\\cache",
+    "--disable-background-networking",
+    "--proxy-server=http://127.0.0.1:9"
+  ],
+  "variant": "nodes",
+  "actions": [
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "hidden",
+      "x": 109,
+      "y": 674
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "visible-again",
+      "x": 109,
+      "y": 674
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "restored",
+      "x": 268,
+      "y": 720
+    },
+    {
+      "input": "Windows keyboard",
+      "key": 115,
+      "ctrl": false,
+      "alt": true,
+      "scancode": 62,
+      "extended": false
+    }
+  ],
+  "captures": [
+    {
+      "path": "output/cef-text-ordinary-mouse-20261203b/initial-visible.png",
+      "size": [
+        1440,
+        924
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "89036daac8ae8a7ea19e94547c6dc78476cbba62dcb5fed549927b3b93eb1ae7"
+    },
+    {
+      "path": "output/cef-text-ordinary-mouse-20261203b/hidden.png",
+      "size": [
+        1440,
+        924
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "14c8694f227ea0c354227a3fad66625675f3055cdc58a4ae9d66b5beb6c2f5e4"
+    },
+    {
+      "path": "output/cef-text-ordinary-mouse-20261203b/visible-again.png",
+      "size": [
+        1440,
+        924
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "060f400943f6f19742910289b44e56465089d1b54d4e591351051e215af4af1f"
+    },
+    {
+      "path": "output/cef-text-ordinary-mouse-20261203b/restored.png",
+      "size": [
+        1440,
+        924
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "202868a0363cf210d0b063da205ee05f2290eebaa91fe1a3fffc5b6c055170d0"
+    }
+  ],
+  "protected_sha256": {
+    "config/local-working-product.json": "847383f3bb3a64b40ad0e00dd4d750a8015ccdb6230890f297c100036aa268e1",
+    "output/session.json": "08c5ed7c8d8b07fcd806eb14d8671014621802e2fbb4b3b999fb64b15c118011",
+    "output/original-flow-hotfix-product0.31.1/gravity-sessions/latest.json": "f4875bc38975d5d93f438808707f9912354d79935644421699766cdb9bb2f854",
+    "output/original-flow-hotfix-product0.31.1/navigation/favorites.json": "ae655fc73c34d0682ba651db5cc3ea4c3238ad43994cac3e14a60cdc6b25d209"
+  },
+  "source_sha256": {
+    "output/cef-text-probe-source-v1/probe.html": "a200eeeea62488fa1fcd311b4dc4b24189b6b6ce92d03471311f5bdf7be553cd",
+    "output/cef-text-ordinary-mouse-20261203b/probe.html": "f1be46108ee827199b379ebfabc433d47b8bffdc3e36718b7e44aa63c7457a8a",
+    "scripts/cef-text-ordinary-mouse-v2.py": "880fe8c7c70cd82bcef039dca18fc6eede1d9ac6c4086ad751b97ffe2d5236f9"
+  },
+  "scope": "Official standalone CEF127, original CSS and frozen fake layer states with normal HTML onclick listeners. Windows input/screenshots only; no CDP connection, JS injection, scientific backend or owner product acceptance.",
+  "owner_bytes_preserved": true,
+  "sample_exit": 0
+}
