@@ -1,0 +1,88 @@
+{
+  "accepted": false,
+  "completed": true,
+  "installed": false,
+  "native_user_flow_accepted": false,
+  "checks": [
+    {
+      "name": "compose-mass-and-impulse-1",
+      "passed": true
+    },
+    {
+      "name": "panel-layout-collapse-keyboard-and-reference-route-1",
+      "passed": true
+    },
+    {
+      "name": "compose-mass-and-impulse-1.5",
+      "passed": true
+    },
+    {
+      "name": "panel-layout-collapse-keyboard-and-reference-route-1.5",
+      "passed": true
+    },
+    {
+      "name": "frozen-reference-restoration-remains-scrollable-at150",
+      "passed": false,
+      "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ 'false'\n- 'true'",
+      "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'false'\n- 'true'\n    at fixture.snapshots.layers.recovery_required (/mnt/c/Users/Ian/cosmos2/scripts/verify-creative-laboratory-ui-v3.cjs:136:12)\n    at async test (/mnt/c/Users/Ian/cosmos2/scripts/verify-creative-laboratory-ui-v3.cjs:101:5)\n    at async main (/mnt/c/Users/Ian/cosmos2/scripts/verify-creative-laboratory-ui-v3.cjs:131:3)",
+      "page_errors": []
+    },
+    {
+      "name": "domain-error-retains-list-and-recovers",
+      "passed": true
+    },
+    {
+      "name": "saved-starting-point-restores-scene-and-retains-draft",
+      "passed": true
+    },
+    {
+      "name": "frozen-reference-close-preserves-phase-before-resume",
+      "passed": true
+    },
+    {
+      "name": "reference-restoration-change-stops-resume-and-explains-recovery",
+      "passed": true
+    },
+    {
+      "name": "in-flight-composition-disables-repeat-but-tabs-remain-usable",
+      "passed": true
+    },
+    {
+      "name": "atlas-copy-saves-current-scene-before-replacement",
+      "passed": true
+    }
+  ],
+  "captures": [
+    {
+      "path": "output/creative-laboratory-ui-20261203c/composed-1.png",
+      "sha256": "feb52dd6f4aa9ef4f47ee0b67b8fd63ebeb634255eb6010fcc5c42027849f7f1"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261203c/references-1.png",
+      "sha256": "8011e6a4743b8bbf80311ddd931b5874f0080d921f25170f979259d4113d23f1"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261203c/composed-1.5.png",
+      "sha256": "8e148c35e3b5e7c5c428349396dcb5e5cf638fcd22d6c15637663808e0c49585"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261203c/references-1.5.png",
+      "sha256": "a1562b69619cd77cf0538a98d904aa34257e3430b4ab008762a1bd69944fae86"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261203c/frozen-reference-restoration-remains-scrollable-at150-failure.png",
+      "sha256": "68c2f5628c7128a56332bd4d574559c4699ee5f0253c2b67a9e53948990e9f4f"
+    }
+  ],
+  "sources_sha256": {
+    "scripts/verify-creative-laboratory-ui-v3.cjs": "850243f9dbfcb7860ecb35a48f64ed2baa2078e18398a91e527bb99213180dcf",
+    "output/creative-laboratory-ui-staging-v3/app/ui/index.html": "d5e6bbca15b5904c6be61f6c1da6174eb12907646cc94916311ca902c526dae2",
+    "output/creative-laboratory-ui-staging-v3/app/ui/laboratory.js": "8982be6ffc241095237e2ee91c2f95e2b566f4be73fea2ee9789a5933fec00ca",
+    "output/creative-laboratory-ui-staging-v3/app/ui/laboratory.css": "a5ba26abde27a883985a63bff34e2f337bc7d16daf93eae403f6df974eb667df",
+    "output/creative-laboratory-ui-staging-v3/app/ui/reference-panels.js": "aba2cc3631143413703e8ea465d239ef6c550912e1016c3c28b3cf01c685f0a9",
+    "output/creative-laboratory-ui-staging-v3/app/ui/is6-spatial.js": "0fe52918c8461fb161098533e4d4bf1894364e2366b9c8d74cbb8e614454706d",
+    "output/creative-laboratory-ui-staging-v3/app/ui/is6-layers.js": "20de4bd52795960fbef010b73b272a81c29808129f5c2781581ec61f39161cad",
+    "output/creative-laboratory-ui-staging-v3/app/ui/option-controls.js": "5da97aa96e18f08c01fde7e5754adcf0832aa1dde2b71d5a4eb5bdd0e7e19050"
+  },
+  "scope": "Isolated Chromium with actual prepared UI and controlled HTTP phase/reference fixtures. No native scene, physical computation, original shortcut or delivered-product acceptance."
+}

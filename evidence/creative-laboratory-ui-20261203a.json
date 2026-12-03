@@ -1,0 +1,89 @@
+{
+  "accepted": false,
+  "completed": true,
+  "installed": false,
+  "native_user_flow_accepted": false,
+  "checks": [
+    {
+      "name": "compose-mass-and-impulse-1",
+      "passed": false,
+      "error": "The input did not match the regular expression /mudou/. Input:\n\n'Combinação aplicada. Prepare novamente para montar outra variação.'\n",
+      "stack": "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /mudou/. Input:\n\n'Combinação aplicada. Prepare novamente para montar outra variação.'\n\n    at /mnt/c/Users/Ian/cosmos2/scripts/verify-creative-laboratory-ui-v1.cjs:117:96\n    at async test (/mnt/c/Users/Ian/cosmos2/scripts/verify-creative-laboratory-ui-v1.cjs:101:5)\n    at async main (/mnt/c/Users/Ian/cosmos2/scripts/verify-creative-laboratory-ui-v1.cjs:109:5)",
+      "page_errors": []
+    },
+    {
+      "name": "panel-layout-collapse-keyboard-and-reference-route-1",
+      "passed": false,
+      "error": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#workspace-reopen')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" id=\"workspace-reopen\" aria-expanded=\"false\" aria-controls=\"lab-panel\">Abrir laboratório</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <html lang=\"pt-BR\">…</html> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <html lang=\"pt-BR\">…</html> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    8 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <html lang=\"pt-BR\">…</html> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n",
+      "stack": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#workspace-reopen')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" id=\"workspace-reopen\" aria-expanded=\"false\" aria-controls=\"lab-panel\">Abrir laboratório</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <html lang=\"pt-BR\">…</html> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <html lang=\"pt-BR\">…</html> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    8 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <html lang=\"pt-BR\">…</html> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\n    at /mnt/c/Users/Ian/cosmos2/scripts/verify-creative-laboratory-ui-v1.cjs:122:149\n    at async test (/mnt/c/Users/Ian/cosmos2/scripts/verify-creative-laboratory-ui-v1.cjs:101:5)\n    at async main (/mnt/c/Users/Ian/cosmos2/scripts/verify-creative-laboratory-ui-v1.cjs:120:5)",
+      "page_errors": []
+    },
+    {
+      "name": "compose-mass-and-impulse-1.5",
+      "passed": false,
+      "error": "The input did not match the regular expression /mudou/. Input:\n\n'Combinação aplicada. Prepare novamente para montar outra variação.'\n",
+      "stack": "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /mudou/. Input:\n\n'Combinação aplicada. Prepare novamente para montar outra variação.'\n\n    at /mnt/c/Users/Ian/cosmos2/scripts/verify-creative-laboratory-ui-v1.cjs:117:96\n    at async test (/mnt/c/Users/Ian/cosmos2/scripts/verify-creative-laboratory-ui-v1.cjs:101:5)\n    at async main (/mnt/c/Users/Ian/cosmos2/scripts/verify-creative-laboratory-ui-v1.cjs:109:5)",
+      "page_errors": []
+    },
+    {
+      "name": "panel-layout-collapse-keyboard-and-reference-route-1.5",
+      "passed": false,
+      "error": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#workspace-reopen')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" id=\"workspace-reopen\" aria-expanded=\"false\" aria-controls=\"lab-panel\">Abrir laboratório</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <html lang=\"pt-BR\">…</html> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <html lang=\"pt-BR\">…</html> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    8 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <html lang=\"pt-BR\">…</html> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n",
+      "stack": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#workspace-reopen')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" id=\"workspace-reopen\" aria-expanded=\"false\" aria-controls=\"lab-panel\">Abrir laboratório</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <html lang=\"pt-BR\">…</html> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <html lang=\"pt-BR\">…</html> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    8 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <html lang=\"pt-BR\">…</html> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\n    at /mnt/c/Users/Ian/cosmos2/scripts/verify-creative-laboratory-ui-v1.cjs:122:149\n    at async test (/mnt/c/Users/Ian/cosmos2/scripts/verify-creative-laboratory-ui-v1.cjs:101:5)\n    at async main (/mnt/c/Users/Ian/cosmos2/scripts/verify-creative-laboratory-ui-v1.cjs:120:5)",
+      "page_errors": []
+    },
+    {
+      "name": "domain-error-retains-list-and-recovers",
+      "passed": true
+    },
+    {
+      "name": "saved-starting-point-restores-scene-and-retains-draft",
+      "passed": true
+    },
+    {
+      "name": "frozen-reference-close-preserves-phase-before-resume",
+      "passed": true
+    },
+    {
+      "name": "reference-restoration-change-stops-resume-and-explains-recovery",
+      "passed": true
+    },
+    {
+      "name": "in-flight-composition-disables-repeat-but-tabs-remain-usable",
+      "passed": true
+    },
+    {
+      "name": "atlas-copy-saves-current-scene-before-replacement",
+      "passed": true
+    }
+  ],
+  "captures": [
+    {
+      "path": "output/creative-laboratory-ui-20261203a/compose-mass-and-impulse-1-failure.png",
+      "sha256": "87475cbdafa71eb2c9c506d906812372cce0b994beb4ebe148161a66863709bf"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261203a/panel-layout-collapse-keyboard-and-reference-route-1-failure.png",
+      "sha256": "5bd9e47a30970ed68bb83e387c5027b0f591977df471fe0a7a71f78efc874f97"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261203a/compose-mass-and-impulse-1.5-failure.png",
+      "sha256": "7671f0a7aaf9606bf7a8d8f1606661e0debc343814f113cb96847883d682811f"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261203a/panel-layout-collapse-keyboard-and-reference-route-1.5-failure.png",
+      "sha256": "936e3edfacd5016157c63cf63d873bb8d45703e7ccf869429fcb91e4169a0eb3"
+    }
+  ],
+  "sources_sha256": {
+    "scripts/verify-creative-laboratory-ui-v1.cjs": "8ac67fe78e60005f7bd4e437011b61dbe8eaf30672113d0616cd8f11f08e9661",
+    "output/creative-laboratory-ui-staging-v1/app/ui/index.html": "d5e6bbca15b5904c6be61f6c1da6174eb12907646cc94916311ca902c526dae2",
+    "output/creative-laboratory-ui-staging-v1/app/ui/laboratory.js": "f17622e409d6ee4b6f31dcf2975d0c36f5da41981abd613f53bd5e977f22e33e",
+    "output/creative-laboratory-ui-staging-v1/app/ui/laboratory.css": "3f37f97fb1568c7a63bf15a3b827468ea80493127e89f2bc980fd08efbe471ec",
+    "output/creative-laboratory-ui-staging-v1/app/ui/reference-panels.js": "aba2cc3631143413703e8ea465d239ef6c550912e1016c3c28b3cf01c685f0a9",
+    "output/creative-laboratory-ui-staging-v1/app/ui/is6-spatial.js": "0fe52918c8461fb161098533e4d4bf1894364e2366b9c8d74cbb8e614454706d",
+    "output/creative-laboratory-ui-staging-v1/app/ui/is6-layers.js": "20de4bd52795960fbef010b73b272a81c29808129f5c2781581ec61f39161cad",
+    "output/creative-laboratory-ui-staging-v1/app/ui/option-controls.js": "5da97aa96e18f08c01fde7e5754adcf0832aa1dde2b71d5a4eb5bdd0e7e19050"
+  },
+  "scope": "Isolated Chromium with actual prepared UI and controlled HTTP phase/reference fixtures. No native scene, physical computation, original shortcut or delivered-product acceptance."
+}

@@ -1,0 +1,10 @@
+{
+  "accepted": true,
+  "completed": true,
+  "installed": false,
+  "source_sha256": "db1737b101672a44fec689156306928700e5d971600f6f961f09c7be4a6c1204",
+  "candidate_sha256": "a9da6294657fc99a2f98cf453577910eaaa357a9e44422cba0bcf88c5bd833d9",
+  "change": "Return confirmation adds rate/ReferenceFrame/Aim; three focused fake-transport cases accepted. HTTP/UI/native acceptance remains pending.",
+  "admission": "evidence/c204-stars-selection-return-20261203a.json",
+  "admission_sha256": "ea2f996224dfecfd76c06ba5491fe62abd8101b45864f399723439c819f9277e"
+}

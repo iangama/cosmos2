@@ -1,0 +1,39 @@
+{
+  "accepted": true,
+  "completed": true,
+  "checks": [
+    "HTTP_query_body_text_ID_domain_and_origin_boundaries_before_native_mutation",
+    "exclusive_other_instrument_busy_selection_and_layer_exit_guards_with_text_ID_preserved",
+    "real_HTTP_visit_blocks_epoch_clock_layer_exit_then_return_and_clear_restore_fake_context"
+  ],
+  "refusals": [
+    {},
+    {
+      "action": "select",
+      "id": 123
+    },
+    {
+      "action": "select",
+      "id": "5853498713190525696"
+    },
+    {
+      "action": "visit",
+      "distance_pc": 0.001
+    }
+  ],
+  "protected_sha256": {
+    "config/local-working-product.json": "a6366201110e89ed9513617190157ecf50cce796e9402c59078b335faf4d3572",
+    "output/session.json": "dd894a8d9c809f4dc4786540ac0fee2638e7a0edfca70ba439381f179f449384",
+    "output/original-flow-hotfix-product0.32.6/gravity-sessions/latest.json": "64b81b61b08990682b39e70e7d061617cd1509267deed0682efff84d21dbf7f4"
+  },
+  "native_user_flow_accepted": false,
+  "scope": "Real loopback HTTP for new selection routes plus mutual guards, using admitted fake native fixture and exact v3 backend. All real engine4682 connections forbidden. No native scene, camera precision, UI or owner product acceptance.",
+  "source_sha256": {
+    "scripts/verify-c204-stars-selection-service-v1.py": "61ed0dbfab43ed605a623f3139c5d3c3c948cb9edc85e9da9b34fe64c29595fa",
+    "output/c204-stars-selection-service-staging-v2/preparation.json": "ff5e7cbbd761536f863b81711cf34b3a37a8b253d19bc49fbb220ce2cc7ae6bc",
+    "output/c204-stars-selection-service-staging-v2/app/server.py": "ae26ec870f40b8fb845d1e371898195343c57ad8b4f284264e9313157433ba29",
+    "output/c204-stars-selection-service-staging-v2/app/star_selection.py": "a9da6294657fc99a2f98cf453577910eaaa357a9e44422cba0bcf88c5bd833d9",
+    "scripts/verify-c204-stars-selection-v1.py": "d489dcb74f0a74bb6ca589262da0947d2f36ccbfae3e5fbf5be9b58ecfef0bc4"
+  },
+  "forbidden_native_connections_attempted": []
+}

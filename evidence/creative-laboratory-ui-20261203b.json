@@ -1,0 +1,77 @@
+{
+  "accepted": true,
+  "completed": true,
+  "installed": false,
+  "native_user_flow_accepted": false,
+  "checks": [
+    {
+      "name": "compose-mass-and-impulse-1",
+      "passed": true
+    },
+    {
+      "name": "panel-layout-collapse-keyboard-and-reference-route-1",
+      "passed": true
+    },
+    {
+      "name": "compose-mass-and-impulse-1.5",
+      "passed": true
+    },
+    {
+      "name": "panel-layout-collapse-keyboard-and-reference-route-1.5",
+      "passed": true
+    },
+    {
+      "name": "domain-error-retains-list-and-recovers",
+      "passed": true
+    },
+    {
+      "name": "saved-starting-point-restores-scene-and-retains-draft",
+      "passed": true
+    },
+    {
+      "name": "frozen-reference-close-preserves-phase-before-resume",
+      "passed": true
+    },
+    {
+      "name": "reference-restoration-change-stops-resume-and-explains-recovery",
+      "passed": true
+    },
+    {
+      "name": "in-flight-composition-disables-repeat-but-tabs-remain-usable",
+      "passed": true
+    },
+    {
+      "name": "atlas-copy-saves-current-scene-before-replacement",
+      "passed": true
+    }
+  ],
+  "captures": [
+    {
+      "path": "output/creative-laboratory-ui-20261203b/composed-1.png",
+      "sha256": "feb52dd6f4aa9ef4f47ee0b67b8fd63ebeb634255eb6010fcc5c42027849f7f1"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261203b/references-1.png",
+      "sha256": "8011e6a4743b8bbf80311ddd931b5874f0080d921f25170f979259d4113d23f1"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261203b/composed-1.5.png",
+      "sha256": "4bf65fc205821f67243f6a2584982a59628db68174354a71125517362cc22d21"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261203b/references-1.5.png",
+      "sha256": "a1562b69619cd77cf0538a98d904aa34257e3430b4ab008762a1bd69944fae86"
+    }
+  ],
+  "sources_sha256": {
+    "scripts/verify-creative-laboratory-ui-v2.cjs": "17222c3a07b35a3b47a13c5945ea8eb5a63f9ce31caf1209ed635afff0a0b7ee",
+    "output/creative-laboratory-ui-staging-v2/app/ui/index.html": "d5e6bbca15b5904c6be61f6c1da6174eb12907646cc94916311ca902c526dae2",
+    "output/creative-laboratory-ui-staging-v2/app/ui/laboratory.js": "8982be6ffc241095237e2ee91c2f95e2b566f4be73fea2ee9789a5933fec00ca",
+    "output/creative-laboratory-ui-staging-v2/app/ui/laboratory.css": "5ae715b1526ae63ef42e4ceee327ee2ef73f6e8e096dbe20ebfcda0c558a9059",
+    "output/creative-laboratory-ui-staging-v2/app/ui/reference-panels.js": "aba2cc3631143413703e8ea465d239ef6c550912e1016c3c28b3cf01c685f0a9",
+    "output/creative-laboratory-ui-staging-v2/app/ui/is6-spatial.js": "0fe52918c8461fb161098533e4d4bf1894364e2366b9c8d74cbb8e614454706d",
+    "output/creative-laboratory-ui-staging-v2/app/ui/is6-layers.js": "20de4bd52795960fbef010b73b272a81c29808129f5c2781581ec61f39161cad",
+    "output/creative-laboratory-ui-staging-v2/app/ui/option-controls.js": "5da97aa96e18f08c01fde7e5754adcf0832aa1dde2b71d5a4eb5bdd0e7e19050"
+  },
+  "scope": "Isolated Chromium with actual prepared UI and controlled HTTP phase/reference fixtures. No native scene, physical computation, original shortcut or delivered-product acceptance."
+}

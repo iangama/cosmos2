@@ -1,0 +1,11 @@
+{
+  "accepted": false,
+  "completed": false,
+  "checks": [
+    "three_operations_two_bodies_one_instant_with_independent_mass_energy_momentum_balances",
+    "invalid_late_step_stale_phase_and_second_trial_failure_leave_live_phase_and_ledger_unchanged",
+    "physical_checkpoint_restores_composed_phase_and_groups_then_reciprocal_gravity_evolves"
+  ],
+  "failure": "Traceback (most recent call last):\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\verify-creative-composition-v1.py\", line 163, in run\n    ack=send(wire_request());assert ack['type']=='ack' and ack['result']['changes']==2 and latest['paused']\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "scope": "Actual isolated REBOUND sessions and worker subprocess; no UI/native user-flow acceptance."
+}

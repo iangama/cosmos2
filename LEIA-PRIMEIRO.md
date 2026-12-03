@@ -1,132 +1,106 @@
-03/12 CAMADA GAIA ENTREGUE LOCALMENTE0326
-Deliveryc204-stars-layer-delivery-20261203a ACEITO.3cmdoriginais entry03h ACEITOS/native-layer-text03b ACEITO100/150%;8quadrosOCR(150%estrito),100milnativo,guardasfase/câmera/época/ritmo/céu/favoritos. Atlas100% eGaiaremovidaaofinal,produto0326vivo;confirmaroutput/session.jsonantesdetela.
-Códigoapp/data=0322;renderer/browser/CSSpadrões. Erratacorrigeleituravisualindevideprefixos,semreescreverrecibos. Não repetirtrialsdeflags/CEF/CSS/prefixos.C2-04parcial/V1=7/21,semseleção/viagem/perfilda camada.
-PróximoEXATO:preparar serviçoHTTP/UIisolado a partir0326 +output/c204-stars-selection-source-v2/star_selection.py e geometriaexataadmitida. Introduzirguardasseleção/camada/instrumentos,entrada naficha,pausar e verposição/retorno. TestarfronteirasHTTPsemconectaraoengine4682ativo,eUIisolada;depoiscongelarcandidataevalidarworldPosition/ID/marcador1/0.1/0.01pc e100/150%peloscaminhoscomuns. Nãoeditardados/admissõesselados.
-Backup-v57 preparado precisaampliarpara incluemrecibodelivery/errata(jaC2glob)/scriptsNOVOS eOCR.SidecarquadersOCRnãoprivados.Salvarpassagemantesdecota≤8%eseguiratéesgotamentoreal.
+COSMOS2 — LABORATÓRIO CRIATIVO,03/12/2026
 
-03/12 ENTREGA0326 — PROBE V2 EMEXECUÇÃO
-entry03h ACEITO3atalhos/mesmasessão0326;switch03h copiou149mutáveis,não148.
-verify-native-stars-layer-text-v1/nativetext03a recusou primeiro100%porOCR:leuGãa eIW.OW emtexto12px,DOM/count nativoscorretos. Issoélimitação deOCR,nãoprovaerrovisual;camadarestauradaepáginaAtlasretornadapeloscaminhoscomuns,sem troca deprocesso.
-verify-native-stars-layer-text-v2.py INICIADO uma vez,receipt nativetext03b:100%validaDOMexato/100000nativo/controlesWindows egravalimitaçãoOCR;150%exigetextointeiroOCR8capturasstatesno total,guardascâmera/tempo/fase/céu/favoritos. Conferirreceipt/processoantesderepetir. NenhumCSS/GPUfoimudado.
-DepoisaceitopublicarAPENASentregalocal(camada,nojoystickpicking/viagem),registrarcorrigindorecusa.Gaia fonte/projeçãojáadmitidas,nãorepetirciencia. SeleçãoHTTP/UIv2épróximatrabalho.
+PRIORIDADE DO DONO
+Unir Experimentos, Malha e Camadas para montar combinações próprias.
+Os exemplos das quatro forças foram aprovados; preservá-los como entrada.
+A visão foi apresentada primeiro, como pedido, e a implementação continuou.
+Esta orientação SUBSTITUI o adiamento14–21/11 de integração. AGENTS.md e
+CAMADAS-QUATRO-FORCAS.md atualizados. Plano ativo: LABORATORIO-CRIATIVO.md,
+L1–L3. Gaia fica preservada para retomada posterior. Sem subagentes/push.
 
-03/12 RETOMADA DA ENTREGA — LEITURA VISUAL CORRIGIDA
-native-text-review-audit03a ACEITO6PNG(hashsoriginais,OCRWindowsMTA) e790pixelsdonomeidênticosentrehidden/restored. Todasasfrasesexigidaspresentes,inclui0322default28/11. C2-04-ESTRELAS-PINTURA-ERRATA-20261203.md corrigefatossemalterarrecibos/ciênciaselados. NãoháadmissãodedefeitoCEF/GPUbaseadanessasleituras. NÃO continuartrialGPU/CSS/bootstrap/CEFupgrade.
-Nova0326 preparada:APP/DATA EXATOS0322,defaultCEF127/runtimeis4stream,open/launch-v17/schema14. Mantémbase/histórico0322 intactos. Preserve-session-v13/03h ACEITO557arquivos0311,fechadocomAltF4normal. Select-layer-v7/switch03h ACEITO148mutáveis (conferirreceipt). Entry-layer-v7 --label20261203h INICIADO uma vez:conferirreceipt/processoantesderepetir.
-Próximo EXATO:apósentry03h ACEITO,executarverify-native-stars-layer-text-v1.py uma vez. Receita native-stars-layer-text03a:atalhooriginal/Loadfase4corpos,100/150carregar/ocultar/exibir/restaurar,contagem100mil,guardascâmera/época/fase/céu/favoritos eOCR8quadrosWindowsantes;capturasCEFcomplementares,nãoapoiarleituraprefixosaolhodomodelo. SePASSARregistrarentregalocalcamada,semC2-04completo;seguirHTTP/UIseleçãofontev2isolada. SeOCRnão confirmar,investigararquivoobjetivamentesemnovoCPUtrial.
-Backup-v56 preparado,aindanãoiniciado;acrescentarerrata/auditoriaOCR/scriptsnovos/open-v17/0326 e capturasnovasantesdefechar. Demomoderno178MiBverificadoficaisolado,nãoatualizoumotor. ComandoCefrawtodosfechadosnormais,bytes0311protegidos.
-Telemetria16:28:27.441Z38%5h/75%semana restantes;conferiratual.Persistiratélimite(conformeAGENTS).
+PRODUTO E SESSÃO
+0.33.0 selecionada pelos3cmd originais viaopen/launch-v18, schema15.
+EM CURADORIA, NÃO registrar entrega integrada antes de completar a jornada.
+DefaultCEF127/runtime-is4-stream; nenhuma mudança deGPU/CSSdeCEF/motor.
+Última sessão:app7536/server1068/launcher36644,21:45:18Z. Confirmar
+output/session.json antes de tela. Iniciar-Cosmos2.cmd, Abrir-Planetas.cmd e
+Abrir-Planetas-e-Luas.cmd abriram/reutilizaram mesma sessão; entry03a ACEITO.
+Atalho também restaurou janela minimizada (helperNativeInputv11).
 
-03/12 AUDITORIA OBJETIVA CORRIGE A LEITURA VISUAL
-OCRWindowsMTA3a leu nomeEstrelasGaiaDR3/statusCamadaGaiaremovidacompletos noPNG0323restoredantesquehavia sido visualmente recusado. OCR3b também lêCamadaGaiavisível/controles completos noCEF0325.
-PIL nosPNGcefclient158hidden/restored:790pixelsclarosnacaixadonome(93,223,248,247),BYTESPIXELS IDÊNTICOS. ASCII dospixelsmostraCamadaGaia. view_image retornouexatos180585bytes/FNV3704961628 doPNGoriginal;nenhumaconversãodebytesdemonstrada. A leitura visualdoassistente estavaerradanessesquadros;NÃOalterarCEF porisso.
-verify-native-text-review-v1.py iniciado uma vez:conferehashsoriginais,OCRseisquadros(inclui0322default28/11)e invariantedepixels. Receipt native-text-review-audit03a pendente;conferirantesderepetir.
-CEF158demo tambémforaavaliadomalvisualmente,nãoatualizar dependência.Demosfechadosnormais,0311intacta. Próximoauditarreceipts/corrigirdocumentaçãocomERRATAsemreescreverhashshistóricosevalidarentregadacamada0322poratalhooriginal comOCR/pixels. Não repetirCPU/flags/CSS.
+PRESERVAÇÃO
+O dono mudou sua fase depois da passagem anterior: system_id
+19d87a5e9f134456a5bce436593a57b3,revision0,t0,4corpos,pausado,Atlas-copy,
+época1995-01-01. NÃO sobrepor a fase antigaabe251... à atual.
+Save comum0326 e567arquivos preservados: creative-laboratory-session-
+preservation-20261203b ACEITO. Close03a normal ACEITO; switchcreative03a
+copiou154mutáveis para0330. Save/clock/câmera conferidos antes da troca;
+nenhuma continuidade entre processos alegada. Origem0326 intacta.
+Antes de qualquer próxima troca preservar Save/mutáveis da sessão atual.
 
-COSMOS2 — RETOMADA03/12,16:16Z
+O QUE FOI IMPLEMENTADO
+L1 ACEITO evidence/creative-composition-20261203b.json: módulo
+scripts/creative-laboratory/experiment_composer.py usaSession.set_body
+existente; fatores de massa/impulsos atômicos na fase pausada.3operações/
+2corpos, balanços independentes, falha parcial sem mutação, checkpoint e
+worker real. staging-v2 trata ID interno do transporte corretamente.
+L2 ACEITO evidence/creative-laboratory-ui-20261203d.json (11casos isolados):
+Montar/Observar/Comparar, painel retrátil, controles existentes montados no
+mesmo painel, ponto de partida/restauração, composição, referências congeladas
+com saída/retomada explícitas. UI fonte scripts/creative-laboratory-v3;
+staging output/creative-laboratory-ui-staging-v3, produto0330congeladoigual.
+Exatos5herdados mudaram(laboratory.py/worker.py e3UI),3novos.
+Dados/exemplosForces/Session/integradores intactos.148/150módulosherdados
+iguais,144/146do conjunto científico antigo iguais(protocolos2mudados).
 
-Produto e sessão
-0.31.1/entry-v9 continua selecionada pelos3cmd originais, browserdefault.
-Sessão confirmada Windows16:05:app35180/server20340/launcher27860,
-started2026-12-03T11:19:09Z. GET/api/state16:16:Atlas,pausado,4corpos,
-system_idabe2511b219246869f3f8d493e78a9f5/revision3/t16.333333333333332.
-Preservar peloSalvar comum antes de qualquer troca. O processo de28/11 já
-estava encerrado ao retomar; as restaurações abriram processosnovos.
-AGENTS.md e Agora/aceite21/11 deCAMADAS-QUATRO-FORCAS.md lidos. Semsubagentes
-ou push; integraçãofinalC2-16/17 adiada;C2-04 parcial,V1=7/21.
+AGORA EXATO — NÃO REPETIR JORNADA EM EXECUÇÃO
+scripts/verify-native-creative-laboratory-v4.py --label20261203d iniciado
+uma vez (verificarprocesso/recibo). Conferir evidence/native-creative-laboratory-20261203d.json,
+seu step/failure/completed eprocesso antes de repetir ou manipular a tela.
+Native03c parou antes deLoad porque o teste não abriu Montar; v4corrige essa precondição e não recolhe details já abertos.
+Começa do atalho/Loadoriginal, testa100/150 com5corpos: guardar ponto,
+criar visitante, erro de massa sem parcial,3alterações/3corpos, campo de
+5fontes, guardar/comparar versões, evoluir/pausar/restaurar, malha e camadas
+Júpiter no mesmo painel e voltarAtlas. Deve terminar com faseoriginal19d.../
+4corpos/rev0/t0 salva e100%. Se falhar, inspecionar estado/recibo e recuperar
+pelo Comparar→Voltar ao ponto de partida ou Load confirmado, sem API como
+substituto do percurso comum. Não deixar fase de teste como sessão do dono.
+Native03a sófalhou no logdohelper(int+str), antes de alterar fase.
+Native03b criou5corpos e aplicou3mudanças ACEITOS100%, mediu5fontes; falhou
+na primeira limpeza do mapa com Failed to fetch, sem POST observado no log.
+Repetir o MESMO botão pelo Windows funcionou/HTTP200; observação em
+output/creative-laboratory-preparation-20261203a/clear-retry-observation.json.
+Nativev4 registra eventual retry explícito desse comando idempotente;
+não automatizar repetição de fatores/impulsos quando o aceite for incerto.
 
-AGORA EXATO
-acquire-cef-text-client-v1.py emexecução para comparação com demoCEFoficial
-estável atual,178833414bytes,158.0.7+g8900448+chromium158.0.8127.108,
-Windows64clientdoíndicehttps://cef-builds.spotifycdn.com/index.json.
-Conferir receipt evidence/cef-client-acquisition-20261203a.json eprocesso
-antes de repetir. Baixa/verificaSHA1publicado/extrai em.tooling/cef-text-clients,
-semalterar OpenSpace/SDK127/runtime/produto. Downloadjáchegou160MiB.
-Depois usar cef-text-ordinary-mouse-v4.py open --run20261203g
---client-receipt evidence/cef-client-acquisition-20261203a.json.
-Édiagnósticoisolado:mouseWindows/capturasSEMCDP,HTML/CSS0322 exatos com
-estadosfake e listenersnormais de botões. Inspecionar initial-visible.png
-antes de assumir coordenadas:CEF127 em1440x924 tinha checkbox(109,674),
-repetir paraocultar→exibir;apósmensagem1linha restaurar(268,720).
-Script click --run... --label... --x... --y...;close AltF4normal,confere bytes
-0311/session/choice/favoritos. Cada run novo temreceipt/pasta próprios.
-SeCEF158 resolver TODOSquadros,avaliar atualizaçãoCEF emcandidata/runtime
-separados antesdeentregar;sefalhar,nãoatualizar dependênciacegamente.
-Nãohá candidato novo instalado nemmodificação de fontesOpenSpace.
+SE NATIVE03d PASSAR
+Registrar receipt de entrega local do primeiro laboratório, com limites
+explícitos: composição gravitacional no mesmo instante, mapas congelados,
+referências4corpos/Júpiter; eventos futuros e adaptadores entre modelos
+pendentes. Não declarar4forças acopladas, desempenho novo ou v1completa.
+C2-04 segueparcial, v1 continua7/21. Continuar trabalho autorizado após isso.
+Se houver cota, melhorar orientação de compatibilidade/época antes de novas
+funções: fase1995 bloqueia corretamente IGRF nativo, PCK vai2000-01-01 a
+2027-01-18 (evidence/is3-earth-orientation-acquisition-20261023.json).
+Não atualizar dados para esconder esse domínio. Explicar época/ação possível;
+Júpiter é alternativa na mesma fase. Guia de copiar4corpos também deve guardar
+ponto de partida, e4corpos personalizados não equivalem asolar_four.
+Mensagens cruas Failed to fetch precisam de orientação clara e retry manual.
 
-Conclusão demonstrada da redução
-OcefclientOFICIAL127.3.5 foi compilado emoutput separado usandoSDK existente;
-receipt cef-text-probe-build-20261203d ACEITO. Tentativasa,b,c recusadas
-(C++17 ausente,manifesto,cópiaCMake);v4finalizamanifesto/copia/hasha suportes
-SDK ebuildnormalpassa. Não mexeu noexe/runtime ativo.
-Fonte output/cef-text-probe-source-v1/probe.html:HTML/CSS0322 inlinados,
-semJSdebackend/física,comfunçãofake probe paraestados. V2 testaBODYtransform.
-cef-text-probe03c:16capturas CEFfonteoriginal/Arial/noShaping/opaco;
-03d:12paresWin/CEF/Win dooriginal,review03a reproduz falta de nome do
-painel eprefixo do status noWindows ANTES da capturaCEF,semOpenSpace.
-03e BODYtransform tambémRECUSADA,review03b.NÃOlevartransformao produto.
-03f Alloybootstrap tambémRECUSADA,review03c:visible-again perdeprefixo,
-embora restored íntegro.NÃOrecompilar motortrocando bootstrap porisso.
+COTA E BACKUP
+Última telemetria lida21:59:33.317Z:10%5h/55%semana restantes (used90/45).
+LerJSONLda sessão2026/12/03/rollout-2026-12-03T08-04-14-01a23b93-8999-7a93-
+b8d1-4ee33a3104be.jsonl; event_msg.payload.rate_limits limit_id=codex,
+máximo timestamp (há eventos fora de ordem/nullpremium).
+Salvar passagem≤8% e continuar até o limite real. Não usar tokens/contexto/
+tempo decorrido como cota. Não terminar ao completar um marco.
+Backupv57 ACEITO22164arquivos, commitfdf51004e1d12e3b92d140f87b4a69c129e2684c,
+local cosmos2-github-snapshot-20261103, sempush. v58 está preparado/iniciado
+neste checkpoint; conferir evidence/github-source-local-20261203c.json.
+Exclui deliberadamente native03d AINDA EMEXECUÇÃO; fazer incremento posterior
+com recibo/capturas completos e passagem final. Sem runtimes, SQLite,
+mutáveisprivados ou binários. IdentidadeIan/hooks/authorship--history.
 
-Mouse comum sem protocolo de depuração
-cef-text-ordinary-mouse-v1/v2/v3 operam apenasCEFsample,semportadebugging,
-semCDP/JSinjetado.Olistenersnormais alteram mesmo estadofake.
-Todos runs03a–f fechadosAltF4/exit0/guardasACEITOS;isto NÃOéaceitevisual.
-Reviews cef-text-ordinary-mouse-review03a–f RECUSAM:
-03a original:restored perde nome/prefixo mesmoSEMCDP;
-03b nodes:spansinline novos deixam texto dinâmico ausente;
-03c opaque:hidden evisible-again perdemnome/prefixo;restoredíntegrosóumquadro;
-03d --disable-partial-raster:restoredperdenome/prefixo;
-03e --disable-skia-runtime-opts:restoredtextoausente;
-03f --disable-lcd-text:restoredperdenome/prefixo.
-Flags encontrados nobinárioCEF127 e passados CLI,semalegar perfil/causação.
-Não repetirestasvariantes,CPU/GPU,nemCPUde transferência semnovofato.
-Geometria de captura1438x898/DPR1 noprobeCDP;Windowsclient1440x924 combarra.
-Nenhumdosrecortesdiagnósticos éentregapeloatalho do dono.
+FRENTE GAIA PRESERVADA
+0326 camada entregue localmente: c204-stars-layer-delivery-20261203a ACEITO,
+entry03h/native-layer-text03b100/150,100milpontos; semseleção/viagem/perfilda
+camada. Fonte/index/geométricas selados; não repetir auditorias científicas.
+C2-04-ESTRELAS-PINTURA-ERRATA-20261203.md corrige leitura visual falsa de
+prefixos:6PNG OCR completos/hashoriginais e790pixelsiguais no nome.
+Não retomar trialsCEF/GPU/CSS/fontes por essa alegação já corrigida.
+Seleção fonte-v3 confirma rate/Aim/ReferenceFrame no retorno; focused-return03a
+ACEITO. serviço staging-v2 guarda inclusive épocaAtlas; HTTP03a ACEITO com
+fakes e bloqueio4682. UI/nativo da seleção pendentes, sem instalação.
 
-Candidatas Gaia antigas mantidas separadas
-0.32.0 funcional100mil mas pontos enormes recusados;0321 Sizingcorrigido
-(max0.06grau/exponent18),prefixos150%recusados;0322 textopolled estável
-(hashesJSiguaisnão reescrevem),prefixoscontinuam;0323apenasCSSnetzoom1/
-fontesmétricas reais,testesfuncionais100/150passam masvisualrecusado03a.
-0324app/data=idênticos0322,--disable-gpu-rasterization confirmado
-SystemInfo:rasterizationdisabled_software/gpu_compositingenabled;review03brecusa.
-0325app/data=idênticos0322,--disable-gpu confirmado rendererDisabled,
-compositoreRastersoftware;review03crecusa.Nãoé sóGPU nem sóCDP.
-Readonlyobserve-cef-renderer-v1.py --label... distingueflagsCEF de
-DisableAcceleratedRendering doOpenSpace(transferênciatextura,AMDjáCPU).
-ordinary_native_input_v10/option_v4 tratam zoomaninhado emleiturasgeométricas;
-cliques/roda/teclado seguemWindows. Helpersantigos falharam0323 150%.
-Save0311-03c,Save0324-03d,Save0325-03e preservadosantesdefechamento.
-restore-working-stars-baseline-v4.py fechou0325,restorebaseline03c ACEITO.
-Se outrotrial quiser restaurar0311,não executar scriptscomreceipt jáexistente;
-criarrotina nova baseada no03c e preservar sessãoatual antesdequalquertroca.
-
-Ciência e seleção — não reconstruir
-Consulta0.31.1 admitida27a;catálogo100mil/33campos ICRSJ2016.0TCB,
-IDsempretexto.CSVSHA2569aa6cc0158c43841cd4f98b734c07e2678897cea2264c8ceb579b698675b4ab7.
-Cena27a/asset/CSV/index e exportador/auditores selados;parserstandalone27a
-300milfloat32iguais+100milnomes. Máxquantização~0.714AU.NãoprovaGPU.
-Nãorepetir dados/ciência/jornadasinalteradas;nenhum móduloPython mudou03/12.
-Seleção/vistalocal contratoC2-04-ESTRELAS-SELECAO-CONTRATO-20261128.md,
-fonteaceitaisolada output/c204-stars-selection-source-v2/star_selection.py;
-cópiaexatadageometria27a. Fake/restart28aACEITOS;semHTTP/UI/seleçãonativa.
-Integrar serviçoHTTP/UI guardados após visualresolvido;ficha→marcadorfloat64
-→Pausar everposição1/0.1/0.01pc→retornocâmera/relógio/follow confirmados.
-C2-14 perfil mapas27f ébaselinebrowseranterior,semherdar porconfig nova.
-FaltamLOD/hierarquia/viagem/30luas50menores/galáxias/outrosC2-04;semnovo marco.
-
-Cota e backup
-TelemetriaCodex16:16:13.494Z72%5h/80%semana restantes;novo saldo5h confirmado
-16:04:59.491Z100% após pedidoContinue. Últimolimitpremium nullnãoételemetria
-Codex:filtrar limit_id=codex noJSONLe maisrecenteportimestamp;ordemordinal
-pode contereventos comhoráriosanteriores. Nuncausarcontextocomoquota.
-≤8%salvarpassagem econtinuaratéesgotamentoreal;não encerrarmilestone.
-Backup-v55 ACEITO21731arquivos,commitde9a99c848655812824ced85abd88ad70f6ff4df,
-localemcosmos2-github-snapshot-20261103,sem push. IdentidadeIan/hooksativos.
-Faltaincrementofinal dosprobes03e/f,reviews,ordinary-mouse,fontesnovos,
-receiptCEFmoderno e resumo. Prepararv56 baseado55comglobexplícitoSEMcache,
-binários,SQLite,mutáveisprivados. Passagemtxt deveacompanhar resumo atual.
-Históricointegralarquivado:output/handoff-archive/antes-20261203-reducao-cef-completa.txt.
-Detalhes dasrecusas novas:C2-04-ESTRELAS-CAMADA-RESULTADO-20261203.md,
-evidence/*visual-review-20261203*.json ecef-text*reviews*.json.
+HISTÓRICO
+Passagem anterior integral preservada emoutput/handoff-archive/antes-20261203-
+laboratorio-unificado.txt. Ler só planos ativos e recibos necessários.

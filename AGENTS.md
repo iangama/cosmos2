@@ -169,6 +169,22 @@ com aceite pelo caminho comum do dono; permanece não implementado e pendente.
 
 ## Cota e registro
 
+### Prioridade atual — laboratório integrado, pedido de 03/12/2026
+
+O dono aprovou os exemplos das forças fundamentais e pediu antecipar a união
+de Experimentos, Malha e Camadas, permitindo que o usuário monte suas próprias
+combinações e varie elementos/eventos (inclusive intensidade e escala).
+Pediu primeiro a visão do agente e depois a continuidade; a visão foi
+apresentada antes da implementação. Esta orientação posterior substitui o
+adiamento da integração registrado em14–21/11. Preservar os exemplos como
+entradas guiadas e bases copiáveis; priorizar agora o laboratório integrado.
+Uma interface comum não comprova acoplamento físico entre modelos. Oferecer
+combinações calculadas pelos modelos disponíveis, indicando referências
+congeladas, unidades, atuação e visibilidade separadas. Validar abrir exemplo,
+personalizar, combinar, executar, restaurar e retornar pelos atalhos comuns.
+Não declarar a integração entregue por um agrupamento de botões ou testes
+isolados. A frente de seleção Gaia fica preservada para retomada posterior.
+
 Acompanhar as janelas de 5 horas e semanal por telemetria da sessão atual.
 Não inferir porcentagens por tokens, contexto ou tempo decorrido. Em 8% ou
 menos, salvar passagem e continuar no escopo autorizado até conclusão,

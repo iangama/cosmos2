@@ -1,0 +1,73 @@
+<div id="workspace-shell">
+  <div class="workspace-heading">
+    <div><p class="eyebrow">LABORATÓRIO</p><h1>Seu experimento.</h1></div>
+    <button id="workspace-collapse" type="button" aria-label="Recolher painel do laboratório" title="Recolher painel">Recolher</button>
+  </div>
+  <p id="workspace-state" role="status">Conectando à cena…</p>
+  <div id="workspace-transport" class="workspace-transport"></div>
+  <button id="workspace-resume" class="wide primary" type="button" hidden>Fechar referências e iniciar</button>
+  <button id="workspace-edit" class="wide" type="button" hidden>Fechar referências e voltar à edição</button>
+  <p id="workspace-reference-state" class="field-help" hidden></p>
+  <p id="workspace-error" role="alert"></p>
+  <div class="workspace-tabs" role="tablist" aria-label="Etapas do experimento">
+    <button id="workspace-tab-build" type="button" role="tab" aria-selected="true" aria-controls="workspace-build">Montar</button>
+    <button id="workspace-tab-observe" type="button" role="tab" aria-selected="false" aria-controls="workspace-observe" tabindex="-1">Observar</button>
+    <button id="workspace-tab-compare" type="button" role="tab" aria-selected="false" aria-controls="workspace-compare" tabindex="-1">Comparar</button>
+  </div>
+  <div id="workspace-build" class="workspace-page" role="tabpanel" aria-labelledby="workspace-tab-build">
+    <div id="workspace-intro"></div>
+    <div class="workspace-start">
+      <button id="workspace-examples" type="button">Escolher modelo pronto</button>
+      <button id="workspace-bodies" type="button">Criar ou editar corpos</button>
+      <button id="workspace-copy-solar" type="button">Copiar Sol, Terra, Lua e Júpiter</button>
+    </div>
+    <p class="field-help">A cópia do Atlas guarda uma versão do experimento atual antes de substituí-lo.</p>
+    <div id="workspace-legacy-build"></div>
+    <details id="composer-panel" open>
+      <summary>Combinar alterações</summary>
+      <p class="field-help">Faça várias mudanças no mesmo instante. Depois, todos os corpos continuam interagindo pela gravidade. Massa e impulso são intervenções externas.</p>
+      <button id="composer-prepare" class="wide" type="button">Pausar e preparar alterações</button>
+      <p id="composer-phase" class="field-help" role="status">Prepare a fase para montar sua combinação.</p>
+      <form id="composer-form">
+        <fieldset id="composer-fields" disabled>
+          <label class="field">Corpo<select id="composer-body" aria-label="Corpo da alteração"></select></label>
+          <label class="field">Alteração<select id="composer-kind"><option value="mass_factor">Multiplicar a massa</option><option value="velocity_delta">Dar um impulso de velocidade</option></select></label>
+          <label id="composer-factor-field" class="field">Fator de massa · 0,5 reduz à metade<input id="composer-factor" type="number" min="0.000000000001" max="1000000" step="any" value="0.5" required></label>
+          <fieldset id="composer-velocity-fields" hidden disabled>
+            <legend>Variação de velocidade nos eixos da cena · m/s</legend>
+            <div class="vector-fields">
+              <label class="vector-row"><span>x</span><input id="composer-dvx" aria-label="Impulso x em metros por segundo" type="number" step="any" value="0" required></label>
+              <label class="vector-row"><span>y</span><input id="composer-dvy" aria-label="Impulso y em metros por segundo" type="number" step="any" value="0" required></label>
+              <label class="vector-row"><span>z</span><input id="composer-dvz" aria-label="Impulso z em metros por segundo" type="number" step="any" value="0" required></label>
+            </div>
+          </fieldset>
+          <button id="composer-add" class="wide" type="submit">Adicionar à combinação</button>
+        </fieldset>
+      </form>
+      <ol id="composer-list" aria-label="Alterações no mesmo instante"></ol>
+      <p id="composer-empty" class="field-help">Adicione uma mudança, escolha outro corpo e combine a próxima.</p>
+      <label class="field">Nome da combinação<input id="composer-label" maxlength="80" value="Minha combinação" required></label>
+      <button id="composer-apply" class="wide primary" type="button" disabled>Aplicar todas no mesmo instante</button>
+      <button id="composer-clear" class="wide" type="button" disabled>Limpar lista</button>
+      <p id="composer-result" class="workspace-reading" role="status"></p>
+    </details>
+    <div id="workspace-body-mount"></div>
+    <details id="workspace-additional"><summary>Mais modelos e instrumentos</summary><div id="workspace-legacy-additional"></div></details>
+  </div>
+  <div id="workspace-observe" class="workspace-page" role="tabpanel" aria-labelledby="workspace-tab-observe" hidden>
+    <p class="field-help">Campos e malhas ajudam a investigar esta cena. Leituras congeladas mostram o instante em que foram calculadas; sua visibilidade é independente da evolução.</p>
+    <div id="workspace-instruments" class="workspace-start"></div>
+    <div id="workspace-reference-mount"></div>
+    <div id="workspace-legacy-observe"></div>
+    <details id="workspace-state-details"><summary>Estado e medidas da cena</summary><div id="workspace-details-mount"></div></details>
+    <details id="workspace-source-details"><summary>Origem e alcance dos modelos</summary><div id="workspace-source-mount"></div></details>
+  </div>
+  <div id="workspace-compare" class="workspace-page" role="tabpanel" aria-labelledby="workspace-tab-compare" hidden>
+    <p class="field-help">Guarde um ponto de partida, altere uma condição e observe o resultado. Você pode restaurar esse ponto ou guardar a nova versão para comparar.</p>
+    <label class="field">Nome do ponto de partida<input id="workspace-baseline-name" maxlength="80" value="Meu ponto de partida" required></label>
+    <button id="workspace-save-baseline" class="wide primary" type="button">Guardar ponto de partida</button>
+    <p id="workspace-baseline-state" class="workspace-reading" role="status">Nenhum ponto de partida guardado neste percurso.</p>
+    <button id="workspace-restore-baseline" class="wide" type="button" disabled>Voltar ao ponto de partida</button>
+    <div id="workspace-legacy-compare"></div>
+  </div>
+</div>

@@ -1,0 +1,32 @@
+{
+  "accepted": true,
+  "completed": true,
+  "checks": [
+    {
+      "case": "normal",
+      "confirmed_full_return": true,
+      "recovery_retained_on_missing_property": false
+    },
+    {
+      "case": "rate",
+      "confirmed_full_return": true,
+      "recovery_retained_on_missing_property": true
+    },
+    {
+      "case": "aim",
+      "confirmed_full_return": true,
+      "recovery_retained_on_missing_property": true
+    }
+  ],
+  "protected_sha256": {
+    "config/local-working-product.json": "a6366201110e89ed9513617190157ecf50cce796e9402c59078b335faf4d3572",
+    "output/session.json": "dd894a8d9c809f4dc4786540ac0fee2638e7a0edfca70ba439381f179f449384",
+    "output/original-flow-hotfix-product0.32.6/gravity-sessions/latest.json": "9ab6e7acc2c3f491c0b62bd6f69dd3712e6f005fb4b3b6e16449f5c78bf25b13"
+  },
+  "source_sha256": {
+    "scripts/verify-c204-stars-selection-return-v1.py": "9f9a2a28f775b95780cdce10c3452b43bc50eaa6bbfba95c8f5ec3a8e9b0a61c",
+    "output/c204-stars-selection-source-v3/star_selection.py": "a9da6294657fc99a2f98cf453577910eaaa357a9e44422cba0bcf88c5bd833d9",
+    "scripts/verify-c204-stars-selection-v1.py": "d489dcb74f0a74bb6ca589262da0947d2f36ccbfae3e5fbf5be9b58ecfef0bc4"
+  },
+  "scope": "Only newly added rate/ReferenceFrame/Aim return confirmation: normal return plus successful fake acknowledgements that deliberately ignore rate or Aim, journal retention and explicit retry. Existing geometry/selection cases retained. No HTTP, GPU, actual native camera or owner UI acceptance."
+}

@@ -1,0 +1,27 @@
+{
+  "accepted": true,
+  "completed": true,
+  "checks": [
+    "three_operations_two_bodies_one_instant_with_independent_mass_energy_momentum_balances",
+    "invalid_late_step_stale_phase_and_second_trial_failure_leave_live_phase_and_ledger_unchanged",
+    "physical_checkpoint_restores_composed_phase_and_groups_then_reciprocal_gravity_evolves",
+    "actual_worker_protocol_rejects_running_composition_and_preserves_groups_across_save_load"
+  ],
+  "failure": null,
+  "scope": "Actual isolated REBOUND sessions and worker subprocess; no UI/native user-flow acceptance.",
+  "protected_sha256": {
+    "config/local-working-product.json": "a6366201110e89ed9513617190157ecf50cce796e9402c59078b335faf4d3572",
+    "output/session.json": "dd894a8d9c809f4dc4786540ac0fee2638e7a0edfca70ba439381f179f449384",
+    "output/original-flow-hotfix-product0.32.6/gravity-sessions/latest.json": "64b81b61b08990682b39e70e7d061617cd1509267deed0682efff84d21dbf7f4",
+    "Iniciar-Cosmos2.cmd": "527114e80a6542d6ff768384353fa266836ede3bfe7879301b21339b2694463e",
+    "Abrir-Planetas.cmd": "527114e80a6542d6ff768384353fa266836ede3bfe7879301b21339b2694463e",
+    "Abrir-Planetas-e-Luas.cmd": "527114e80a6542d6ff768384353fa266836ede3bfe7879301b21339b2694463e"
+  },
+  "sources_sha256": {
+    "scripts/verify-creative-composition-v2.py": "5117390c8eb16931099c0e59c7dd6af53b12059a62286771c6bbb5702bd4eccd",
+    "output/creative-laboratory-staging-v2/preparation.json": "44c31e356d7fa83dc8d5fad7ee7b79650d0a0187e6a60e6d3f42b47dc3a9a9ca",
+    "output/creative-laboratory-staging-v2/app/experiment_composer.py": "4ce49c01d0250a8f7d3f78716056b304d5a6836588487c03f0c897fae5dd38ce",
+    "output/creative-laboratory-staging-v2/app/worker.py": "5d65073b30e447775954e369f1cf422bdb5ef57adfd0d4203608b98d18a8faf1",
+    "output/creative-laboratory-staging-v2/app/laboratory.py": "b7e3a9d68c18ee413f9063dcaa0a0be5638e778e9e10d5f2a3a83f43d712f148"
+  }
+}

@@ -1,0 +1,177 @@
+"""Owner-path laboratory journey: actual Windows controls and native renderer."""
+from pathlib import Path
+import argparse
+import copy
+import hashlib
+import json
+import math
+import time
+import traceback
+import urllib.request
+from cef_page_v3 import Page
+from ordinary_option_input_v4 import OptionInput
+
+ROOT=Path(__file__).resolve().parents[1]
+PRODUCT=ROOT/'output/original-flow-hotfix-product0.33.0'
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+
+
+def get(route='/api/state'):
+    return json.load(urllib.request.urlopen('http://127.0.0.1:4700'+route,timeout=20))
+
+
+def material(p):
+    return {k:copy.deepcopy(p.get(k)) for k in ('system_id','revision','time','paused','bodies','atlas_initial','interventions')}
+
+
+def main():
+    parser=argparse.ArgumentParser();parser.add_argument('--label',required=True);args=parser.parse_args();assert args.label.isalnum()
+    folder=ROOT/('output/native-creative-laboratory-'+args.label);out=ROOT/('evidence/native-creative-laboratory-'+args.label+'.json')
+    assert not folder.exists() and not out.exists();folder.mkdir()
+    proof=dict(accepted=False,completed=False,checks=[],captures=[],actions=[],javascript_errors=[],step='start',
+               scope='New unified native laboratory through original shortcut and ordinary Windows mouse/keyboard100/150%. Local gravitational composition and frozen instruments only; no future scheduler, four-force universal coupling or new performance admission.')
+    window=None
+    def save():out.write_text(json.dumps(proof,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+    try:
+        entry_path=ROOT/'evidence/creative-laboratory-entry-20261203a.json';entry=json.loads(entry_path.read_text());assert entry['accepted']
+        preserved=ROOT/'evidence/creative-laboratory-session-preservation-20261203b.json';old=json.loads(preserved.read_text());assert old['accepted']
+        session=json.loads((ROOT/'output/session.json').read_text());assert session==entry['session'] and session['localProductVersion']=='0.33.0'
+        proof['session']=session
+        protected_names=['config/local-working-product.json','output/original-flow-hotfix-product0.32.6/gravity-sessions/latest.json',
+                         'output/original-flow-hotfix-product0.33.0/navigation/favorites.json']
+        protected={n:sha(ROOT/n) for n in protected_names if (ROOT/n).exists()};proof['protected_sha256']=protected
+        manifest=json.loads((PRODUCT/'build-manifest.json').read_text());assert all(sha(PRODUCT/n)==h for n,h in manifest['files_sha256'].items())
+        proof['sources_sha256']={p.relative_to(ROOT).as_posix():sha(p) for p in (Path(__file__),PRODUCT/'build-manifest.json',entry_path,preserved)}
+        with Page() as page:
+            page.on('pageerror',lambda error:proof['javascript_errors'].append(error))
+            window=OptionInput(session['app'],page)
+            def wait(expression,timeout=60000):page.wait_for_function(expression,timeout=timeout)
+            def click(selector,condition=None):
+                proof['step']=selector;proof['actions']=window.actions;save();window.click(selector)
+                if condition:wait(condition)
+            def ready():wait('!pending&&!document.getElementById("workspace-save-baseline").disabled')
+            def choose(selector,value):
+                proof['step']='choose '+selector+' '+value;save();window.select(selector,str(value))
+            def fill(selector,value):
+                proof['step']='fill '+selector;save();window.fill(selector,value)
+            def capture(name):
+                time.sleep(.6);path=folder/(name+'.png');row=window.capture(path);row.update(path=path.relative_to(ROOT).as_posix(),sha256=sha(path));proof['captures'].append(row);save()
+            def check(name,**values):proof['checks'].append(dict(name=name,passed=True,**values));save()
+            wait('location.pathname==="/"&&appState&&!pending&&window.creativeLaboratory')
+            click('#experiment','!pending&&appState.mode==="experiment"');ready()
+            click('#load','!pending&&appState.physics?.system_id==='+json.dumps(old['saved_phase_metadata']['system_id']));ready()
+            initial=material(get()['physics']);assert initial==old['physical_before'];proof['owner_phase_before']=initial
+            assert len(get()['physics']['branches']['branches'])<30
+            baseline_id=version_id=None
+            for scale in (1,1.5):
+                tag='100' if scale==1 else '150';choose('#ui-scale',scale)
+                click('#workspace-collapse','getComputedStyle(document.getElementById("lab-panel")).display==="none"')
+                click('#workspace-reopen','getComputedStyle(document.getElementById("lab-panel")).display!=="none"')
+                click('#workspace-tab-compare')
+                if baseline_id is None:
+                    fill('#workspace-baseline-name','Ponto de partida do laboratório')
+                    click('#workspace-save-baseline','!pending&&!document.getElementById("workspace-restore-baseline").disabled');ready()
+                    baseline_id=page.evaluate('JSON.parse(sessionStorage.getItem("cosmos2-creative-baseline")).id')
+                else:
+                    click('#workspace-restore-baseline','!pending&&appState.physics.revision===0&&appState.physics.time===0');ready()
+                assert material(get()['physics'])==initial
+                click('#workspace-tab-build');click('#workspace-bodies')
+                choose('#edit-operation','create')
+                click('#prepare-body-edit','!pending&&!document.getElementById("body-edit-fields").disabled')
+                fill('#edit-name','Visitante do laboratório');fill('#edit-mass-kg','1e20')
+                click('#apply-body-edit','!pending&&appState.physics.bodies.length===5');ready()
+                p=get()['physics'];visitor=next(b['id'] for b in p['bodies'] if b['name']=='Visitante do laboratório')
+                earth=next(b['id'] for b in p['bodies'] if b.get('reference_id')=='sol:naif:399')
+                moon=next(b['id'] for b in p['bodies'] if b.get('reference_id')=='sol:naif:301')
+                sun=next(b['id'] for b in p['bodies'] if b.get('reference_id')=='sol:naif:10')
+                click('#composer-prepare','!pending&&!document.getElementById("composer-fields").disabled');ready()
+                if page.evaluate('document.getElementById("composer-list").children.length>0'):click('#composer-clear')
+                choose('#composer-body',sun);choose('#composer-kind','mass_factor');fill('#composer-factor','1000000');click('#composer-add')
+                before=material(get()['physics'])
+                click('#composer-apply','!pending&&document.getElementById("workspace-error").textContent.includes("Massa fora")');ready()
+                assert material(get()['physics'])==before;capture('invalid-combination-'+tag)
+                click('#composer-clear')
+                choose('#composer-body',earth);fill('#composer-factor','0.5');click('#composer-add')
+                choose('#composer-body',visitor);choose('#composer-kind','velocity_delta');fill('#composer-dvx','10');click('#composer-add')
+                choose('#composer-body',moon);choose('#composer-kind','mass_factor');fill('#composer-factor','0.8');click('#composer-add')
+                click('#composer-apply','!pending&&document.getElementById("composer-result").textContent.includes("3 alterações aplicadas")');ready()
+                combined=get()['physics'];group=combined['composition']['groups'][-1]
+                assert combined['revision']==before['revision']+3 and combined['time']==before['time'] and combined['paused']
+                assert len(group['operations'])==len(group['body_ids'])==3
+                assert combined['population_contract']['all_active_masses_gravitate'] and combined['population_contract']['active_mass_count']==5
+                for identifier,factor in [(earth,.5),(moon,.8)]:
+                    a=next(b for b in before['bodies'] if b['id']==identifier);b=next(b for b in combined['bodies'] if b['id']==identifier)
+                    assert math.isclose(b['mass'],a['mass']*factor,rel_tol=2e-15)
+                check('create_body_atomic_error_and_three_real_interventions_'+tag,group=group,active_masses=5)
+                capture('composed-'+tag)
+                click('#workspace-tab-observe');click('#gravity-fields summary')
+                phase=material(get()['physics'])
+                click('#measure-fields','!pending&&Boolean(appState.fields_preview)');ready()
+                field=get()['fields_preview'];assert len(field['source_ids'])==5 and set(field['source_ids'])=={b['id'] for b in combined['bodies']}
+                click('#view-fields');capture('five-source-field-'+tag)
+                click('#toggle-fields','!pending&&!appState.fields_visible');ready();assert material(get()['physics'])==phase
+                click('#clear-fields','!pending&&!appState.fields_preview');ready();assert material(get()['physics'])==phase
+                check('shared_scene_field_uses_all_five_sources_and_visibility_preserves_physics_'+tag,source_ids=field['source_ids'])
+                click('#workspace-tab-compare');click('#simulation-branches summary')
+                if version_id is None:
+                    fill('#branch-name','Combinação: massa e impulso')
+                    click('#branch-create','!pending&&appState.physics.branches.branches.length>=2');ready()
+                    version_id=page.evaluate('appState.physics.branches.active_id')
+                choose('#branch-first',baseline_id);choose('#branch-second',version_id)
+                click('#branch-compare','!pending&&Boolean(branchComparison)');ready()
+                comparison=page.evaluate('({same_physical_instant:branchComparison.same_physical_instant,first:branchComparison.first.id,second:branchComparison.second.id,differences:branchComparison.body_differences.length})')
+                assert comparison['same_physical_instant'] and comparison['first']==baseline_id and comparison['second']==version_id
+                check('saved_versions_compared_at_same_instant_'+tag,comparison=comparison)
+                choose('#rate','0.1')
+                click('#play','!pending&&!appState.physics.paused');time.sleep(.4)
+                click('#play','!pending&&appState.physics.paused');ready();assert get()['physics']['time']>combined['time']
+                click('#workspace-restore-baseline','!pending&&appState.physics.revision===0&&appState.physics.time===0');ready()
+                assert material(get()['physics'])==initial
+                check('evolution_pause_and_return_to_original_four_body_phase_'+tag)
+                click('#workspace-tab-observe');click('#open-spatial')
+                jupiter=next(b['id'] for b in initial['bodies'] if b.get('reference_id')=='sol:naif:599')
+                choose('#spatial-body',jupiter)
+                phase=material(get()['physics'])
+                click('#spatial-create','!spatialInstrument.pending&&(spatialInstrument.snapshot.active||Boolean(spatialInstrument.error))',)
+                assert get('/api/spatial/state')['active'],get('/api/spatial/state')
+                assert page.evaluate('getComputedStyle(document.getElementById("lab-panel")).display!=="none"')
+                capture('spatial-'+tag)
+                click('#spatial-visible','!spatialInstrument.pending&&!spatialInstrument.snapshot.artifact.view.visible')
+                assert material(get()['physics'])==phase
+                click('#workspace-edit','!pending&&!document.body.classList.contains("spatial-active")&&!document.getElementById("composer-prepare").disabled');ready()
+                assert material(get()['physics'])==phase
+                click('#workspace-tab-observe');click('#open-layers');choose('#layers-body',jupiter)
+                click('#layers-create','!layerInstrument.pending&&(layerInstrument.snapshot.active||Boolean(layerInstrument.error))')
+                assert get('/api/layers/state')['active'],get('/api/layers/state')
+                capture('layers-'+tag)
+                click('#layers-magnetic-visible','!layerInstrument.pending&&!layerInstrument.snapshot.artifact.visible.magnetic')
+                assert material(get()['physics'])==phase
+                click('#workspace-resume','!pending&&!appState.physics.paused');time.sleep(.2)
+                click('#play','!pending&&appState.physics.paused');ready()
+                assert not get('/api/layers/state')['active']
+                click('#workspace-tab-compare');click('#workspace-restore-baseline','!pending&&appState.physics.time===0&&appState.physics.revision===0');ready()
+                assert material(get()['physics'])==initial
+                check('same_panel_spatial_magnetic_visibility_restore_and_resume_'+tag)
+                click('#workspace-tab-build')
+            choose('#ui-scale','1');click('#save','!pending');ready()
+            saved=json.loads((PRODUCT/'gravity-sessions/latest.json').read_text());assert saved['system_id']==initial['system_id'] and saved['revision']==initial['revision']
+            assert sha(PRODUCT/'gravity-sessions'/saved['binary'])==saved['sha256']
+            click('#atlas','!pending&&appState.mode==="atlas"');capture('returned-atlas-100')
+            proof['owner_phase_after']=material(get()['physics']);assert proof['owner_phase_after']==initial
+            assert not proof['javascript_errors']
+            proof['actions']=window.actions
+        assert all(sha(ROOT/n)==h for n,h in protected.items())
+        assert all(sha(PRODUCT/n)==h for n,h in manifest['files_sha256'].items())
+        proof.update(accepted=True,completed=True,step='complete')
+    except Exception:
+        proof['failure']=traceback.format_exc()
+        if window:
+            proof['actions']=window.actions
+            try:
+                path=folder/'failure.png';row=window.capture(path);row.update(path=path.relative_to(ROOT).as_posix(),sha256=sha(path));proof['captures'].append(row)
+            except Exception:pass
+    save();print(json.dumps({k:proof.get(k) for k in ('accepted','completed','step','checks','failure')},ensure_ascii=False),flush=True)
+    return 0 if proof['accepted'] else 1
+
+
+if __name__=='__main__':raise SystemExit(main())

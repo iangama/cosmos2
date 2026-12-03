@@ -1,0 +1,34 @@
+{
+  "accepted": true,
+  "completed": true,
+  "scope": "Normal Windows AltF4 of the exact previously saved owner app; wait for its own app/server/launcher. No force termination or cross-process continuity claim.",
+  "actions": [
+    {
+      "input": "Windows keyboard",
+      "key": 115,
+      "ctrl": false,
+      "alt": true,
+      "scancode": 62,
+      "extended": false
+    }
+  ],
+  "processes": {
+    "app": {
+      "pid": 37772,
+      "exited": true,
+      "exit_code": 0
+    },
+    "server": {
+      "pid": 26628,
+      "exited": true,
+      "exit_code": 0
+    },
+    "launcher": {
+      "pid": 37516,
+      "exited": true,
+      "exit_code": 0
+    }
+  },
+  "preservation_sha256": "8c42541fa879370d143e820df58fe0a619e6a2519e8bcde19dd3f990af0e3cfc",
+  "script_sha256": "082d2efd4a3f71d5f8d0e1d26f9825aa07d8c4e4035242153e3e540b50ff0c4d"
+}

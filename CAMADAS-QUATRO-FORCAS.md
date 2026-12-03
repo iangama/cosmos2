@@ -93,6 +93,16 @@ essas variáveis. Conjunto de snapshots e ilustração continuam identificados.
 
 ## Integração da visualização na versão final — pedido de 14/11/2026
 
+**Atualização de03/12/2026:** o dono aprovou os exemplos das forças e pediu
+antecipar a união de Experimentos, Malha e Camadas em um laboratório que
+permita criar e combinar experimentos próprios. Após receber a visão pedida,
+o trabalho continua nessa prioridade. O adiamento das subseções históricas
+abaixo foi substituído por esse pedido. Exemplos permanecem entradas guiadas;
+combinações precisam declarar os modelos que realmente interagem. Referências
+congeladas e exibições não se tornam atuação física pelo agrupamento visual.
+Estado inicial desta atualização: integração nova ainda não implementada nem
+aceita. A seleção Gaia isolada foi preservada, sem instalação.
+
 Diretriz reafirmada em 15/11/2026, com pedido de separar nos registros centrais
 o trabalho atual do resultado obrigatório no produto final. Esta seção é o
 registro de referência dessa separação; AGENTS.md, ROADMAP-GERAL.md,

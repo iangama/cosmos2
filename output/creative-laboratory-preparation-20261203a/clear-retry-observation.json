@@ -1,0 +1,29 @@
+{
+  "events": [
+    {
+      "event": "Network.requestWillBeSent",
+      "requestId": "15252.7336",
+      "url": "http://127.0.0.1:4700/api/command",
+      "body": "{\"command\":\"clear_fields\"}",
+      "error": null,
+      "status": null
+    },
+    {
+      "event": "Network.responseReceived",
+      "requestId": "15252.7336",
+      "url": "http://127.0.0.1:4700/api/command",
+      "body": null,
+      "error": null,
+      "status": 200
+    }
+  ],
+  "actions": [
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#clear-fields",
+      "x": 208,
+      "y": 739
+    }
+  ]
+}

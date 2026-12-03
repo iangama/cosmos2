@@ -1,0 +1,206 @@
+'use strict';
+(()=>{
+  const node=id=>document.getElementById(id),root=node('lab-panel');
+  const state={tab:'build',collapsed:false,working:false,error:'',base:null,operations:[],applied:false,bodySignature:'',listSignature:'',baseline:null,result:''};
+  const text=(element,value)=>{if(element.textContent!==value)element.textContent=value;};
+  const fmt=value=>Number(value).toLocaleString('pt-BR',{maximumSignificantDigits:7});
+  const phase=p=>p?{system_id:p.system_id,edit_token:p.edit_token,revision:p.revision,expected_time:p.time,frame:p.contract.frame}:null;
+  const samePhase=(a,b)=>Boolean(a&&b&&Object.keys(a).every(key=>a[key]===b[key]));
+  const move=(id,target)=>{const element=node(id);if(element)node(target).append(element);};
+  const wrappers=['workspace-legacy-build','workspace-body-mount','workspace-legacy-additional','workspace-legacy-observe','workspace-details-mount','workspace-legacy-compare'];
+  for(const id of wrappers){
+    const old=node(id),field=document.createElement('fieldset');field.id=id;old.replaceWith(field);
+  }
+  // Keep the original controls and listeners. Each native instrument still owns
+  // its transaction, recovery and scientific admission.
+  const legacy=[...root.children].filter(element=>element.id!=='workspace-shell');
+  for(const element of legacy){
+    if(element.id==='lab-intro')node('workspace-intro').append(element);
+    else if(['gravity-experiences','lab-controls'].includes(element.id))node('workspace-legacy-build').append(element);
+    else if(element.id==='body-editor')node('workspace-body-mount').append(element);
+    else if(element.id==='simulation-branches')node('workspace-legacy-compare').append(element);
+    else if(element.id==='lab-origin'||element.classList.contains('scene-note'))node('workspace-source-mount').append(element);
+    else if(['gravity-probe','gravity-instruments','gravity-fields','instrument-history','solar-panel'].includes(element.id))node('workspace-legacy-observe').append(element);
+    else if(element.tagName==='DETAILS')node('workspace-legacy-additional').append(element);
+    else element.remove();
+  }
+  for(const id of ['play','reset'])move(id,'workspace-transport');
+  for(const id of ['open-spatial','open-layers'])move(id,'workspace-instruments');
+  for(const id of ['spatial-panel','layers-panel'])move(id,'workspace-reference-mount');
+  move('lab-details','workspace-details-mount');
+  text(node('experiment'),'Laboratório');
+  const reopen=document.createElement('button');reopen.id='workspace-reopen';reopen.type='button';reopen.hidden=true;
+  reopen.textContent='Abrir laboratório';reopen.setAttribute('aria-controls','lab-panel');reopen.setAttribute('aria-expanded','false');document.body.append(reopen);
+  try{state.baseline=JSON.parse(sessionStorage.getItem('cosmos2-creative-baseline')||'null');}catch{}
+
+  function instruments(){
+    const spatial=window.spatialInstrument,layer=window.layerInstrument;
+    return [{kind:'spatial',state:spatial?.snapshot,pending:spatial?.pending},{kind:'layers',state:layer?.snapshot,pending:layer?.pending}];
+  }
+  function referenceLock(){return instruments().some(item=>item.pending||item.state?.active||item.state?.busy||item.state?.recovery_required);}
+  function busy(){return state.working||pending||instruments().some(item=>item.pending||item.state?.busy);}
+  function showTab(name,focus=false){
+    if(!['build','observe','compare'].includes(name))return;
+    state.tab=name;state.collapsed=false;
+    for(const kind of ['build','observe','compare']){
+      node('workspace-'+kind).hidden=kind!==name;
+      const button=node('workspace-tab-'+kind);button.setAttribute('aria-selected',String(kind===name));button.tabIndex=kind===name?0:-1;
+    }
+    render();if(focus)node('workspace-tab-'+name).focus();
+  }
+  function reveal(id,tab){
+    showTab(tab);const element=node(id);
+    for(let parent=element;parent&&parent!==root;parent=parent.parentElement)if(parent.tagName==='DETAILS')parent.open=true;
+    element.scrollIntoView({block:'start'});
+    const focus=element.querySelector('summary,button,input,select');focus?.focus();
+  }
+  function openInstrument(kind){
+    showTab('observe');
+    for(const name of ['spatial','layers']){
+      node(name+'-panel').hidden=name!==kind;
+      node('open-'+name).setAttribute('aria-expanded',String(name===kind));
+    }
+    node(kind+'-panel').scrollIntoView({block:'start'});node(kind+'-panel-close').focus();
+  }
+  async function perform(request,message,path){
+    const value=await command(request,message,path);
+    if(!value)throw Error(node('notice').textContent||'A operação não foi confirmada.');
+    return value;
+  }
+  async function action(task){
+    if(busy())return;
+    state.working=true;state.error='';render();
+    try{return await task();}
+    catch(error){state.error=error.message;text(node('notice'),error.message);}
+    finally{state.working=false;render();}
+  }
+  async function closeReferences(){
+    const before=await referencePanels.readJSON('/api/state');
+    const protectedPhase=value=>JSON.stringify(Object.fromEntries(['system_id','revision','time','bodies','atlas_initial','interventions'].map(key=>[key,value.physics?.[key]])));
+    for(const kind of ['layers','spatial']){
+      const value=await referencePanels.readJSON('/api/'+kind+'/state');
+      if(value.busy)throw Error('Aguarde a confirmação da referência antes de voltar à edição.');
+      if(value.active||value.recovery_required){
+        await referencePanels.readJSON('/api/'+kind+'/command',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({command:'leave',guard:value.guard})},120000);
+      }
+    }
+    const after=await referencePanels.readJSON('/api/state');
+    if(protectedPhase(before)!==protectedPhase(after))throw Error('A fase mudou durante a restauração. Confira a cena antes de continuar.');
+    await updateState();
+  }
+  function rememberBaseline(record){
+    state.baseline={id:record.id,name:record.name,system_id:record.system_id,time:record.time};
+    sessionStorage.setItem('cosmos2-creative-baseline',JSON.stringify(state.baseline));
+  }
+  async function saveBaseline(name){
+    if(referenceLock())await closeReferences();
+    await perform({command:'pause'},'Experimento pausado para guardar uma versão.');
+    const p=appState?.physics;if(!p?.paused)throw Error('A fase pausada ainda não foi confirmada.');
+    const value=await perform({...phase(p),command:'create_branch',name},'Ponto de partida guardado.');
+    const record=value.ack?.result;if(!record?.id)throw Error('O arquivo da versão não foi confirmado.');
+    rememberBaseline(record);return record;
+  }
+  function describe(step,p){
+    const name=p?.bodies.find(body=>body.id===step.body_id)?.name||'Corpo indisponível';
+    return step.kind==='mass_factor'?name+' · massa ×'+fmt(step.factor):name+' · Δv = ['+step.delta_m_s.map(fmt).join('; ')+'] m/s';
+  }
+  function render(){
+    const p=appState?.physics,lab=appState?.mode==='experiment',locked=referenceLock(),waiting=busy();
+    document.body.classList.toggle('creative-laboratory',lab);
+    document.body.classList.toggle('workspace-collapsed',lab&&state.collapsed);
+    reopen.hidden=!lab||!state.collapsed;reopen.setAttribute('aria-expanded',String(!state.collapsed));
+    text(node('workspace-state'),!p?'Conectando à cena…':p.bodies.length+' corpos · '+(p.paused?'pausado':'em evolução')+'\nt = '+fmt(p.time*p.physical_scale.time_unit_s)+' s · revisão '+p.revision);
+    node('play').hidden=locked;node('play').disabled=waiting;
+    node('reset').disabled=waiting||locked;
+    node('workspace-resume').hidden=!locked;node('workspace-resume').disabled=waiting;
+    node('workspace-edit').hidden=!locked;node('workspace-edit').disabled=waiting;
+    node('workspace-reference-state').hidden=!locked;
+    text(node('workspace-reference-state'),instruments().some(item=>item.state?.recovery_required)?'Uma referência precisa de restauração. Volte à edição para recuperar a cena.':'Referências congeladas: a fase física está preservada. Feche as referências para editar ou retomar a evolução.');
+    text(node('workspace-error'),state.error);
+    for(const id of wrappers)node(id).disabled=waiting||locked;
+    for(const id of ['workspace-examples','workspace-bodies','workspace-copy-solar','workspace-save-baseline'])node(id).disabled=waiting||locked||!p;
+    node('workspace-restore-baseline').disabled=waiting||!state.baseline||!p;
+    text(node('workspace-baseline-state'),state.baseline?'Guardado: '+state.baseline.name+'\nUse Voltar ao ponto de partida para desfazer as alterações posteriores.':'Nenhum ponto de partida guardado neste percurso.');
+    const current=samePhase(state.base,phase(p))&&p?.paused;
+    node('composer-prepare').disabled=waiting||locked||!p;
+    node('composer-fields').disabled=waiting||locked||!current||state.applied;
+    node('composer-apply').disabled=waiting||locked||!current||!state.operations.length||state.applied;
+    node('composer-clear').disabled=waiting||!state.operations.length;
+    text(node('composer-phase'),!state.base?'Prepare a fase para montar sua combinação.':!current?'A cena mudou. Pause e prepare novamente; sua lista foi conservada.':state.applied?'Combinação aplicada. Prepare novamente para montar outra variação.':'Fase preparada · t = '+fmt(p.time*p.physical_scale.time_unit_s)+' s. As mudanças só serão aplicadas ao confirmar a lista.');
+    const bodySignature=JSON.stringify((p?.bodies||[]).map(body=>[body.id,body.name]));
+    if(state.bodySignature!==bodySignature){
+      const selected=node('composer-body').value;node('composer-body').replaceChildren(...(p?.bodies||[]).map(body=>new Option(body.name,body.id)));
+      if(p?.bodies.some(body=>body.id===selected))node('composer-body').value=selected;state.bodySignature=bodySignature;
+    }
+    const listSignature=JSON.stringify([state.operations,bodySignature,waiting]);
+    if(state.listSignature!==listSignature){
+      node('composer-list').replaceChildren(...state.operations.map((step,index)=>{
+        const row=document.createElement('li'),label=document.createElement('span'),remove=document.createElement('button');
+        label.textContent=describe(step,p);remove.type='button';remove.textContent='Remover alteração '+(index+1);remove.disabled=waiting;
+        remove.onclick=()=>{state.operations.splice(index,1);state.applied=false;state.result='';render();};row.append(label,remove);return row;
+      }));state.listSignature=listSignature;
+    }
+    node('composer-empty').hidden=state.operations.length>0;
+    const last=p?.composition?.groups?.at(-1);
+    text(node('composer-result'),state.result||(last?'Última combinação: '+last.label+'\n'+last.operations.length+' alterações em '+last.body_ids.length+' corpos, no mesmo instante.':''));
+  }
+  for(const kind of ['build','observe','compare'])node('workspace-tab-'+kind).onclick=()=>showTab(kind);
+  node('workspace-shell').querySelector('[role=tablist]').addEventListener('keydown',event=>{
+    const keys=['build','observe','compare'],index=keys.indexOf(state.tab);
+    if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;
+    event.preventDefault();showTab(event.key==='Home'?keys[0]:event.key==='End'?keys.at(-1):keys[(index+(event.key==='ArrowRight'?1:2))%3],true);
+  });
+  node('workspace-collapse').onclick=()=>{state.collapsed=true;render();reopen.focus();};
+  reopen.onclick=()=>{state.collapsed=false;render();node('workspace-collapse').focus();};
+  node('workspace-examples').onclick=()=>reveal('gravity-experiences','build');
+  node('workspace-bodies').onclick=()=>reveal('body-editor','build');
+  node('workspace-edit').onclick=()=>action(async()=>{await closeReferences();showTab('build');text(node('notice'),'Referências fechadas; fase preservada para editar.');});
+  node('workspace-resume').onclick=()=>action(async()=>{await closeReferences();await perform({command:'resume'},'Referências fechadas; evolução retomada.');});
+  node('workspace-copy-solar').onclick=()=>action(async()=>{
+    await saveBaseline('Antes da cópia do Atlas');
+    await perform({command:'atlas'},'Ponto de partida guardado; consultando o Atlas.');
+    const atlas=await referencePanels.readJSON('/api/atlas/state');
+    await perform({utc:atlas.epoch.utc},'Cópia pausada criada. Seu experimento anterior está guardado em Comparar.','/api/solar/experiment');
+    state.base=null;state.operations=[];state.result='';showTab('build');
+  });
+  node('workspace-save-baseline').onclick=()=>{
+    if(node('workspace-baseline-name').reportValidity())action(()=>saveBaseline(node('workspace-baseline-name').value));
+  };
+  node('workspace-restore-baseline').onclick=()=>action(async()=>{
+    if(!state.baseline)return;
+    if(referenceLock())await closeReferences();
+    await perform({command:'pause'},'Experimento pausado para restaurar o ponto de partida.');
+    await perform({...phase(appState.physics),command:'load_branch',branch_id:state.baseline.id},'Ponto de partida restaurado e pausado.');
+    state.base=null;state.applied=false;state.result='Ponto de partida restaurado. Sua lista de alterações foi conservada para outra tentativa.';
+  });
+  node('composer-prepare').onclick=()=>action(async()=>{
+    await perform({command:'pause'},'Experimento pausado para montar sua combinação.');
+    if(!appState?.physics?.paused)throw Error('A fase pausada ainda não foi confirmada.');
+    state.base=phase(appState.physics);state.applied=false;state.result='';
+  });
+  function chooseKind(){
+    const impulse=node('composer-kind').value==='velocity_delta';node('composer-factor-field').hidden=impulse;node('composer-factor').disabled=impulse;
+    node('composer-velocity-fields').hidden=!impulse;node('composer-velocity-fields').disabled=!impulse;
+  }
+  node('composer-kind').onchange=chooseKind;chooseKind();
+  node('composer-form').onsubmit=event=>{
+    event.preventDefault();if(node('composer-fields').disabled||!node('composer-form').reportValidity())return;
+    if(state.operations.length>=16){state.error='Esta combinação permite até16 alterações.';render();return;}
+    const body_id=node('composer-body').value,kind=node('composer-kind').value;
+    state.operations.push(kind==='mass_factor'?{kind,body_id,factor:Number(node('composer-factor').value)}:{kind,body_id,delta_m_s:['x','y','z'].map(key=>Number(node('composer-dv'+key).value))});
+    state.applied=false;state.result='';render();
+  };
+  node('composer-clear').onclick=()=>{state.operations=[];state.applied=false;state.result='Lista limpa; a fase física foi preservada.';render();};
+  node('composer-apply').onclick=()=>{
+    if(!node('composer-label').reportValidity()||node('composer-apply').disabled)return;
+    action(async()=>{
+      const value=await perform({...state.base,command:'compose_interventions',label:node('composer-label').value,operations:structuredClone(state.operations)},'Combinação aplicada no mesmo instante; experimento pausado.');
+      const result=value.ack?.result;if(!result?.group)throw Error('A composição não foi confirmada pelo processo físico.');
+      state.base=phase(appState.physics);state.applied=true;
+      state.result=result.group.operations.length+' alterações aplicadas em '+result.changes+' corpos.\nΔM externo: '+fmt(result.external_mass_delta_kg)+' kg\nΔE externo: '+fmt(result.external_energy_delta_J)+' J\nInicie a evolução para observar a interação.';
+    });
+  };
+  window.creativeLaboratory={openInstrument,showTab,render};
+  window.updateCreativeLaboratory=render;
+  setInterval(render,300);render();
+})();
