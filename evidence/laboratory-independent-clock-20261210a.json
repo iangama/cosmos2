@@ -1,0 +1,14 @@
+{
+  "accepted": true,
+  "completed": true,
+  "checks": [
+    "rejeicoes_preservam_estado_e_relogio",
+    "copia_independente_tem_epoca_solicitada_e_conserva_relogio",
+    "copia_tradicional_conserva_contrato_de_relogio"
+  ],
+  "sources_sha256": {
+    "scripts/verify-laboratory-copy-clock.py": "845bf0f4b77f74768e69c1a753721a523d181aa5499c40de4c340da94c27e581",
+    "output/creative-laboratory-clock-staging/preparation.json": "80f6b085ba75bb6f046051500317d1cdc1301c39b8d158389ba8c6fc65425855",
+    "output/creative-laboratory-clock-staging/app/server.py": "599e52521bdfae12202eebc07321dfcb4949c19d0d228053a0f2b15b4441e6f9"
+  }
+}

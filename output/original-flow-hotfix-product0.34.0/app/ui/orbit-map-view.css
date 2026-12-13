@@ -1,0 +1,18 @@
+#orbit-map-panel{max-width:100%;min-width:0;margin:12px 0 18px;padding:14px;border:1px solid #355261;border-radius:9px;background:#10232d;font-size:14px}
+#orbit-map-panel[hidden]{display:none}
+.orbit-map-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.orbit-map-tools label{display:flex;flex-direction:column;gap:5px;min-width:0;max-width:100%;font-size:14px}
+.orbit-map-tools select{max-width:100%;min-width:190px}
+.orbit-map-tools input{width:90px;max-width:100%;font-size:14px}
+.orbit-map-tools button{font-size:14px}
+#orbit-map-context,#orbit-map-count,#orbit-map-empty{line-height:1.5;overflow-wrap:anywhere;font-size:14px}
+#orbit-map-legend{margin-top:12px;padding:10px;border:1px solid #36515f;border-radius:6px}
+#orbit-map-legend-title{font-weight:600;font-size:14px}
+#orbit-map-gradient{height:16px;border:1px solid #607985;border-radius:3px;margin-top:9px}
+.orbit-map-bounds{display:flex;justify-content:space-between;gap:15px;font-variant-numeric:tabular-nums;margin-top:5px;font-size:14px}
+#orbit-map-legend-note{font-size:14px;line-height:1.45;margin-bottom:0}
+#orbit-map-reading{display:block;white-space:pre-line;line-height:1.55;font-size:14px;padding:12px 0 0;overflow-wrap:anywhere}
+
+.orbit-map-tools [hidden]{display:none!important}
+#orbit-map-details{margin:14px 0;padding:14px;border:1px solid #355261;border-radius:9px;background:#10232d;min-width:0;max-width:100%}
+#orbit-map-details[hidden]{display:none}

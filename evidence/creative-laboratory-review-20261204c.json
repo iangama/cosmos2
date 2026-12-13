@@ -1,0 +1,176 @@
+{
+  "scope": "Testes das referências de Júpiter em uma cópia temporária da época que já estava no Atlas. Ações pelos controles visíveis do Windows. A cena salva do dono tem época própria, 1995.",
+  "version": "0.33.0",
+  "session_started": "2026-12-04T10:32:55Z",
+  "previous_review": "evidence/creative-laboratory-review-20261204b.json",
+  "checks": {
+    "copia_temporaria_pelo_Atlas": {
+      "nome_do_botao": "Criar cena com Júpiter",
+      "epoca": "2026-10-11T12:00:00.000Z",
+      "corpos": [
+        "Sol",
+        "Terra",
+        "Lua",
+        "Júpiter"
+      ]
+    }
+  },
+  "captures": [],
+  "save_before": {
+    "output/original-flow-hotfix-product0.33.0/gravity-sessions/latest.json": "6b52e2d3474667b2cbafcb768fdcf1cd90b8e0f4299eb4905ed494e8acb6e038",
+    "output/original-flow-hotfix-product0.33.0/gravity-sessions/05162f59ec4743799d0af9096362a5d1.bin": "c5716f6ede18f0fb9747686f8515b6f058820c28cd336216b1e2bd26ac24974a"
+  },
+  "last_action": "#workspace-tab-build",
+  "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 49, in <module>\n  File \"<stdin>\", line 31, in click\n  File \"<stdin>\", line 27, in wait\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\cef_page_v2.py\", line 40, in wait_for_function\n    raise TimeoutError(expression)\nTimeoutError: (() => {try {return Boolean(document.querySelector(\"#open-layers\")?.getBoundingClientRect().width>0&&!document.querySelector(\"#open-layers\").matches(':disabled'));}catch {return false;}})()\n",
+  "failing_action": "#open-layers",
+  "cleanup_error": "Traceback (most recent call last):\n  File \"<stdin>\", line 93, in <module>\n  File \"<stdin>\", line 32, in click\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\ordinary_native_input_v10.py\", line 27, in click\n    return self.click_at(row['x']*width/row['vw'],row['y']*height/row['vh'],selector)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\ordinary_native_input_v9.py\", line 123, in click_at\n    self.assert_foreground()\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\ordinary_native_input_v9.py\", line 114, in assert_foreground\n    assert self.pid in ancestors, 'Input refused: foreground is not Cosmos2 or its owned dialog'\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Input refused: foreground is not Cosmos2 or its owned dialog\n",
+  "actions": [
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#copy-solar"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#copy-solar",
+      "x": 178,
+      "y": 738
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-tab-observe",
+      "x": 213,
+      "y": 302
+    }
+  ],
+  "save_after": {
+    "output/original-flow-hotfix-product0.33.0/gravity-sessions/latest.json": "6b52e2d3474667b2cbafcb768fdcf1cd90b8e0f4299eb4905ed494e8acb6e038",
+    "output/original-flow-hotfix-product0.33.0/gravity-sessions/05162f59ec4743799d0af9096362a5d1.bin": "c5716f6ede18f0fb9747686f8515b6f058820c28cd336216b1e2bd26ac24974a"
+  },
+  "saved_bytes_preserved": true,
+  "finished_utc": "2026-12-04T10:39:02.409063+00:00",
+  "review_passed": false
+}

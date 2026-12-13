@@ -1,0 +1,31 @@
+{
+  "accepted": false,
+  "completed": false,
+  "candidate": "0.36.0",
+  "protected": {},
+  "copied": {},
+  "entries": {},
+  "original_context": {
+    "et": 844992069.1823514,
+    "navigation": {
+      "Anchor": "Earth",
+      "Position": [
+        -24025811.588363647,
+        2567114.749847412,
+        -7821144.378005981
+      ],
+      "ReferenceFrame": "Root",
+      "Timestamp": "2026 OCT 11 12:00:00",
+      "Up": [
+        -0.1212728796083355,
+        0.7707304953390799,
+        0.6255137026683577
+      ]
+    },
+    "paused": true,
+    "rate": 0.0,
+    "utc": "2026-10-11T12:00:00.000"
+  },
+  "closed_system": "19d87a5e9f134456a5bce436593a57b3",
+  "failure": "Traceback (most recent call last):\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\select-laboratory-guidance.py\", line 130, in main\n    proof['idle_before'] = idle()\n                           ^^^^^^\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\preserve-working-stars-layer-session-v1.py\", line 33, in idle\n    assert not processes and not connected, 'Live session: preserve through its original Save button before switching.'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Live session: preserve through its original Save button before switching.\n"
+}

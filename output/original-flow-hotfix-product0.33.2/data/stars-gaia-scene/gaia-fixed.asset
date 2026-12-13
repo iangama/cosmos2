@@ -1,0 +1,13 @@
+-- Proposed isolated catalogue layer; no auto-install or physical stellar radii.
+local Node = {
+  Identifier = "CosmosGaiaDR3Fixed2016", Parent = "Root",
+  Renderable = {
+    Type = "RenderablePointCloud", Enabled = false,
+    File = asset.resource("stars.csv"), Unit = "m", UseCaching = false,
+    DataMapping = { X = "x", Y = "y", Z = "z", Name = "id" },
+    Coloring = { FixedColor = { 0.55, 0.80, 1.0 } }
+  },
+  GUI = { Name = "Gaia DR3 · posições estimadas J2016.0", Path = "/Cosmos2/Estrelas" }
+}
+asset.onInitialize(function() openspace.addSceneGraphNode(Node) end)
+asset.onDeinitialize(function() openspace.removeSceneGraphNode(Node) end)

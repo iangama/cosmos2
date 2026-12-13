@@ -1,0 +1,65 @@
+{
+  "accepted": true,
+  "completed": true,
+  "candidate": "0.33.3",
+  "scope": "Laboratório local, cópia compatível e relógio do Atlas, resultados automáticos, edição, evolução, malha e campo joviano.",
+  "runs": "Em 100% foram usados os controles concluídos na tentativa A. Em 150% o teste A aguardou insuficientemente a habilitação do campo Nome. O teste B retomou o mesmo ponto após a recuperação e concluiu os controles de 150%.",
+  "checks": {
+    "100": [
+      "recolher_e_reabrir_100",
+      "create_body_atomic_error_and_three_real_interventions_100",
+      "shared_scene_field_uses_all_five_sources_and_visibility_preserves_physics_100",
+      "saved_versions_compared_at_same_instant_100",
+      "evolution_pause_and_return_to_original_four_body_phase_100",
+      "same_panel_spatial_magnetic_visibility_restore_and_resume_100"
+    ],
+    "150": [
+      "recolher_e_reabrir_150",
+      "create_body_atomic_error_and_three_real_interventions_150",
+      "shared_scene_field_uses_all_five_sources_and_visibility_preserves_physics_150",
+      "saved_versions_compared_at_same_instant_150",
+      "evolution_pause_and_return_to_original_four_body_phase_150",
+      "same_panel_spatial_magnetic_visibility_restore_and_resume_150"
+    ]
+  },
+  "atlas": {
+    "utc": "2026-10-11T12:00:00.000Z",
+    "et": 844992069.1823514,
+    "paused": true
+  },
+  "restored_system": "19d87a5e9f134456a5bce436593a57b3",
+  "evidence_sha256": {
+    "evidence/laboratory-clock-selection-20261212a.json": "12c676cc2acbaceeccdd747cb3df2c4029cd62ef3eb110bafc43db1440214e8d",
+    "evidence/native-laboratory-guidance-20261212b.json": "dd5a7517e1829950f0185d7a08f61d3c08b2f6528be7e430553147f6d116c660",
+    "evidence/native-creative-laboratory-20261212a.json": "9d017b1473bbcabc83c2f3fbcda34946a3df62f5b2a925ef0109982fde197eac",
+    "evidence/native-creative-laboratory-20261212b.json": "6d96b9790e0550074a1f580a1de2fdb2f04e7f8d871cf65ec74cf4e078c3d25f"
+  },
+  "captures_sha256": {
+    "output/native-laboratory-guidance-20261212b/diferencas-inicio-1.png": "c8e38deac5b45b451e9c107bfa5165794513b21ec4e837ebcbd2450b1eb118db",
+    "output/native-laboratory-guidance-20261212b/diferencas-1.png": "c8e38deac5b45b451e9c107bfa5165794513b21ec4e837ebcbd2450b1eb118db",
+    "output/native-laboratory-guidance-20261212b/epoca-1995-1.png": "2506bdf34b93462111325ab5af8614c0e08c7ff03860deb9b84370427bb66006",
+    "output/native-laboratory-guidance-20261212b/jupiter-2026-1.png": "f2de14d866a6932614050f791c017bba04ce6009a2a1e3ed122f5890c94b7a64",
+    "output/native-laboratory-guidance-20261212b/diferencas-inicio-1.5.png": "069539bd33d270ff0f660e29e6847b519f05bb1c63a522cb1743135cda0cdd36",
+    "output/native-laboratory-guidance-20261212b/diferencas-1.5.png": "069539bd33d270ff0f660e29e6847b519f05bb1c63a522cb1743135cda0cdd36",
+    "output/native-laboratory-guidance-20261212b/epoca-1995-1.5.png": "847115325f83ede932077fc20457579d0552fda429c658b670728deee4f585b4",
+    "output/native-laboratory-guidance-20261212b/jupiter-2026-1.5.png": "164bb2763b0fdbe2562d303b09e66f242c7b46365b593a1b2c1bb324d988672f",
+    "output/native-laboratory-guidance-20261212b/Atlas-restaurado.png": "bbe2e441c832c4571a533972cba9736632b59d2b4b3b101e24f517cfae27aed4",
+    "output/native-creative-laboratory-20261212a/invalid-combination-100.png": "b17edbac8dd3a1527fb021f31d964ca1bab94e5fe0402a3604a8635207530aff",
+    "output/native-creative-laboratory-20261212a/composed-100.png": "339ec3f570abaa96a827d932cd170caf97aa9b60a44e29264ad702dcb5ed0324",
+    "output/native-creative-laboratory-20261212a/five-source-field-100.png": "3680b9de05d1e6d60cadd912e9fa6a0c11b29f0faab635a38a42d340e2dfa25e",
+    "output/native-creative-laboratory-20261212a/comparacao-por-corpo-100.png": "e3ab5c945a888a6cb9110b919a694f07e0c9c8780d8cbbf53a5f9e53aea84919",
+    "output/native-creative-laboratory-20261212a/fim-da-comparacao-100.png": "e3ab5c945a888a6cb9110b919a694f07e0c9c8780d8cbbf53a5f9e53aea84919",
+    "output/native-creative-laboratory-20261212a/spatial-100.png": "1e694bb6685b5d2150f47b87a7fc23c943206062a273c8bd28d5737be4fd71de",
+    "output/native-creative-laboratory-20261212a/layers-100.png": "8db119e1f2bd327da64133bfed6732c5f077d364a354268b4d4ed50f94aa7e1f",
+    "output/native-creative-laboratory-20261212a/failure.png": "728f7a13d248a72c5618e2a333f256db1792e7593a326522976c4a1b4735bffb",
+    "output/native-creative-laboratory-20261212b/invalid-combination-150.png": "3ef71284b9c054a35d44803e6c6e80e03c127490f827394f1668b2292f899bf5",
+    "output/native-creative-laboratory-20261212b/composed-150.png": "716153e7763c2e854c5d74d2f5b68656f9c732a88f97200b62beff8260bb9149",
+    "output/native-creative-laboratory-20261212b/five-source-field-150.png": "2ebbe4b48d19c26604aad9f48d325284b1457da0a8cdb2f2b7292623a7136499",
+    "output/native-creative-laboratory-20261212b/comparacao-por-corpo-150.png": "f3fd361b3dee594d18d7d9af4fc88b39848c54c5cd0d4c4a7f82472d2a6392c6",
+    "output/native-creative-laboratory-20261212b/fim-da-comparacao-150.png": "f3fd361b3dee594d18d7d9af4fc88b39848c54c5cd0d4c4a7f82472d2a6392c6",
+    "output/native-creative-laboratory-20261212b/spatial-150.png": "f8e88170ea8a988440a94a2b87011762dc354eeec956ce876430162a9dc20243",
+    "output/native-creative-laboratory-20261212b/layers-150.png": "32a809bee01f5b3458906ad81edfa720d96d2d32fb38833844c262ce3ddc98d7",
+    "output/native-creative-laboratory-20261212b/returned-atlas-100.png": "6aeccc11a6801f0576b00ac3068c382a145e248bb545ff362165a3c61c7c39cb"
+  },
+  "manifest_sha256": "4c90a332e73f8671eaacd3604c2ddbea1cbeae75d182cd869d5f0abf5164a398"
+}

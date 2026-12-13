@@ -1,0 +1,14 @@
+{
+  "accepted": true,
+  "completed": true,
+  "installed": false,
+  "native_user_flow_accepted": false,
+  "checks": [
+    "primeiro_corpo_em_repouso",
+    "evolucao_e_retorno_ao_ramo"
+  ],
+  "sources_sha256": {
+    "output/creative-laboratory-empty-staging/preparation.json": "9083cdb735a313f80a63b4aeedfa1078c5007d17690156d8dd1f84176fa11011",
+    "output/creative-laboratory-empty-staging/app/session.py": "69aae597b74193ec418dccdcd89ca22b5ad6677f0fe94555626ac987d107e4b0"
+  }
+}

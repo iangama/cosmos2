@@ -1,0 +1,156 @@
+{
+  "accepted": true,
+  "completed": true,
+  "installed": false,
+  "native_user_flow_accepted": false,
+  "checks": [
+    {
+      "name": "copias-reais-cinco-modelos-1",
+      "passed": true
+    },
+    {
+      "name": "busca-independente-e-recuperacao-1",
+      "passed": true
+    },
+    {
+      "name": "nova-tentativa-sem-duplicar-arquivo-1",
+      "passed": true
+    },
+    {
+      "name": "cena-vazia-cancelar-criar-e-restaurar-1",
+      "passed": true
+    },
+    {
+      "name": "agendar-e-cancelar-1",
+      "passed": true
+    },
+    {
+      "name": "compose-mass-and-impulse-1",
+      "passed": true
+    },
+    {
+      "name": "panel-layout-collapse-keyboard-and-reference-route-1",
+      "passed": true
+    },
+    {
+      "name": "copias-reais-cinco-modelos-1.5",
+      "passed": true
+    },
+    {
+      "name": "busca-independente-e-recuperacao-1.5",
+      "passed": true
+    },
+    {
+      "name": "nova-tentativa-sem-duplicar-arquivo-1.5",
+      "passed": true
+    },
+    {
+      "name": "cena-vazia-cancelar-criar-e-restaurar-1.5",
+      "passed": true
+    },
+    {
+      "name": "agendar-e-cancelar-1.5",
+      "passed": true
+    },
+    {
+      "name": "compose-mass-and-impulse-1.5",
+      "passed": true
+    },
+    {
+      "name": "panel-layout-collapse-keyboard-and-reference-route-1.5",
+      "passed": true
+    },
+    {
+      "name": "frozen-reference-restoration-remains-scrollable-at150",
+      "passed": true
+    },
+    {
+      "name": "domain-error-retains-list-and-recovers",
+      "passed": true
+    },
+    {
+      "name": "saved-starting-point-restores-scene-and-retains-draft",
+      "passed": true
+    },
+    {
+      "name": "frozen-reference-close-preserves-phase-before-resume",
+      "passed": true
+    },
+    {
+      "name": "reference-restoration-change-stops-resume-and-explains-recovery",
+      "passed": true
+    },
+    {
+      "name": "in-flight-composition-disables-repeat-but-tabs-remain-usable",
+      "passed": true
+    },
+    {
+      "name": "atlas-copy-saves-current-scene-before-replacement",
+      "passed": true
+    }
+  ],
+  "captures": [
+    {
+      "path": "output/creative-laboratory-ui-20261212studiesb/orbita-1.png",
+      "sha256": "f7fd858833b6adcf3faa67d269db976dcac597f370a23f6bf6fdd9599c344aaa"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261212studiesb/rede-1.png",
+      "sha256": "1e701a6edc7379d51da82ed6a5947dda9e2675f9cb6e0e2d0d0473a6eae5efab"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261212studiesb/vazia-1.png",
+      "sha256": "e744d61c0d1b9da84ace320c03e2c35f49a64fd98a1c933e858d671bf3d57ca2"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261212studiesb/agenda-1.png",
+      "sha256": "138734d829f2a76dea7596e49bd76ef17534f34d5b1fb8be452051667c8e841b"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261212studiesb/composed-1.png",
+      "sha256": "759afe1da33070c3223d21f0fb133b632d9021ee20548e26b6e86dddc70a3113"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261212studiesb/references-1.png",
+      "sha256": "6178c04f395fd9adc9613a75cff7bf5b03b89e48a93f6f6f8ba29479aa14bff2"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261212studiesb/orbita-1.5.png",
+      "sha256": "bf5e60c7770c3556593e31676482eb6ee418776b7713f1d81e496af1e528065a"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261212studiesb/rede-1.5.png",
+      "sha256": "3f02425c8c51c48c80e8d60518874ed5b34066083feecd8114d4e3781c1e670b"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261212studiesb/vazia-1.5.png",
+      "sha256": "8f9e26c9cf5b4c3bc3c65e53e6eb4f9fca629670163df6b5980fbbcacb9b2c66"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261212studiesb/agenda-1.5.png",
+      "sha256": "04c684d991d66f6c7ec6bf0914072de73b838385416242f5537050ac995f0bb1"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261212studiesb/composed-1.5.png",
+      "sha256": "a65bb2474280b184f5ebafe275b241f1a364a046f7972e0bdd016ec0306edb6c"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261212studiesb/references-1.5.png",
+      "sha256": "c6b0e605abc69a93121d501578a3a0780f23cd1b0a16840c825eb4779ba01a8a"
+    }
+  ],
+  "sources_sha256": {
+    "scripts/verify-creative-laboratory-ui-v7.cjs": "faa568efec189b4c683abffc60345001ba682a25c5cb8674516a0c62a8a9bdf2",
+    "scripts/verify-laboratory-studies.py": "01af701aa8f4e535f292e8bb1185449e6d2a4f2a7f737645c9725dbb297e6e49",
+    "output/creative-laboratory-studies-staging/app/ui/index.html": "0681f3819954e85166310cd6e0afed9d7bc7707c2bb8d53dd0c5a07c978d821a",
+    "output/creative-laboratory-studies-staging/app/ui/laboratory.js": "c3d80ec1c6d8525d257e68f3ef66199319857ba08cd25dade2523662b0511948",
+    "output/creative-laboratory-studies-staging/app/ui/laboratory.css": "2c95fea82145f742955b50e18664f0e54f344b8d5170bca9dd0e12a9671e8a69",
+    "output/creative-laboratory-studies-staging/app/ui/branches.js": "abd5158263a608264b8f762470b667ec4b192aac9eb2ad2ff966df2f609150e5",
+    "output/creative-laboratory-studies-staging/app/ui/force-studies.js": "b62d41360a48f4ed7a575cb3852728a11099c5d0168c45a0274c012af75c6552",
+    "output/creative-laboratory-studies-staging/app/ui/reference-panels.js": "9cc8c3977c4d10c73afc59917325b9265e0e0610277c9c1d3600c2f7b7ff0a93",
+    "output/creative-laboratory-studies-staging/app/ui/is6-spatial.js": "0fe52918c8461fb161098533e4d4bf1894364e2366b9c8d74cbb8e614454706d",
+    "output/creative-laboratory-studies-staging/app/ui/is6-layers.js": "438553f0874d42fafde6fdf89ac2f9557a74983fb3a28800029a195e6ece2f18",
+    "output/creative-laboratory-studies-staging/app/ui/option-controls.js": "5da97aa96e18f08c01fde7e5754adcf0832aa1dde2b71d5a4eb5bdd0e7e19050"
+  },
+  "scope": "Isolated Chromium with actual prepared UI and controlled HTTP phase/reference fixtures. Force examples use the staged Python models in a temporary folder. No native scene, original shortcut or delivered-product acceptance."
+}

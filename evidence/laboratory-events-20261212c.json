@@ -1,0 +1,24 @@
+{
+  "accepted": true,
+  "completed": true,
+  "installed": false,
+  "native_user_flow_accepted": false,
+  "checks": [
+    "ordem_temporal_duplicata_fase_antiga_e_alvo_protegido",
+    "ramo_preserva_agenda_arquivo_antigo_sem_eventos_e_admissao_atomica",
+    "dois_instantes_exatos_com_reabertura_sem_repeticao",
+    "falha_no_instante_conserva_evento_e_permite_cancelar_e_retomar",
+    "processo_fisico_aplica_impulso_de_10_m_s_apos_um_segundo"
+  ],
+  "sources_sha256": {
+    "scripts/verify-laboratory-events.py": "dd48033613ace342f8aaab54e964e1f7dc391b17a2d574288122f90558232491",
+    "output/creative-laboratory-events-staging/preparation.json": "789fff498e03da50edd36248af42a7c46e07ef592552b1a824de61162f87c460",
+    "output/creative-laboratory-events-staging/app/experiment_composer.py": "54e59c09797ee839ccf6113a5fb5ebdd0cef89c2ef9e2103a4c1ab1f92dfccb8",
+    "output/creative-laboratory-events-staging/app/laboratory.py": "7b25e8a4a334c15d2cd246e4fce0a4cec72362a37bedc91b6876e82cf8083ab8",
+    "output/creative-laboratory-events-staging/app/session.py": "69aae597b74193ec418dccdcd89ca22b5ad6677f0fe94555626ac987d107e4b0",
+    "output/creative-laboratory-events-staging/app/ui/index.html": "96fea8150f5b0f9c22c2c7c5520548794f42e4efa4c6daad82a6b4e9017704c7",
+    "output/creative-laboratory-events-staging/app/ui/laboratory.css": "7c106dcabfa254559223ee0100ad0ca27a1230ba5e14e49c5694d08a2b10c03c",
+    "output/creative-laboratory-events-staging/app/ui/laboratory.js": "bd4fa5d86aeda561e95ba8a311aa8e136ed1f92b4234f691c2d958ed10503759",
+    "output/creative-laboratory-events-staging/app/worker.py": "c74c5c74d846af4713af2e36ff42912182fa2dbf330fc9e32271c606a82b85aa"
+  }
+}

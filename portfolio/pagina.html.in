@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Cosmos 2 · Laboratório de gravitação | Ian Gama</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#070e17;color:#f2f5fa;font:16px/1.55 "Segoe UI",Arial,sans-serif;--a:#7de5da;--b:#ffc377;--edge:#263544;--sub:#abc0d1}
+main,header,footer{width:min(1152px,90%);margin:auto}
+header,footer,nav,.row,.legend{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+header{padding:23px 0;border-bottom:1px solid var(--edge)}
+.logo{font-weight:650;letter-spacing:.15em;display:flex;gap:12px;align-items:center}
+.logo svg{width:36px}a{color:var(--a);text-underline-offset:4px}
+nav a{font-size:.9rem;color:var(--sub);text-decoration:none}nav a:hover{text-decoration:underline;color:white}
+.hero{display:grid;grid-template-columns: .82fr 1.25fr;gap:6%;align-items:center;padding:54px 0 58px}
+small,.kicker{font:600 12px/1.6 Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--a)}
+h1,h2,h3,p{margin:0}h1{letter-spacing:-.065em;font-size:clamp(3.6rem,6.4vw,5.6rem);line-height:1.05;margin:12px 0 22px}
+h1 em{color:var(--a);font-style:normal}h2{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.16;letter-spacing:-.04em;margin:7px 0 16px}
+h3{font-size:1.22rem;line-height:1.3;margin-bottom:9px;letter-spacing:-.02em}
+p,summary,footer{color:var(--sub)}.lead{font-size:1.13rem;max-width:39ch}
+.figure{border:1px solid #354858;border-radius:18px;overflow:hidden;background:#0c1825;box-shadow:0 18px 65px #0003}
+.legend{padding:16px 20px;font-size:.87rem;gap:10px;background:#0b1621}
+.legend span{display:flex;align-items:center;gap:7px}.legend i{width:23px;border-top:2px solid var(--a)}.legend .n{border-top:2px dashed var(--b)}
+#plot{display:block;width:100%;background:radial-gradient(ellipse at 58% 52%,#122a3c,#050e18 76%);border-block:1px solid var(--edge)}
+.figure .row{font-size:.9rem}.controls{padding:20px}
+output{font-variant-numeric:tabular-nums;color:#edfaff}#tick{font:600 1rem Consolas,monospace}
+input{margin:12px 0 6px;accent-color:var(--a);width:100%;display:block;cursor:pointer;height:24px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}
+.stats div{border-top:1px solid var(--edge);padding-top:13px;font-size:.86rem;color:var(--sub)}
+.stats output{font-size:clamp(1.25rem,2.25vw,1.7rem);color:var(--a);display:block;font-weight:600;letter-spacing:-.035em}
+button{cursor:pointer;font:inherit;color:inherit;background:#0c1825;border:1px solid #374a5b;border-radius:8px;padding:9px 14px;line-height:1.45}
+button:hover{border-color:var(--a)}button[aria-pressed=true]{background:var(--a);color:#071b1e;border-color:var(--a);font-weight:650}
+:focus-visible{outline:3px solid var(--b);outline-offset:4px}
+.picker{margin:27px 0 13px}.picker b{font-size:.95rem}.choices{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.choices button{min-width:58px}.hint{font-size:.92rem;max-width:47ch}
+details{font-size:.93rem;color:var(--sub);border-top:1px solid var(--edge);margin-top:21px;padding-top:15px}
+summary{cursor:pointer;color:var(--a)}details p{margin-top:12px}
+section+section{border-top:1px solid var(--edge);padding:48px 0}
+.gallery{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(235px,1fr);gap:4%;align-items:start;margin-top:24px}
+#shot{padding:0;display:block;overflow:hidden;width:100%;background:#060b12;cursor:zoom-in}
+img{display:block;width:100%;height:auto}#shots{display:grid;gap:6px;margin-bottom:22px}
+#shots button{text-align:left;background:transparent;border:0;border-radius:0;border-left:2px solid var(--edge);color:var(--sub)}
+#shots button:hover{color:white}#shots button[aria-pressed=true]{color:var(--a);border-color:var(--a);background:#132633}
+#description{margin-top:6px}.note{font-size:.86rem;color:var(--sub);margin-top:9px}
+dialog{max-width:min(96vw,1540px);max-height:96vh;padding:10px;background:#0b1520;border:1px solid #3a4b62;border-radius:14px}
+dialog::backdrop{background:#010509ed}dialog img{object-fit:contain;max-height:78vh;margin-top:8px}dialog .row{padding-left:8px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin-top:30px}.grid p{font-size:.96rem}.grid a{display:inline-block;margin-top:13px}
+footer{padding:26px 0;border-top:1px solid var(--edge);font-size:.85rem}
+@media(max-width:840px){.hero,.gallery,.grid{grid-template-columns:1fr;gap:24px}.hero{padding:30px 0 36px}.lead,.hint{max-width:none}.picker{margin-top:18px}.choices{gap:6px}details{margin-top:13px}header{padding:16px 0}.gallery{gap:15px}section+section{padding:34px 0}.grid{gap:25px}.controls{padding:15px}.legend{padding:12px 14px}#shots{margin-bottom:15px}nav{gap:14px}h1{margin:8px 0 14px}.stats{gap:10px}}
+@media(max-width:420px){.legend{font-size:.78rem}.choices button{min-width:54px;padding:10px}.stats div{font-size:.78rem}.logo{font-size:.9rem}nav a{font-size:.8rem}}
+</style>
+<header>
+<div class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="12" fill="none" stroke="#9ad6e6" stroke-width="1.6"/><ellipse cx="20" cy="20" rx="21" ry="6" transform="rotate(-35 20 20)" fill="none" stroke="#7de5da" stroke-width="1.6"/><circle cx="32" cy="7" r="2.8" fill="#ffc377"/></svg> IAN GAMA</div>
+<nav><a href="#laboratorio">Laboratório</a><a href="#metodo">Método e código</a></nav>
+</header>
+<main>
+<section class="hero" aria-label="Comparação orbital">
+<div>
+<div class="kicker">Simulação científica · 0.36.1</div>
+<h1>Cosmos <em>2</em></h1>
+<h3>Uma órbita, dois modelos de gravidade</h3>
+<p class="lead">O que muda quando a mesma partícula parte da mesma posição e velocidade em Newton e em Schwarzschild?</p>
+<div class="picker"><b id="choose">Excentricidade relativística</b>
+<div class="choices" role="group" aria-labelledby="choose" id="cases"></div></div>
+<p class="hint">Escolha um dos quatro experimentos e mova o controle de tempo. Compare as posições no mesmo instante e veja quanto o relógio da partícula se afasta do tempo coordenado.</p>
+<details><summary>Como interpretar os valores</summary>
+<p>As curvas mostram um ciclo radial relativístico completo. Os marcadores indicam onde cada modelo coloca a partícula no instante selecionado. As trajetórias quase coincidem em parte do percurso.</p>
+<p>A separação é calculada no plano de coordenadas, em quilômetros. A diferença dos relógios é o tempo coordenado de Schwarzschild menos o tempo próprio da partícula. A escala do desenho se ajusta a cada caso.</p>
+<p>São 257 amostras por caso, calculadas no Cosmos 2 e incorporadas nesta página. O modelo usa uma fonte esférica estática de dez massas solares nominais e uma partícula de teste. O semilado reto da órbita é de mil raios de Schwarzschild.</p>
+</details>
+</div>
+<div class="figure">
+<div class="legend"><span><i></i>Schwarzschild</span><span><i class="n"></i>Newton</span></div>
+<svg id="plot" viewBox="0 0 620 354" role="img" aria-label="Trajetórias orbitais no plano equatorial">
+<defs>
+<radialGradient id="glow"><stop stop-color="#fff8cd" stop-opacity=".7"/><stop offset=".18" stop-color="#f9b15b" stop-opacity=".26"/><stop offset="1" stop-color="#efa74b" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#91d6f3" opacity=".09"/></pattern>
+</defs>
+<g id="stars"></g><rect width="620" height="354" fill="url(#grid)"/>
+<g id="body"><circle r="46" fill="url(#glow)"/><circle r="9" fill="#ffce81"/><circle r="5" fill="#ffebbc"/></g>
+<g fill="none" stroke-width="2.5" stroke-linejoin="round"><path id="gr" stroke="#7de5da"/><path id="newton" stroke="#ffc377" stroke-dasharray="6 7"/></g>
+<line id="gap" stroke="#d6e9f9" stroke-dasharray="3 3"/>
+<circle id="spotN" stroke="#fbc073" stroke-width="3" fill="#0b141d" r="10"/><circle id="spotG" fill="#7de5da" stroke="#051520" stroke-width="2" r="6"/>
+</svg>
+<div class="controls">
+<div class="row"><label for="time">Tempo coordenado</label><output id="tick" for="time"></output></div>
+<input type="range" id="time" min="0" max="256" step="1" value="256">
+<div class="row"><span>Início</span><span>Fim do ciclo</span></div>
+<div class="stats" aria-live="polite"><div>Separação no plano<output id="distance" for="time"></output></div><div>Diferença dos relógios<output id="lag" for="time"></output></div></div>
+</div></div>
+</section>
+<section id="laboratorio">
+<small>Capturas do aplicativo Windows</small>
+<h2>Dentro do laboratório</h2>
+<p>Explore quatro registros da evolução do Atlas e dos experimentos.</p>
+<div class="gallery">
+<div><button id="shot" aria-label="Ampliar captura selecionada"><img id="photo" width="1440" height="900" alt=""></button><p class="note">Clique na imagem para ampliar.</p></div>
+<div><div role="group" aria-label="Telas do aplicativo" id="shots"></div>
+<div aria-live="polite"><small id="version"></small><p id="description"></p></div></div>
+</div></section>
+<section id="metodo">
+<small>Por trás dos resultados</small>
+<h2>Como o simulador foi construído</h2>
+<div class="grid">
+<div><h3>O cálculo</h3><p>Python, NumPy e SciPy calculam as órbitas. O integrador DOP853 avança em tempo próprio. Uma solução de Kepler fornece a referência newtoniana para os mesmos instantes.</p><a href="https://github.com/iangama/cosmos2/blob/4b404d10bb5519a677c8cf62d97b1fd076a33538/output/c214-orbits-staging/timelike_orbits.py">Ver código orbital ↗</a></div>
+<div><h3>A verificação</h3><p>Uma segunda integração por quadratura conferiu a precessão e os períodos em 20 cenários. O maior erro absoluto de precessão por ciclo foi de 1,72 × 10⁻¹² rad nesse conjunto.</p><a href="https://github.com/iangama/cosmos2/blob/4b404d10bb5519a677c8cf62d97b1fd076a33538/C2-14-ORBITAS-CPU-RESULTADO-20261114.md">Ler o relatório ↗</a></div>
+<div><h3>A experiência</h3><p>O OpenSpace renderiza o Atlas. A interface do Cosmos 2 coordena experimentos em processos separados. As cópias guardam suas condições iniciais e evoluem de forma independente.</p><a href="https://github.com/iangama/cosmos2/blob/4b404d10bb5519a677c8cf62d97b1fd076a33538/TERCEIROS.md">Tecnologias e créditos ↗</a></div>
+</div></section>
+</main>
+<footer><span>Ian Gama · Cosmos 2 · Edição de portfólio · Dezembro de 2026</span><span>Consulta offline · Links externos no GitHub</span></footer>
+<dialog aria-label="Captura ampliada"><div class="row"><b id="caption"></b><button id="close">Fechar</button></div><img id="full" alt=""></dialog>
+<script type="application/json" id="data">@@RESULTADOS@@</script>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+const {cases,gallery}=JSON.parse(byId('data').textContent);
+const fmt=(value,n)=>value.toLocaleString('pt-BR',{minimumFractionDigits:n,maximumFractionDigits:n});
+let seed=1031;
+function rnd(){seed=seed*16807%2147483647;return seed/2147483647}
+for(let i=0;i<195;i++){
+ const star=document.createElementNS('http://www.w3.org/2000/svg','circle');
+ star.setAttribute('cx',620*rnd());star.setAttribute('cy',354*rnd());star.setAttribute('r',.3+rnd()*.9);
+ star.setAttribute('fill','#bad7ed');star.setAttribute('opacity',.1+.53*rnd());byId('stars').append(star);
+}
+function group(id,items,first,show){
+ const el=byId(id);
+ function pick(i){Array.from(el.children).forEach((button,j)=>button.setAttribute('aria-pressed',i===j));show(i)}
+ items.forEach((label,i)=>{const b=document.createElement('button');b.textContent=label;b.onclick=()=>pick(i);el.append(b)});
+ pick(first);
+}
+let series,project;
+const slider=byId('time');
+function refresh(){
+ const i=Number(slider.value),a=series.gr[i],b=series.newton[i];
+ const [x,y]=project(a),[u,v]=project(b);
+ for(const [id,p,q] of [['spotG',x,y],['spotN',u,v]]){byId(id).setAttribute('cx',p);byId(id).setAttribute('cy',q)}
+ for(const [name,value] of Object.entries({x1:x,y1:y,x2:u,y2:v}))byId('gap').setAttribute(name,value);
+ byId('tick').textContent=fmt(series.t[i],2)+' s';
+ slider.setAttribute('aria-valuetext',byId('tick').textContent);
+ const km=Math.hypot(a[0]-b[0],a[1]-b[1])*series.scale;
+ byId('distance').textContent=fmt(km,km<100?2:1)+' km';
+ byId('lag').textContent=fmt(series.lag[i],3)+' ms';
+}
+group('cases',cases.map(c=>fmt(c.e,2)),3,i=>{
+ series=cases[i];
+ const all=series.gr.concat(series.newton);
+ const xs=all.map(p=>p[0]),ys=all.map(p=>p[1]);
+ const mid=arr=>(Math.max(...arr)+Math.min(...arr))/2;
+ const span=arr=>Math.max(...arr)-Math.min(...arr);
+ const mx=mid(xs),my=mid(ys),k=Math.min(542/span(xs),292/span(ys));
+ project=([x,y])=>[310+(x-mx)*k,177-(y-my)*k];
+ byId('body').setAttribute('transform','translate('+project([0,0]).join(' ')+')');
+ for(const id of ['gr','newton'])byId(id).setAttribute('d','M'+series[id].map(p=>project(p).join(',')).join('L'));
+ refresh();
+});
+slider.addEventListener('input',refresh);
+group('shots',gallery.map(s=>s.title),0,i=>{
+ const s=gallery[i];byId('photo').alt=s.title;byId('photo').src=s.src;
+ byId('version').textContent='Versão '+s.version;byId('description').textContent=s.text;
+});
+const modal=document.querySelector('dialog');
+byId('shot').onclick=()=>{byId('full').src=byId('photo').src;byId('full').alt=byId('caption').textContent=byId('photo').alt;modal.showModal()};
+byId('close').onclick=()=>modal.close();
+</script>
+</html>

@@ -1,0 +1,2284 @@
+{
+  "accepted": true,
+  "completed": true,
+  "entries": [
+    {
+      "shortcut": "Iniciar-Cosmos2.cmd",
+      "app": 1888
+    },
+    {
+      "shortcut": "Abrir-Planetas.cmd",
+      "app": 1888
+    },
+    {
+      "shortcut": "Abrir-Planetas-e-Luas.cmd",
+      "app": 1888
+    }
+  ],
+  "checks": [
+    {
+      "name": "arquivo_antigo_sem_origem_inventada_1",
+      "changes": "Massa central / Sol · 1 → 1,000000000311\nDistância inicial / au · 1 → 2"
+    },
+    {
+      "name": "origem_da_massa_reaberta_1",
+      "reading": "Sol · amostra fixa, sem vínculo com a evolução.\nGM = 1,327124400412533E20 m³/s²\nGM solar nominal = 1,3271244E20 m³/s²\nÉpoca inicial · 1995-01-01T00:00:00.000Z\nTempo desde o início · 0 s, revisão 0\nCorpo · exp:0690e85773b8447ab5c291b9a93411ec:naif:10\nSistema · 19d87a5e9f134456a5bce436593a57b3"
+    },
+    {
+      "name": "edicao_manual_desvincula_amostra_1"
+    },
+    {
+      "name": "arquivo_antigo_sem_origem_inventada_1.5",
+      "changes": "Massa central / Sol · 1 → 1,000000000311\nDistância inicial / au · 1 → 2"
+    },
+    {
+      "name": "origem_da_massa_reaberta_1.5",
+      "reading": "Sol · amostra fixa, sem vínculo com a evolução.\nGM = 1,327124400412533E20 m³/s²\nGM solar nominal = 1,3271244E20 m³/s²\nÉpoca inicial · 1995-01-01T00:00:00.000Z\nTempo desde o início · 0 s, revisão 0\nCorpo · exp:0690e85773b8447ab5c291b9a93411ec:naif:10\nSistema · 19d87a5e9f134456a5bce436593a57b3"
+    },
+    {
+      "name": "edicao_manual_desvincula_amostra_1.5"
+    },
+    {
+      "name": "fase_original_restaurada_e_retorno_ao_Atlas"
+    }
+  ],
+  "captures": [
+    {
+      "path": "output/native-laboratory-samples-20261212a/precisao-1.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "aaace668fc17fd47bb571159f0374aed970efd7a3bc5c16ad72b7f78f5349037"
+    },
+    {
+      "path": "output/native-laboratory-samples-20261212a/procedencia-1.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "0cdb5b7e65e5d33a8709cf8a8e48c0bab181fa87913769e72869aaac8f1c8a63"
+    },
+    {
+      "path": "output/native-laboratory-samples-20261212a/manual-1.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "917280665500b4fcaad9a279268f1b0839767b926e63943aed697f86a3dbab1a"
+    },
+    {
+      "path": "output/native-laboratory-samples-20261212a/precisao-1.5.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "5f78274fd31790c3af1cfce79d8cc3abfa8ceea55d395525167a7cdc9b025b36"
+    },
+    {
+      "path": "output/native-laboratory-samples-20261212a/procedencia-1.5.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "776122f35c2ab8ab8945764766323deccb68b492a4cf8de34fa3bbfb1b2226c8"
+    },
+    {
+      "path": "output/native-laboratory-samples-20261212a/manual-1.5.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "96377678e2fa96f01bedb30d853faa027413900bad02235765ac9333db54ea6d"
+    },
+    {
+      "path": "output/native-laboratory-samples-20261212a/retorno-ao-atlas.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "1ceb146f5f2756795540285cce48f1dde1439c7cf9c6650775ebbf8a165240ab"
+    }
+  ],
+  "javascript_errors": [],
+  "sources_sha256": {
+    "evidence/laboratory-samples-selection-20261212a.json": "bf0b033613b9faab93c894f4a3f19aed5b0d6a2c99786632e77750dbc0f48fd2",
+    "evidence/native-laboratory-studies-20261212a.json": "22975a3ff88837c5db01186002e43633a11408f91208616b519229258b5bc4a8",
+    "scripts/verify-native-laboratory-samples.py": "48b62c516234fa87b9c2490fef8522bf15ce5f6a42a472180ee9a083bf89604d",
+    "scripts/laboratory_input.py": "caa22d6a9aeba65aa419bfc2456ad3390358904c4a7283bae03aec6cfbc7fc15",
+    "scripts/verify-native-laboratory-events.py": "e0eac09d7849dbc2334c891b23232fd8b29bfa81f7d19653ace524f9747a7bf5"
+  },
+  "actions": [
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#experiment",
+      "x": 316,
+      "y": 62
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-tab-build",
+      "x": 97,
+      "y": 302
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#load"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#load"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#load"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#load"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#load"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#load",
+      "x": 290,
+      "y": 789
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#ui-scale-choice",
+      "x": 1240,
+      "y": 849
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"1\"][aria-disabled=\"false\"]",
+      "x": 1321,
+      "y": 730
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-tab-build",
+      "x": 97,
+      "y": 302
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#workspace-studies"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#workspace-studies"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#workspace-studies"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#workspace-studies"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#workspace-studies"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#workspace-studies"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-studies",
+      "x": 208,
+      "y": 350
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-reset"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-reset"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-reset"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-reset"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-reset"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-reset",
+      "x": 208,
+      "y": 777
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-library summary",
+      "x": 208,
+      "y": 569
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-versions-choice",
+      "x": 208,
+      "y": 635
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"177a65da73fb46939679ce78d5786c0d\"][aria-disabled=\"false\"]",
+      "x": 208,
+      "y": 686
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-open",
+      "x": 208,
+      "y": 694
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-edit",
+      "x": 208,
+      "y": 788
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-source summary"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-source summary",
+      "x": 208,
+      "y": 772
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-body-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-body-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-body-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-body-choice",
+      "x": 208,
+      "y": 782
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"exp:0690e85773b8447ab5c291b9a93411ec:naif:10\"][aria-disabled=\"false\"]",
+      "x": 208,
+      "y": 624
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-read"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-read",
+      "x": 208,
+      "y": 784
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-calculate"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-calculate"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-calculate",
+      "x": 208,
+      "y": 788
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-name"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-name"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-name"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-name"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-name"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-name"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-name"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-name"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-name",
+      "x": 208,
+      "y": 774
+    },
+    {
+      "input": "Windows keyboard",
+      "key": 65,
+      "ctrl": true,
+      "alt": false,
+      "scancode": 30,
+      "extended": false
+    },
+    {
+      "input": "Windows keyboard",
+      "action": "type",
+      "characters": 18
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-save"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-save",
+      "x": 208,
+      "y": 783
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-edit",
+      "x": 208,
+      "y": 777
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-library summary",
+      "x": 208,
+      "y": 569
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-versions-choice",
+      "x": 208,
+      "y": 635
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"161143b94c454d59a26acea26dac13fe\"][aria-disabled=\"false\"]",
+      "x": 208,
+      "y": 686
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-open",
+      "x": 208,
+      "y": 694
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-provenance summary",
+      "x": 208,
+      "y": 433
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-edit",
+      "x": 208,
+      "y": 775
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-param-mass_solar",
+      "x": 208,
+      "y": 663
+    },
+    {
+      "input": "Windows keyboard",
+      "key": 65,
+      "ctrl": true,
+      "alt": false,
+      "scancode": 30,
+      "extended": false
+    },
+    {
+      "input": "Windows keyboard",
+      "action": "type",
+      "characters": 3
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-calculate"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-calculate"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-calculate"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-calculate"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-calculate",
+      "x": 208,
+      "y": 772
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#study-reset"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-reset",
+      "x": 208,
+      "y": 329
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-close",
+      "x": 336,
+      "y": 349
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#ui-scale-choice",
+      "x": 1240,
+      "y": 849
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"1.5\"][aria-disabled=\"false\"]",
+      "x": 1321,
+      "y": 806
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-tab-build",
+      "x": 136,
+      "y": 432
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-studies",
+      "x": 292,
+      "y": 683
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-reset"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-reset"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-reset"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-reset"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-reset"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-reset"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-reset"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-reset",
+      "x": 292,
+      "y": 735
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-library summary",
+      "x": 292,
+      "y": 595
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-versions-choice",
+      "x": 292,
+      "y": 693
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"177a65da73fb46939679ce78d5786c0d\"][aria-disabled=\"false\"]",
+      "x": 292,
+      "y": 805
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-open"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-open",
+      "x": 292,
+      "y": 726
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-edit",
+      "x": 292,
+      "y": 722
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-library summary",
+      "x": 292,
+      "y": 595
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-versions-choice",
+      "x": 292,
+      "y": 693
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"161143b94c454d59a26acea26dac13fe\"][aria-disabled=\"false\"]",
+      "x": 292,
+      "y": 757
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-open"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-open",
+      "x": 292,
+      "y": 726
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-provenance summary",
+      "x": 292,
+      "y": 402
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-edit",
+      "x": 292,
+      "y": 726
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-param-mass_solar",
+      "x": 292,
+      "y": 725
+    },
+    {
+      "input": "Windows keyboard",
+      "key": 65,
+      "ctrl": true,
+      "alt": false,
+      "scancode": 30,
+      "extended": false
+    },
+    {
+      "input": "Windows keyboard",
+      "action": "type",
+      "characters": 3
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#study-calculate"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-calculate"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-calculate"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-calculate"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-calculate"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-calculate"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#study-calculate"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-calculate",
+      "x": 292,
+      "y": 738
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#study-reset"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#study-reset"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-reset",
+      "x": 292,
+      "y": 246
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#study-close",
+      "x": 465,
+      "y": 275
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#ui-scale-choice",
+      "x": 1141,
+      "y": 824
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"1\"][aria-disabled=\"false\"]",
+      "x": 1264,
+      "y": 674
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#atlas",
+      "x": 240,
+      "y": 62
+    }
+  ],
+  "initial_zoom": "1",
+  "clock": {
+    "utc": "2026-10-11T12:00:00.000Z",
+    "et": 844992069.1823514,
+    "paused": true
+  },
+  "step": "complete",
+  "saved": "161143b94c454d59a26acea26dac13fe",
+  "owner_phase_after": {
+    "system_id": "19d87a5e9f134456a5bce436593a57b3",
+    "revision": 0,
+    "time": 0,
+    "paused": true,
+    "bodies": [
+      {
+        "id": "exp:0690e85773b8447ab5c291b9a93411ec:naif:10",
+        "mass": 1.0000000003108473,
+        "position": [
+          0.39845226071252404,
+          0.6061793352226283,
+          0.25012724139458403
+        ],
+        "velocity": [
+          -2.8562441962479172e-05,
+          1.465554621482052e-05,
+          6.984126280698657e-06
+        ],
+        "name": "Sol",
+        "reference_id": "sol:naif:10",
+        "origin": {
+          "kind": "atlas_copy",
+          "source_branch_id": "0690e85773b8447ab5c291b9a93411ec"
+        },
+        "scene_node": "LabBody_94c63c106f93e510ebc2f773",
+        "label_node": "LabLabel_94c63c106f93e510ebc2f773",
+        "spin_node": "LabSpin_94c63c106f93e510ebc2f773",
+        "shape_node": "LabShape_94c63c106f93e510ebc2f773",
+        "applied_GM_m3_s2": 1.327124400412533e+20,
+        "attributes": {
+          "radius_m": null,
+          "radius_origin": {
+            "kind": "unknown"
+          },
+          "angular_velocity_rad_s": null,
+          "spin_origin": {
+            "kind": "unknown"
+          },
+          "orientation_reference_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "orientation_epoch_model_time": 0,
+          "orientation_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "id": "exp:0690e85773b8447ab5c291b9a93411ec:naif:399",
+        "mass": 3.0034896166779844e-06,
+        "position": [
+          -25.555696444604813,
+          133.45315994186038,
+          57.847448911330744
+        ],
+        "velocity": [
+          -0.08188620850391255,
+          -0.013503103700345239,
+          -0.0058562671781154565
+        ],
+        "name": "Terra",
+        "reference_id": "sol:naif:399",
+        "origin": {
+          "kind": "atlas_copy",
+          "source_branch_id": "0690e85773b8447ab5c291b9a93411ec"
+        },
+        "scene_node": "LabBody_ba561dacecc099281337f185",
+        "label_node": "LabLabel_ba561dacecc099281337f185",
+        "spin_node": "LabSpin_ba561dacecc099281337f185",
+        "shape_node": "LabShape_ba561dacecc099281337f185",
+        "applied_GM_m3_s2": 398600435544000,
+        "attributes": {
+          "radius_m": null,
+          "radius_origin": {
+            "kind": "unknown"
+          },
+          "angular_velocity_rad_s": null,
+          "spin_origin": {
+            "kind": "unknown"
+          },
+          "orientation_reference_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "orientation_epoch_model_time": 0,
+          "orientation_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "id": "exp:0690e85773b8447ab5c291b9a93411ec:naif:301",
+        "mass": 3.694303340365078e-08,
+        "position": [
+          -25.53160165844628,
+          133.1132296884292,
+          57.7270851044374
+        ],
+        "velocity": [
+          -0.07890239855097148,
+          -0.01342973824068647,
+          -0.00563640052618834
+        ],
+        "name": "Lua",
+        "reference_id": "sol:naif:301",
+        "origin": {
+          "kind": "atlas_copy",
+          "source_branch_id": "0690e85773b8447ab5c291b9a93411ec"
+        },
+        "scene_node": "LabBody_a6496b213bc5369ff41bbb8c",
+        "label_node": "LabLabel_a6496b213bc5369ff41bbb8c",
+        "spin_node": "LabSpin_a6496b213bc5369ff41bbb8c",
+        "shape_node": "LabShape_a6496b213bc5369ff41bbb8c",
+        "applied_GM_m3_s2": 4902800104000,
+        "attributes": {
+          "radius_m": null,
+          "radius_origin": {
+            "kind": "unknown"
+          },
+          "angular_velocity_rad_s": null,
+          "spin_origin": {
+            "kind": "unknown"
+          },
+          "orientation_reference_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "orientation_epoch_model_time": 0,
+          "orientation_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "id": "exp:0690e85773b8447ab5c291b9a93411ec:naif:599",
+        "mass": 0.0009545942482887844,
+        "position": [
+          -417.323446130941,
+          -635.4376000956609,
+          -262.20891100781427
+        ],
+        "velocity": [
+          0.03018172516117827,
+          -0.015309639334773814,
+          -0.007297685725597752
+        ],
+        "name": "Júpiter",
+        "reference_id": "sol:naif:599",
+        "origin": {
+          "kind": "atlas_copy",
+          "source_branch_id": "0690e85773b8447ab5c291b9a93411ec"
+        },
+        "scene_node": "LabBody_b26e724aad0cb85dee8484b6",
+        "label_node": "LabLabel_b26e724aad0cb85dee8484b6",
+        "spin_node": "LabSpin_b26e724aad0cb85dee8484b6",
+        "shape_node": "LabShape_b26e724aad0cb85dee8484b6",
+        "applied_GM_m3_s2": 126686531900370400,
+        "attributes": {
+          "radius_m": null,
+          "radius_origin": {
+            "kind": "unknown"
+          },
+          "angular_velocity_rad_s": null,
+          "spin_origin": {
+            "kind": "unknown"
+          },
+          "orientation_reference_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "orientation_epoch_model_time": 0,
+          "orientation_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "atlas_initial": {
+      "schema": 2,
+      "kind": "solar_four_physical_centers",
+      "version": "1.0.0",
+      "branch_id": "0690e85773b8447ab5c291b9a93411ec",
+      "contract": {
+        "schema": 2,
+        "frame": "initial_subset_barycenter_inertial_axes_J2000",
+        "units": {
+          "system": "canonical",
+          "G": 1
+        },
+        "model": "newtonian_point_masses",
+        "collisions": "disabled",
+        "integrator": "IAS15",
+        "epsilon": 1e-09,
+        "epoch": {
+          "utc": "1995-01-01T00:00:00.000Z",
+          "et_tdb_s": -157809538.81607857,
+          "origin": "explicit geometric coordinate epoch",
+          "utc_conversion": "naif0012 fixed leap-second table; future leaps unknown; pre-1972 UTC follows SPICE convention"
+        },
+        "time": "elapsed model time; epoch_et_tdb_s + t*time_unit_s; not a replacement for JPL ephemerides",
+        "jupiter_representation": "physical center599 and planet GM; no independent barycenter5 particle",
+        "excluded_influences": [
+          "demais planetas e luas, incluindo luas jovianas",
+          "asteroides e outros corpos menores",
+          "relatividade",
+          "multipolos e deformações de maré",
+          "campos EM e processos estelares",
+          "colisões"
+        ]
+      },
+      "physical_scale": {
+        "schema": 1,
+        "length_unit_m": 1000000000,
+        "nominal_GM_unit_m3_s2": 1.3271244e+20,
+        "G_m3_kg_s2": 6.6743e-11,
+        "G_standard_uncertainty": 1.5e-15,
+        "definition": "Fixed SI binding for the canonical point-mass experiment, not observed solar ephemerides; GM uses IAU2015 nominal solar mass parameter.",
+        "sources": [
+          "https://iauarchive.eso.org/static/resolutions/IAU2015_English.pdf",
+          "https://physics.nist.gov/cuu/pdf/wall_2022.pdf"
+        ],
+        "time_unit_s": 2745.0115932913473,
+        "mass_unit_kg": 1.988409870698051e+30,
+        "mass_unit_relative_standard_uncertainty": 2.2474266964325848e-05,
+        "velocity_unit_m_s": 364297.1863739823
+      },
+      "source": {
+        "model": "DE442s + original JUP365 planet599 subset",
+        "epoch": {
+          "utc": "1995-01-01T00:00:00.000Z",
+          "et_tdb_s": -157809538.81607857,
+          "origin": "explicit geometric coordinate epoch",
+          "utc_conversion": "naif0012 fixed leap-second table; future leaps unknown; pre-1972 UTC follows SPICE convention"
+        },
+        "frame": "J2000/ICRF",
+        "center_naif_id": "0",
+        "aberration": "NONE",
+        "provenance": {
+          "origin": "pinned geometric reference, not observations or an evolved experiment",
+          "kernel_sha256": {
+            "data/spice/naif0012.tls": "678e32bdb5a744117a467cd9601cd6b373f0e9bc9bbde1371d5eee39600a039b",
+            "data/spice/pck00011.tpc": "3dff7b1dbeceaa01f25467767d3fa25816051c85d162d1edf04acb310ee28bb1",
+            "data/spice/de442s.bsp": "54d97562a5b094d298b1b8eafa5a2e17e3e010ce85e1a366d07f003ad159323c",
+            "output/solar-integration-staging/jupiter-center-jup365-from-jup348.bsp": "15603bf73505af983a1a76bc45ed522d0962aa237ac48e8f96f98379637a5ea5"
+          },
+          "catalog_code_sha256": "a60dd2b73dbe9432039d3a618ea92e4bb878ba4c6ed998ca188c4b6e70057f22"
+        }
+      },
+      "reference_catalog": {
+        "schema": 1,
+        "kind": "solar_four_center_reference",
+        "version": "1.0.0",
+        "model": "DE442s + original JUP365 planet599 subset",
+        "epoch": {
+          "utc": "1995-01-01T00:00:00.000Z",
+          "et_tdb_s": -157809538.81607857,
+          "origin": "explicit geometric coordinate epoch",
+          "utc_conversion": "naif0012 fixed leap-second table; future leaps unknown; pre-1972 UTC follows SPICE convention"
+        },
+        "frame": "J2000/ICRF",
+        "center_naif_id": "0",
+        "aberration": "NONE",
+        "position_unit": "m",
+        "velocity_unit": "m/s",
+        "render_frame": "GALACTIC",
+        "j2000_to_render_frame": [
+          [
+            -0.054875539395742516,
+            -0.8734371047275961,
+            -0.4838349917700252
+          ],
+          [
+            0.49410945362774383,
+            -0.44482959429757496,
+            0.7469822486998919
+          ],
+          [
+            -0.8676661356833737,
+            -0.19807638961301985,
+            0.4559837945214199
+          ]
+        ],
+        "bodies": [
+          {
+            "id": "sol:naif:10",
+            "naif_id": "10",
+            "name": "Sol",
+            "entity_kind": "physical_body",
+            "position_m": [
+              -144524485.97784987,
+              1013417918.1781224,
+              440287808.72117877
+            ],
+            "velocity_m_s": [
+              -11.520318382263882,
+              2.7373321102291204,
+              1.5039255803282394
+            ],
+            "GM": {
+              "value": 1.327124400412533e+20,
+              "unit": "m^3/s^2",
+              "uncertainty": null,
+              "origin": "JPL DE442 published model parameter, printed SI conversion",
+              "raw_value_km3_s2": "132712440041.253311",
+              "source_line": 49,
+              "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de442_tech-comments.txt",
+              "source_sha256": "1722f24a198fe54f8c25ae089ccfd06efd4bf22092e71da5d9d410040af5f666",
+              "source_resolution_m3_s2": 1000
+            },
+            "state_provider": {
+              "kind": "geometric_spice_chain",
+              "target_naif_id": "10",
+              "center_naif_id": "0",
+              "frame": "J2000/ICRF",
+              "aberration": "NONE",
+              "chain_naif_ids": [
+                "10",
+                "0"
+              ],
+              "kernels_sha256": {
+                "data/spice/naif0012.tls": "678e32bdb5a744117a467cd9601cd6b373f0e9bc9bbde1371d5eee39600a039b",
+                "data/spice/pck00011.tpc": "3dff7b1dbeceaa01f25467767d3fa25816051c85d162d1edf04acb310ee28bb1",
+                "data/spice/de442s.bsp": "54d97562a5b094d298b1b8eafa5a2e17e3e010ce85e1a366d07f003ad159323c"
+              },
+              "application_coverage_utc": [
+                "1950-01-01T00:00:00Z",
+                "2050-12-31T23:59:59Z"
+              ],
+              "coverage_policy": "intersection of every SPK link, restricted to the application interval",
+              "source_uncertainty": null,
+              "uncertainty_reason": "Observational uncertainty not propagated locally."
+            },
+            "coverage_et_s": [
+              [
+                -1577879958.8160586,
+                1609416068.1839058
+              ]
+            ],
+            "shape": {
+              "value": null,
+              "reason": "Geometria científica ainda não adotada para este cadastro; marcador gráfico separado."
+            },
+            "rotation": {
+              "frame": null,
+              "model": null,
+              "body_to_j2000": null,
+              "precise_orientation": false,
+              "reason": "PCK geral; sem EOP/ITRF preciso e sem adoção das convenções magnéticas JRM33."
+            },
+            "capabilities": {
+              "gravity": {
+                "status": "available_reference",
+                "model": "Newtonian point centers",
+                "version": null,
+                "reason": "Estado e GM disponíveis para uma cópia dinâmica reduzida.",
+                "epoch": {
+                  "utc": "1995-01-01T00:00:00.000Z",
+                  "et_tdb_s": -157809538.81607857,
+                  "origin": "explicit geometric coordinate epoch",
+                  "utc_conversion": "naif0012 fixed leap-second table; future leaps unknown; pre-1972 UTC follows SPICE convention"
+                },
+                "frame": "J2000/ICRF",
+                "domain": "Quatro centros pontuais, sem relatividade/multipolos.",
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": [
+                  "state",
+                  "GM"
+                ]
+              },
+              "magnetism": {
+                "status": "unavailable",
+                "model": null,
+                "version": null,
+                "reason": "Campo solar e plasma não adotados nesta candidata.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              },
+              "strong_processes": {
+                "status": "available_bench",
+                "model": "pp-I/CNO-I",
+                "version": null,
+                "reason": "Bancada separada; sem inventário isotópico ou resposta estrutural do corpo.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              },
+              "weak_processes": {
+                "status": "available_bench",
+                "model": "pp-I/CNO-I and beta decay benches",
+                "version": null,
+                "reason": "Bancada separada; sem inventário isotópico ou transporte de neutrinos.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              }
+            }
+          },
+          {
+            "id": "sol:naif:399",
+            "naif_id": "399",
+            "name": "Terra",
+            "entity_kind": "physical_body",
+            "position_m": [
+              -26098673191.295185,
+              133860398524.81586,
+              58037609478.65733
+            ],
+            "velocity_m_s": [
+              -29832.03046194797,
+              -4921.7443274924835,
+              -2134.4620276147725
+            ],
+            "GM": {
+              "value": 398600435544000,
+              "unit": "m^3/s^2",
+              "uncertainty": null,
+              "origin": "JPL DE442 published model parameter, printed SI conversion",
+              "raw_value_km3_s2": "398600.435544",
+              "source_line": 42,
+              "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de442_tech-comments.txt",
+              "source_sha256": "1722f24a198fe54f8c25ae089ccfd06efd4bf22092e71da5d9d410040af5f666",
+              "source_resolution_m3_s2": 1000
+            },
+            "state_provider": {
+              "kind": "geometric_spice_chain",
+              "target_naif_id": "399",
+              "center_naif_id": "0",
+              "frame": "J2000/ICRF",
+              "aberration": "NONE",
+              "chain_naif_ids": [
+                "399",
+                "3",
+                "0"
+              ],
+              "kernels_sha256": {
+                "data/spice/naif0012.tls": "678e32bdb5a744117a467cd9601cd6b373f0e9bc9bbde1371d5eee39600a039b",
+                "data/spice/pck00011.tpc": "3dff7b1dbeceaa01f25467767d3fa25816051c85d162d1edf04acb310ee28bb1",
+                "data/spice/de442s.bsp": "54d97562a5b094d298b1b8eafa5a2e17e3e010ce85e1a366d07f003ad159323c"
+              },
+              "application_coverage_utc": [
+                "1950-01-01T00:00:00Z",
+                "2050-12-31T23:59:59Z"
+              ],
+              "coverage_policy": "intersection of every SPK link, restricted to the application interval",
+              "source_uncertainty": null,
+              "uncertainty_reason": "Observational uncertainty not propagated locally."
+            },
+            "coverage_et_s": [
+              [
+                -1577879958.8160586,
+                1609416068.1839058
+              ]
+            ],
+            "shape": {
+              "value": null,
+              "reason": "Geometria científica ainda não adotada para este cadastro; marcador gráfico separado."
+            },
+            "rotation": {
+              "frame": "IAU_EARTH",
+              "model": "general PCK00011",
+              "body_to_j2000": [
+                [
+                  -0.17697070460895897,
+                  -0.9842159993505839,
+                  -0.00048614045290449557
+                ],
+                [
+                  0.9842161156751003,
+                  -0.17697072539079378,
+                  -2.719734355243074e-07
+                ],
+                [
+                  -8.576494798567625e-05,
+                  -0.0004785153995607163,
+                  0.999999881833686
+                ]
+              ],
+              "precise_orientation": false,
+              "reason": "PCK geral; sem EOP/ITRF preciso e sem adoção das convenções magnéticas JRM33."
+            },
+            "capabilities": {
+              "gravity": {
+                "status": "available_reference",
+                "model": "Newtonian point centers",
+                "version": null,
+                "reason": "Estado e GM disponíveis para uma cópia dinâmica reduzida.",
+                "epoch": {
+                  "utc": "1995-01-01T00:00:00.000Z",
+                  "et_tdb_s": -157809538.81607857,
+                  "origin": "explicit geometric coordinate epoch",
+                  "utc_conversion": "naif0012 fixed leap-second table; future leaps unknown; pre-1972 UTC follows SPICE convention"
+                },
+                "frame": "J2000/ICRF",
+                "domain": "Quatro centros pontuais, sem relatividade/multipolos.",
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": [
+                  "state",
+                  "GM"
+                ]
+              },
+              "magnetism": {
+                "status": "available_bench",
+                "model": "IGRF14",
+                "version": null,
+                "reason": "Instrumento validado separado; associação à cena pendente.",
+                "epoch": null,
+                "frame": null,
+                "domain": "Ver domínio e conversão de eixos da bancada IGRF14.",
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              },
+              "strong_processes": {
+                "status": "available_bench",
+                "model": "AME2020 effective nuclear benches",
+                "version": null,
+                "reason": "Bancada separada; sem inventário isotópico ou resposta estrutural do corpo.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              },
+              "weak_processes": {
+                "status": "available_bench",
+                "model": "beta decay benches",
+                "version": null,
+                "reason": "Bancada separada; sem inventário isotópico ou transporte de neutrinos.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              }
+            }
+          },
+          {
+            "id": "sol:naif:301",
+            "naif_id": "301",
+            "name": "Lua",
+            "entity_kind": "physical_body",
+            "position_m": [
+              -26074578405.136654,
+              133520468271.38467,
+              57917245671.76399
+            ],
+            "velocity_m_s": [
+              -28745.036891416847,
+              -4895.01749696176,
+              -2054.365224940256
+            ],
+            "GM": {
+              "value": 4902800104000,
+              "unit": "m^3/s^2",
+              "uncertainty": null,
+              "origin": "JPL DE442 published model parameter, printed SI conversion",
+              "raw_value_km3_s2": "4902.800104",
+              "source_line": 50,
+              "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de442_tech-comments.txt",
+              "source_sha256": "1722f24a198fe54f8c25ae089ccfd06efd4bf22092e71da5d9d410040af5f666",
+              "source_resolution_m3_s2": 1000
+            },
+            "state_provider": {
+              "kind": "geometric_spice_chain",
+              "target_naif_id": "301",
+              "center_naif_id": "0",
+              "frame": "J2000/ICRF",
+              "aberration": "NONE",
+              "chain_naif_ids": [
+                "301",
+                "3",
+                "0"
+              ],
+              "kernels_sha256": {
+                "data/spice/naif0012.tls": "678e32bdb5a744117a467cd9601cd6b373f0e9bc9bbde1371d5eee39600a039b",
+                "data/spice/pck00011.tpc": "3dff7b1dbeceaa01f25467767d3fa25816051c85d162d1edf04acb310ee28bb1",
+                "data/spice/de442s.bsp": "54d97562a5b094d298b1b8eafa5a2e17e3e010ce85e1a366d07f003ad159323c"
+              },
+              "application_coverage_utc": [
+                "1950-01-01T00:00:00Z",
+                "2050-12-31T23:59:59Z"
+              ],
+              "coverage_policy": "intersection of every SPK link, restricted to the application interval",
+              "source_uncertainty": null,
+              "uncertainty_reason": "Observational uncertainty not propagated locally."
+            },
+            "coverage_et_s": [
+              [
+                -1577879958.8160586,
+                1609416068.1839058
+              ]
+            ],
+            "shape": {
+              "value": null,
+              "reason": "Geometria científica ainda não adotada para este cadastro; marcador gráfico separado."
+            },
+            "rotation": {
+              "frame": "IAU_MOON",
+              "model": "general PCK00011",
+              "body_to_j2000": [
+                [
+                  -0.029562370310740414,
+                  -0.9994090641411084,
+                  0.01753820897937713
+                ],
+                [
+                  0.9087762527860863,
+                  -0.03417959589237961,
+                  -0.4158815667912112
+                ],
+                [
+                  0.4162352563559335,
+                  0.0036438629539649356,
+                  0.9092496541814481
+                ]
+              ],
+              "precise_orientation": false,
+              "reason": "PCK geral; sem EOP/ITRF preciso e sem adoção das convenções magnéticas JRM33."
+            },
+            "capabilities": {
+              "gravity": {
+                "status": "available_reference",
+                "model": "Newtonian point centers",
+                "version": null,
+                "reason": "Estado e GM disponíveis para uma cópia dinâmica reduzida.",
+                "epoch": {
+                  "utc": "1995-01-01T00:00:00.000Z",
+                  "et_tdb_s": -157809538.81607857,
+                  "origin": "explicit geometric coordinate epoch",
+                  "utc_conversion": "naif0012 fixed leap-second table; future leaps unknown; pre-1972 UTC follows SPICE convention"
+                },
+                "frame": "J2000/ICRF",
+                "domain": "Quatro centros pontuais, sem relatividade/multipolos.",
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": [
+                  "state",
+                  "GM"
+                ]
+              },
+              "magnetism": {
+                "status": "unavailable",
+                "model": null,
+                "version": null,
+                "reason": "Modelo de campo não adotado nesta candidata. Lua: campo crostal/externo não adotado.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              },
+              "strong_processes": {
+                "status": "available_bench",
+                "model": "AME2020 effective nuclear benches",
+                "version": null,
+                "reason": "Bancada separada; sem inventário isotópico ou resposta estrutural do corpo.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              },
+              "weak_processes": {
+                "status": "available_bench",
+                "model": "beta decay benches",
+                "version": null,
+                "reason": "Bancada separada; sem inventário isotópico ou transporte de neutrinos.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              }
+            }
+          },
+          {
+            "id": "sol:naif:599",
+            "naif_id": "599",
+            "name": "Júpiter",
+            "entity_kind": "physical_body",
+            "position_m": [
+              -417866422877.6314,
+              -635030361512.7054,
+              -262018750440.48764
+            ],
+            "velocity_m_s": [
+              10994.002454990708,
+              -5579.86017619915,
+              -2659.566748849845
+            ],
+            "GM": {
+              "value": 126686531900370400,
+              "unit": "m^3/s^2",
+              "uncertainty": null,
+              "uncertainty_reason": "No standard uncertainty adopted from this printed table.",
+              "origin": "JUP365 physical planet599 printed GM; jovian moons omitted",
+              "raw_value_km3_s2": "126686531.9003704",
+              "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/satellites/jup365.cmt",
+              "source_sha256": "3c851a4b5d1223e155320e7f63558ebcc81908c8f68fb1c7b43985a69663e08a",
+              "source_rows": [
+                {
+                  "line": 83,
+                  "raw": "    Jupiter    599     1.266865319003704E+08      8     15    SATORBINT"
+                },
+                {
+                  "line": 150,
+                  "raw": "    Jupiter    599     1.266865319003704E+08      8     15    SATORBINT"
+                }
+              ],
+              "source_resolution_m3_s2": 100
+            },
+            "state_provider": {
+              "kind": "geometric_spice_chain",
+              "target_naif_id": "599",
+              "center_naif_id": "0",
+              "frame": "J2000/ICRF",
+              "aberration": "NONE",
+              "chain_naif_ids": [
+                "599",
+                "5",
+                "0"
+              ],
+              "kernels_sha256": {
+                "data/spice/naif0012.tls": "678e32bdb5a744117a467cd9601cd6b373f0e9bc9bbde1371d5eee39600a039b",
+                "data/spice/pck00011.tpc": "3dff7b1dbeceaa01f25467767d3fa25816051c85d162d1edf04acb310ee28bb1",
+                "data/spice/de442s.bsp": "54d97562a5b094d298b1b8eafa5a2e17e3e010ce85e1a366d07f003ad159323c",
+                "output/solar-integration-staging/jupiter-center-jup365-from-jup348.bsp": "15603bf73505af983a1a76bc45ed522d0962aa237ac48e8f96f98379637a5ea5"
+              },
+              "application_coverage_utc": [
+                "1950-01-01T00:00:00Z",
+                "2050-12-31T23:59:59Z"
+              ],
+              "coverage_policy": "intersection of every SPK link, restricted to the application interval",
+              "source_uncertainty": null,
+              "uncertainty_reason": "Observational uncertainty not propagated locally."
+            },
+            "coverage_et_s": [
+              [
+                -1577879958.8160586,
+                1609416068.1839058
+              ]
+            ],
+            "shape": {
+              "value": null,
+              "reason": "Geometria científica ainda não adotada para este cadastro; marcador gráfico separado."
+            },
+            "rotation": {
+              "frame": "IAU_JUPITER",
+              "model": "general PCK00011",
+              "body_to_j2000": [
+                [
+                  0.9852748147641525,
+                  -0.17035435705063823,
+                  -0.014592204265597711
+                ],
+                [
+                  0.1475983894682636,
+                  0.8905227960624799,
+                  -0.43032994913140515
+                ],
+                [
+                  0.0863032723472293,
+                  0.4218394750695182,
+                  0.9025537116732906
+                ]
+              ],
+              "precise_orientation": false,
+              "reason": "PCK geral; sem EOP/ITRF preciso e sem adoção das convenções magnéticas JRM33."
+            },
+            "capabilities": {
+              "gravity": {
+                "status": "available_reference",
+                "model": "Newtonian point centers",
+                "version": null,
+                "reason": "Estado e GM disponíveis para uma cópia dinâmica reduzida.",
+                "epoch": {
+                  "utc": "1995-01-01T00:00:00.000Z",
+                  "et_tdb_s": -157809538.81607857,
+                  "origin": "explicit geometric coordinate epoch",
+                  "utc_conversion": "naif0012 fixed leap-second table; future leaps unknown; pre-1972 UTC follows SPICE convention"
+                },
+                "frame": "J2000/ICRF",
+                "domain": "Quatro centros pontuais, sem relatividade/multipolos.",
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": [
+                  "state",
+                  "GM"
+                ]
+              },
+              "magnetism": {
+                "status": "unavailable",
+                "model": null,
+                "version": null,
+                "reason": "Modelo de campo não adotado nesta candidata; JRM33 é apenas proposta de estudo.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              },
+              "strong_processes": {
+                "status": "available_bench",
+                "model": "AME2020 effective nuclear benches",
+                "version": null,
+                "reason": "Bancada separada; sem inventário isotópico ou resposta estrutural do corpo.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              },
+              "weak_processes": {
+                "status": "available_bench",
+                "model": "beta decay benches",
+                "version": null,
+                "reason": "Bancada separada; sem inventário isotópico ou transporte de neutrinos.",
+                "epoch": null,
+                "frame": null,
+                "domain": null,
+                "provenance": "registered project bench/reference; no automatic coupling",
+                "dependencies": []
+              }
+            }
+          }
+        ],
+        "provenance": {
+          "origin": "pinned geometric reference, not observations or an evolved experiment",
+          "kernel_sha256": {
+            "data/spice/naif0012.tls": "678e32bdb5a744117a467cd9601cd6b373f0e9bc9bbde1371d5eee39600a039b",
+            "data/spice/pck00011.tpc": "3dff7b1dbeceaa01f25467767d3fa25816051c85d162d1edf04acb310ee28bb1",
+            "data/spice/de442s.bsp": "54d97562a5b094d298b1b8eafa5a2e17e3e010ce85e1a366d07f003ad159323c",
+            "output/solar-integration-staging/jupiter-center-jup365-from-jup348.bsp": "15603bf73505af983a1a76bc45ed522d0962aa237ac48e8f96f98379637a5ea5"
+          },
+          "catalog_code_sha256": "a60dd2b73dbe9432039d3a618ea92e4bb878ba4c6ed998ca188c4b6e70057f22"
+        },
+        "uncertainty": null,
+        "uncertainty_reason": "Numerical agreement is not observational accuracy."
+      },
+      "initial_ssb_origin_m": [
+        -542976746.6903739,
+        407238582.9554941,
+        190160567.32659474
+      ],
+      "inertial_origin_velocity_m_s": [
+        -1.115101139362554,
+        -2.6016421406038606,
+        -1.0403719730108671
+      ],
+      "render_frame": "GALACTIC",
+      "j2000_to_render_frame": [
+        [
+          -0.054875539395742516,
+          -0.8734371047275961,
+          -0.4838349917700252
+        ],
+        [
+          0.49410945362774383,
+          -0.44482959429757496,
+          0.7469822486998919
+        ],
+        [
+          -0.8676661356833737,
+          -0.19807638961301985,
+          0.4559837945214199
+        ]
+      ],
+      "generation": {
+        "schema": 1,
+        "model_id": "cosmos2:reduced-sun-earth-moon-jupiter599-newton",
+        "model_version": "1.0.0-candidate",
+        "code_sha256": {
+          "solar_contract.py": "775b0d6c1c952d022a2938909926be8c9b3ae7e189ebc1e8816d2b0816146d62",
+          "solar_catalog.py": "a60dd2b73dbe9432039d3a618ea92e4bb878ba4c6ed998ca188c4b6e70057f22",
+          "solar_import.py": "bf2d50ea9958dcf157f17911c18792602041219b4f6a3cc6451b1ee2879e1348",
+          "import_dispatch.py": "f634e5377379d34bcf543c3862e1e7790ac2f7598e1c47a2d9b028ca595085d7",
+          "session.py": "caaeaada0ceddf0c39ce4bc0ac4bce24504b9418bd93862fe3a660358718485d",
+          "body_registry.py": "20732fd25f24bd024aad3de96cfd355a3af66c6e0b2a8121b45b13fa43d8be7c",
+          "physics.py": "486ec751e0691a09ca1f966f4280fd7563c46ec9eafd1ef9037608755180a49c",
+          "solar_tides.py": "a45f143132114f884dbfdeaef4728d6c4201b85ee3f10fa641c45cd5167e925b",
+          "earth_magnetism.py": "589de1989dcced277cb00c6b5e55c2e4e15640d95afa5892b17aee158b7b8e00",
+          "geomagnetism.py": "e4434255ffa4977a72ed48ff806907108b590316f67e23a19931d1e383a049e2",
+          "jupiter_magnetism.py": "19e3928b1ccc2320759ce90ad388e6ba0befe3c2e3a2aaaaacd805d790729f17",
+          "jrm33.py": "5690abf7f7beee6c969805899f4efccd4d596e719371fc9dd7f30293f7548f28"
+        },
+        "runtime": {
+          "python": "3.12.10",
+          "rebound": "5.2.2"
+        },
+        "data_sha256": {
+          "canonical-units.json": "27ab7a2bd37a7394e07a1249d5aec4ef6b501f40f985238d4d2cb3f118a5f648",
+          "igrf14coeffs.txt": "8f8d88403028fc4ee92c4f38d97b46e0a87e2cfc496045b43c9e26c1d6b0903c",
+          "earth_EOP_PCK": "0d7b251eacf1f3136aa9d9dd7d5f7c9b060a97bc1ab07de5635f9445d0fa923b",
+          "earth_EOP_receipt": "5b1b663eb37c5c7ed64e78f92c6a1f117d90f54a4b06c119988bb49489d77792",
+          "JRM33_coefficients": "71ce7abeaa4d35f261a14de4816699496a8f7ed86ee8c83f043ceb8f46e024b8",
+          "Jupiter_orientation_receipt": "28f5d074258b3c0b2d749afb2d0f950976765745508b022bbe5580e3ab133312",
+          "PCK00011": "3dff7b1dbeceaa01f25467767d3fa25816051c85d162d1edf04acb310ee28bb1",
+          "LSK": "678e32bdb5a744117a467cd9601cd6b373f0e9bc9bbde1371d5eee39600a039b"
+        }
+      },
+      "bodies": [
+        {
+          "id": "exp:0690e85773b8447ab5c291b9a93411ec:naif:10",
+          "reference_id": "sol:naif:10",
+          "naif_id": "10",
+          "name": "Sol",
+          "entity_kind": "physical_body",
+          "source_GM": {
+            "value": 1.327124400412533e+20,
+            "unit": "m^3/s^2",
+            "uncertainty": null,
+            "origin": "JPL DE442 published model parameter, printed SI conversion",
+            "raw_value_km3_s2": "132712440041.253311",
+            "source_line": 49,
+            "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de442_tech-comments.txt",
+            "source_sha256": "1722f24a198fe54f8c25ae089ccfd06efd4bf22092e71da5d9d410040af5f666",
+            "source_resolution_m3_s2": 1000
+          },
+          "source_position_m": [
+            -144524485.97784987,
+            1013417918.1781224,
+            440287808.72117877
+          ],
+          "source_velocity_m_s": [
+            -11.520318382263882,
+            2.7373321102291204,
+            1.5039255803282394
+          ],
+          "source_uncertainty": {
+            "position_m": null,
+            "velocity_m_s": null
+          },
+          "shape_reference": null,
+          "reference_properties": [],
+          "mass": 1.0000000003108473,
+          "position": [
+            0.39845226071252404,
+            0.6061793352226283,
+            0.25012724139458403
+          ],
+          "velocity": [
+            -2.8562441962479172e-05,
+            1.465554621482052e-05,
+            6.984126280698657e-06
+          ]
+        },
+        {
+          "id": "exp:0690e85773b8447ab5c291b9a93411ec:naif:399",
+          "reference_id": "sol:naif:399",
+          "naif_id": "399",
+          "name": "Terra",
+          "entity_kind": "physical_body",
+          "source_GM": {
+            "value": 398600435544000,
+            "unit": "m^3/s^2",
+            "uncertainty": null,
+            "origin": "JPL DE442 published model parameter, printed SI conversion",
+            "raw_value_km3_s2": "398600.435544",
+            "source_line": 42,
+            "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de442_tech-comments.txt",
+            "source_sha256": "1722f24a198fe54f8c25ae089ccfd06efd4bf22092e71da5d9d410040af5f666",
+            "source_resolution_m3_s2": 1000
+          },
+          "source_position_m": [
+            -26098673191.295185,
+            133860398524.81586,
+            58037609478.65733
+          ],
+          "source_velocity_m_s": [
+            -29832.03046194797,
+            -4921.7443274924835,
+            -2134.4620276147725
+          ],
+          "source_uncertainty": {
+            "position_m": null,
+            "velocity_m_s": null
+          },
+          "shape_reference": null,
+          "reference_properties": [],
+          "mass": 3.0034896166779844e-06,
+          "position": [
+            -25.555696444604813,
+            133.45315994186038,
+            57.847448911330744
+          ],
+          "velocity": [
+            -0.08188620850391255,
+            -0.013503103700345239,
+            -0.0058562671781154565
+          ]
+        },
+        {
+          "id": "exp:0690e85773b8447ab5c291b9a93411ec:naif:301",
+          "reference_id": "sol:naif:301",
+          "naif_id": "301",
+          "name": "Lua",
+          "entity_kind": "physical_body",
+          "source_GM": {
+            "value": 4902800104000,
+            "unit": "m^3/s^2",
+            "uncertainty": null,
+            "origin": "JPL DE442 published model parameter, printed SI conversion",
+            "raw_value_km3_s2": "4902.800104",
+            "source_line": 50,
+            "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de442_tech-comments.txt",
+            "source_sha256": "1722f24a198fe54f8c25ae089ccfd06efd4bf22092e71da5d9d410040af5f666",
+            "source_resolution_m3_s2": 1000
+          },
+          "source_position_m": [
+            -26074578405.136654,
+            133520468271.38467,
+            57917245671.76399
+          ],
+          "source_velocity_m_s": [
+            -28745.036891416847,
+            -4895.01749696176,
+            -2054.365224940256
+          ],
+          "source_uncertainty": {
+            "position_m": null,
+            "velocity_m_s": null
+          },
+          "shape_reference": null,
+          "reference_properties": [],
+          "mass": 3.694303340365078e-08,
+          "position": [
+            -25.53160165844628,
+            133.1132296884292,
+            57.7270851044374
+          ],
+          "velocity": [
+            -0.07890239855097148,
+            -0.01342973824068647,
+            -0.00563640052618834
+          ]
+        },
+        {
+          "id": "exp:0690e85773b8447ab5c291b9a93411ec:naif:599",
+          "reference_id": "sol:naif:599",
+          "naif_id": "599",
+          "name": "Júpiter",
+          "entity_kind": "physical_body",
+          "source_GM": {
+            "value": 126686531900370400,
+            "unit": "m^3/s^2",
+            "uncertainty": null,
+            "uncertainty_reason": "No standard uncertainty adopted from this printed table.",
+            "origin": "JUP365 physical planet599 printed GM; jovian moons omitted",
+            "raw_value_km3_s2": "126686531.9003704",
+            "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/satellites/jup365.cmt",
+            "source_sha256": "3c851a4b5d1223e155320e7f63558ebcc81908c8f68fb1c7b43985a69663e08a",
+            "source_rows": [
+              {
+                "line": 83,
+                "raw": "    Jupiter    599     1.266865319003704E+08      8     15    SATORBINT"
+              },
+              {
+                "line": 150,
+                "raw": "    Jupiter    599     1.266865319003704E+08      8     15    SATORBINT"
+              }
+            ],
+            "source_resolution_m3_s2": 100
+          },
+          "source_position_m": [
+            -417866422877.6314,
+            -635030361512.7054,
+            -262018750440.48764
+          ],
+          "source_velocity_m_s": [
+            10994.002454990708,
+            -5579.86017619915,
+            -2659.566748849845
+          ],
+          "source_uncertainty": {
+            "position_m": null,
+            "velocity_m_s": null
+          },
+          "shape_reference": null,
+          "reference_properties": [],
+          "mass": 0.0009545942482887844,
+          "position": [
+            -417.323446130941,
+            -635.4376000956609,
+            -262.20891100781427
+          ],
+          "velocity": [
+            0.03018172516117827,
+            -0.015309639334773814,
+            -0.007297685725597752
+          ]
+        }
+      ],
+      "initial_state_sha256": "ed5f54f1325ccc18216642e4f950fa3a607666559b8e4a56e04052200cf941ef"
+    },
+    "interventions": []
+  },
+  "study_files": {
+    "user/force-studies/161143b94c454d59a26acea26dac13fe/latest.json": "77d599a43b8c6f5e1e5de664c712e792f5d4b3eab0123ee936f2e696e23b3f34",
+    "user/force-studies/161143b94c454d59a26acea26dac13fe/study.json": "53e72b05804429a5924d34efd908c707651e2d19b2af339241f4cb6a708a33ab"
+  },
+  "protected_files": 112
+}

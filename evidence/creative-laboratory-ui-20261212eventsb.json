@@ -1,0 +1,97 @@
+{
+  "accepted": true,
+  "completed": true,
+  "installed": false,
+  "native_user_flow_accepted": false,
+  "checks": [
+    {
+      "name": "agendar-e-cancelar-1",
+      "passed": true
+    },
+    {
+      "name": "compose-mass-and-impulse-1",
+      "passed": true
+    },
+    {
+      "name": "panel-layout-collapse-keyboard-and-reference-route-1",
+      "passed": true
+    },
+    {
+      "name": "agendar-e-cancelar-1.5",
+      "passed": true
+    },
+    {
+      "name": "compose-mass-and-impulse-1.5",
+      "passed": true
+    },
+    {
+      "name": "panel-layout-collapse-keyboard-and-reference-route-1.5",
+      "passed": true
+    },
+    {
+      "name": "frozen-reference-restoration-remains-scrollable-at150",
+      "passed": true
+    },
+    {
+      "name": "domain-error-retains-list-and-recovers",
+      "passed": true
+    },
+    {
+      "name": "saved-starting-point-restores-scene-and-retains-draft",
+      "passed": true
+    },
+    {
+      "name": "frozen-reference-close-preserves-phase-before-resume",
+      "passed": true
+    },
+    {
+      "name": "reference-restoration-change-stops-resume-and-explains-recovery",
+      "passed": true
+    },
+    {
+      "name": "in-flight-composition-disables-repeat-but-tabs-remain-usable",
+      "passed": true
+    },
+    {
+      "name": "atlas-copy-saves-current-scene-before-replacement",
+      "passed": true
+    }
+  ],
+  "captures": [
+    {
+      "path": "output/creative-laboratory-ui-20261212eventsb/agenda-1.png",
+      "sha256": "2e59bd562879273d8f9e7a3011f6cab3660f79244c55a4294d00814fa24d70f3"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261212eventsb/composed-1.png",
+      "sha256": "60416065e390f4e191440698ec2ccdf74ba211cb483ded68630e049cbef7a326"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261212eventsb/references-1.png",
+      "sha256": "a6365d4cea6a6c39594c5b84c32bd459824f67d250d81e67eca2af4bc334ca86"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261212eventsb/agenda-1.5.png",
+      "sha256": "9ab54244de5622fc9c5eef94f020e32496eacfd505a406dde047d4d5f5267841"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261212eventsb/composed-1.5.png",
+      "sha256": "087c01c95663d66bb5c9851b52ca4e2c92339507c674f3b8f4bde28d403601c4"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261212eventsb/references-1.5.png",
+      "sha256": "0bfd82cbbc7d2d06973885fd319e6e3760cd76a681fcb61609dcbd1ec8fe5961"
+    }
+  ],
+  "sources_sha256": {
+    "scripts/verify-creative-laboratory-ui-v5.cjs": "f716dce13f93cbc44f83f3e633d6da0c3c3f89c4be046e46a8a1cc30f3477669",
+    "output/creative-laboratory-events-staging/app/ui/index.html": "96fea8150f5b0f9c22c2c7c5520548794f42e4efa4c6daad82a6b4e9017704c7",
+    "output/creative-laboratory-events-staging/app/ui/laboratory.js": "bd4fa5d86aeda561e95ba8a311aa8e136ed1f92b4234f691c2d958ed10503759",
+    "output/creative-laboratory-events-staging/app/ui/laboratory.css": "7c106dcabfa254559223ee0100ad0ca27a1230ba5e14e49c5694d08a2b10c03c",
+    "output/creative-laboratory-events-staging/app/ui/reference-panels.js": "9cc8c3977c4d10c73afc59917325b9265e0e0610277c9c1d3600c2f7b7ff0a93",
+    "output/creative-laboratory-events-staging/app/ui/is6-spatial.js": "0fe52918c8461fb161098533e4d4bf1894364e2366b9c8d74cbb8e614454706d",
+    "output/creative-laboratory-events-staging/app/ui/is6-layers.js": "438553f0874d42fafde6fdf89ac2f9557a74983fb3a28800029a195e6ece2f18",
+    "output/creative-laboratory-events-staging/app/ui/option-controls.js": "5da97aa96e18f08c01fde7e5754adcf0832aa1dde2b71d5a4eb5bdd0e7e19050"
+  },
+  "scope": "Isolated Chromium with actual prepared UI and controlled HTTP phase/reference fixtures. No native scene, physical computation, original shortcut or delivered-product acceptance."
+}

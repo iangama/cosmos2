@@ -1,0 +1,19 @@
+{
+  "escopo": "Estado salvo após a verificação. Os três processos já haviam terminado na conferência final. Não foi observada a restauração na janela depois da tentativa na cópia temporária de 2026.",
+  "sessao": "2026-12-04T10:32:55Z",
+  "processos_ativos": {
+    "app": false,
+    "server": false,
+    "launcher": false
+  },
+  "arquivos_originais_conferidos": {
+    "output/original-flow-hotfix-product0.33.0/gravity-sessions/latest.json": "6b52e2d3474667b2cbafcb768fdcf1cd90b8e0f4299eb4905ed494e8acb6e038",
+    "output/original-flow-hotfix-product0.33.0/gravity-sessions/05162f59ec4743799d0af9096362a5d1.bin": "c5716f6ede18f0fb9747686f8515b6f058820c28cd336216b1e2bd26ac24974a"
+  },
+  "id_do_sistema_salvo": "19d87a5e9f134456a5bce436593a57b3",
+  "revisao_salva": 0,
+  "corpos_salvos": 4,
+  "epoca": "1995-01-01T00:00:00.000Z",
+  "restauracao_pelo_botao_ja_conferida": "evidence/creative-laboratory-review-20261204b.json",
+  "utc": "2026-12-04T15:39:12.844220+00:00"
+}

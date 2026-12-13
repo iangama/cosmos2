@@ -1,0 +1,20 @@
+/* At larger interface scales, the heading and reference controls share the
+   scrollbar with the instrument, so a full wheel step stays inside the panel. */
+body.creative-laboratory.large-ui #workspace-shell {
+  display: block;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #385565 #10212e;
+}
+
+body.creative-laboratory.large-ui .workspace-page {
+  overflow: visible;
+}
+
+body.creative-laboratory.large-ui .workspace-tabs {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #091822;
+}

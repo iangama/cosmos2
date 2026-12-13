@@ -1,0 +1,24 @@
+{
+  "installed": false,
+  "native_user_flow_accepted": false,
+  "checks": [
+    "gm_da_cena_pausada_guarda_e_dominio",
+    "gravity_comparacao_e_versao",
+    "electromagnetic_comparacao_e_versao",
+    "strong_comparacao_e_versao",
+    "weak_comparacao_e_versao",
+    "stellar_comparacao_e_versao",
+    "origem_persistente_token_renovado_recusa_de_vinculo_falso",
+    "arquivo_anterior_real_reabre_sem_atribuir_origem",
+    "recalculo_geracao_integridade_e_isolamento"
+  ],
+  "sources_sha256": {
+    "scripts/verify-laboratory-samples.py": "0ac4094a828938a2c0a8645892c330b37275cb447028ba51df8c7f41a6d3fafa",
+    "output/creative-laboratory-samples-staging/preparation.json": "31a36a9b335508a0184bc345b3b4d045a8f60b5d992684a4e12166391df4fd9b",
+    "output/creative-laboratory-samples-staging/app/force_studies.py": "92f7c6035490ea3e920c15eab3341eb0ef14fc3fa772bc115ca7976afe3eed66",
+    "output/creative-laboratory-samples-staging/app/server.py": "a4a30a050ad5bd8ec11d107778bed6c55c3ace2d1b4ebc46633417a18b4abe69",
+    "output/creative-laboratory-samples-staging/app/forces.py": "0d53ed4495b246935279833c7097ad0fbc2e7d1ac525b5a7f11c00f4c3aa7602"
+  },
+  "accepted": true,
+  "completed": true
+}

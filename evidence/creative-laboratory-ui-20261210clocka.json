@@ -1,0 +1,81 @@
+{
+  "accepted": true,
+  "completed": true,
+  "installed": false,
+  "native_user_flow_accepted": false,
+  "checks": [
+    {
+      "name": "compose-mass-and-impulse-1",
+      "passed": true
+    },
+    {
+      "name": "panel-layout-collapse-keyboard-and-reference-route-1",
+      "passed": true
+    },
+    {
+      "name": "compose-mass-and-impulse-1.5",
+      "passed": true
+    },
+    {
+      "name": "panel-layout-collapse-keyboard-and-reference-route-1.5",
+      "passed": true
+    },
+    {
+      "name": "frozen-reference-restoration-remains-scrollable-at150",
+      "passed": true
+    },
+    {
+      "name": "domain-error-retains-list-and-recovers",
+      "passed": true
+    },
+    {
+      "name": "saved-starting-point-restores-scene-and-retains-draft",
+      "passed": true
+    },
+    {
+      "name": "frozen-reference-close-preserves-phase-before-resume",
+      "passed": true
+    },
+    {
+      "name": "reference-restoration-change-stops-resume-and-explains-recovery",
+      "passed": true
+    },
+    {
+      "name": "in-flight-composition-disables-repeat-but-tabs-remain-usable",
+      "passed": true
+    },
+    {
+      "name": "atlas-copy-saves-current-scene-before-replacement",
+      "passed": true
+    }
+  ],
+  "captures": [
+    {
+      "path": "output/creative-laboratory-ui-20261210clocka/composed-1.png",
+      "sha256": "0420f9bcbec257ddec4a4d910af7b6fcd46ed0f1886b2a18eb416785eecb88fa"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261210clocka/references-1.png",
+      "sha256": "6178c04f395fd9adc9613a75cff7bf5b03b89e48a93f6f6f8ba29479aa14bff2"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261210clocka/composed-1.5.png",
+      "sha256": "f70db627f0c71b1e1670a15a50a314f4471d3678e588ca6c8f3619d8196d0ace"
+    },
+    {
+      "path": "output/creative-laboratory-ui-20261210clocka/references-1.5.png",
+      "sha256": "0bfd82cbbc7d2d06973885fd319e6e3760cd76a681fcb61609dcbd1ec8fe5961"
+    }
+  ],
+  "sources_sha256": {
+    "scripts/verify-creative-laboratory-ui-v4.cjs": "79a8c970c5a19f3fd88fd772fea043a265561a0f41b9032f435faef595a83fb2",
+    "output/creative-laboratory-clock-staging/app/ui/index.html": "d26614b2745b131bb83789a2d8604ef24706ca3e69956b8b909485b0a9fcc2da",
+    "output/creative-laboratory-clock-staging/app/ui/laboratory.js": "1ea489e70787c8e7ac645a0b5a8b5ef64bdf90f9b2228017ad92a97c396cf425",
+    "output/creative-laboratory-clock-staging/app/ui/laboratory.css": "7b4ffca98c25b7e948224913a7ef93b2400932e83621e8ebd5b64d9204e0566f",
+    "output/creative-laboratory-clock-staging/app/ui/reference-panels.js": "9cc8c3977c4d10c73afc59917325b9265e0e0610277c9c1d3600c2f7b7ff0a93",
+    "output/creative-laboratory-clock-staging/app/ui/is6-spatial.js": "0fe52918c8461fb161098533e4d4bf1894364e2366b9c8d74cbb8e614454706d",
+    "output/creative-laboratory-clock-staging/app/ui/is6-layers.js": "438553f0874d42fafde6fdf89ac2f9557a74983fb3a28800029a195e6ece2f18",
+    "output/creative-laboratory-clock-staging/app/ui/option-controls.js": "5da97aa96e18f08c01fde7e5754adcf0832aa1dde2b71d5a4eb5bdd0e7e19050"
+  },
+  "scope": "Isolated Chromium with actual prepared UI and controlled HTTP phase/reference fixtures. No native scene, physical computation, original shortcut or delivered-product acceptance."
+}

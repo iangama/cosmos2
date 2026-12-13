@@ -1,0 +1,45 @@
+{
+  "accepted": true,
+  "completed": true,
+  "installed": false,
+  "native_user_flow_accepted": false,
+  "checks": [
+    {
+      "epoch": "1995-01-01T00:00:00.000Z",
+      "position": [
+        -180155668150.72253,
+        1546033963470.2805,
+        845761769106.8577
+      ],
+      "up": [
+        0.9903054850886732,
+        0.04317205659317016,
+        0.13202734464043275
+      ]
+    },
+    {
+      "epoch": "1995-01-01T00:00:00.000Z",
+      "position": [
+        0.0,
+        4953160383.7300625,
+        2820674070.6871924
+      ],
+      "up": [
+        0.3360547380063845,
+        0.46607554316098765,
+        -0.8184380252228329
+      ],
+      "synthetic_collinear": true
+    }
+  ],
+  "sources_sha256": {
+    "scripts/verify-laboratory-overview.py": "26775586f6d12ba4e8b87c1252037e5f16addc9a3db7a1bad8bbc6c653bbc1c6",
+    "evidence/native-laboratory-events-20261212a.json": "6443be7d49c2dc905ab256bf833afd998b20715712e99276720e75bb5c8eb5f2",
+    "output/creative-laboratory-overview-staging/preparation.json": "f7edcd61236997303ba013962a4575bfbaba6304743e7d43fc460c6296b60f70",
+    "output/creative-laboratory-overview-staging/app/laboratory.py": "58ebde4ed4325106d03fac56bede8824f1a23689320d94dd2a8f922a683fcb8d",
+    "output/creative-laboratory-overview-staging/app/ui/app.js": "f500519d017f3cefc431c1fb5e830d44986a5349fb56374b651d63aa47d2e9ae",
+    "output/creative-laboratory-overview-staging/app/ui/index.html": "73f2a82bb6a3a8a503c8569019b49cf660162480749d5bd7c932519718106a33",
+    "output/creative-laboratory-overview-staging/app/ui/laboratory.css": "58792cc521a129494340286fe62aaa4ea8416ab13f30821a422d4d3ed88e56c7",
+    "output/creative-laboratory-overview-staging/app/ui/laboratory.js": "780507960fc296706d29bb9cecc1244559a7c63812fabd9e106dd63f18f05284"
+  }
+}

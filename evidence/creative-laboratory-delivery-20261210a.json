@@ -1,0 +1,67 @@
+{
+  "accepted": true,
+  "completed": true,
+  "local_product": "0.33.1",
+  "recorded_utc": "2026-12-10T11:27:01.480412+00:00",
+  "scope": "L1–L3: composição gravitacional simultânea, leituras congeladas, comparação, evolução, restauração e retorno ao Atlas.",
+  "entries": [
+    {
+      "shortcut": "Iniciar-Cosmos2.cmd",
+      "sha256": "1d957b08b9a6ea93eb52a62b3634cfadbe70effb42a070a7682780cece9d832e",
+      "app": 28532
+    },
+    {
+      "shortcut": "Abrir-Planetas.cmd",
+      "sha256": "1d957b08b9a6ea93eb52a62b3634cfadbe70effb42a070a7682780cece9d832e",
+      "app": 28532
+    },
+    {
+      "shortcut": "Abrir-Planetas-e-Luas.cmd",
+      "sha256": "1d957b08b9a6ea93eb52a62b3634cfadbe70effb42a070a7682780cece9d832e",
+      "app": 28532
+    }
+  ],
+  "scales_percent": [
+    100,
+    150
+  ],
+  "native_checks": [
+    "copy_2026_preserves_1995_as_named_branch",
+    "create_body_atomic_error_and_three_real_interventions_100",
+    "shared_scene_field_uses_all_five_sources_and_visibility_preserves_physics_100",
+    "saved_versions_compared_at_same_instant_100",
+    "evolution_pause_and_return_to_original_four_body_phase_100",
+    "same_panel_spatial_magnetic_visibility_restore_and_resume_100",
+    "create_body_atomic_error_and_three_real_interventions_150",
+    "shared_scene_field_uses_all_five_sources_and_visibility_preserves_physics_150",
+    "saved_versions_compared_at_same_instant_150",
+    "evolution_pause_and_return_to_original_four_body_phase_150",
+    "same_panel_spatial_magnetic_visibility_restore_and_resume_150"
+  ],
+  "original_phase": {
+    "system_id": "19d87a5e9f134456a5bce436593a57b3",
+    "epoch": "1995-01-01T00:00:00.000Z",
+    "bodies": 4,
+    "time": 0.0
+  },
+  "protected_sha256": {
+    "config/local-working-product.json": "aa2535893dc9cd70be6bd3e7f4ddf7b53ecebdfdcc87aad7aee2c827c20fe26c",
+    "output/original-flow-hotfix-product0.32.6/gravity-sessions/latest.json": "6b52e2d3474667b2cbafcb768fdcf1cd90b8e0f4299eb4905ed494e8acb6e038",
+    "output/original-flow-hotfix-product0.33.1/navigation/favorites.json": "ae655fc73c34d0682ba651db5cc3ea4c3238ad43994cac3e14a60cdc6b25d209",
+    "output/original-flow-hotfix-product0.33.1/gravity-sessions/latest.json": "6b52e2d3474667b2cbafcb768fdcf1cd90b8e0f4299eb4905ed494e8acb6e038",
+    "output/original-flow-hotfix-product0.33.1/gravity-sessions/05162f59ec4743799d0af9096362a5d1.bin": "c5716f6ede18f0fb9747686f8515b6f058820c28cd336216b1e2bd26ac24974a"
+  },
+  "evidence_sha256": {
+    "evidence/creative-composition-20261203b.json": "ab3f81572d6537ec3feddeeaa7bacd4edf917df196c7a17c49238dee710c39bc",
+    "evidence/creative-laboratory-ui-20261204scrolla.json": "1d298cd2a07b945ccf075b950315c120ca8d4e8c6cbd6e0e281624d8180db13a",
+    "evidence/laboratory-reference-journey-20261204c.json": "9bcec10ffe4b2e6e165a9405a91b42e2ebdb8342139a27b1bd6c889679dad1ee",
+    "evidence/laboratory-archived-comparison-20261210a.json": "218c386a19eb9ede107acd6f8d07ca3ba66c52bbdea12a42567531211b641223",
+    "evidence/native-creative-laboratory-20261210a.json": "57c96186ca6dfe139f8bfbe4343a3c6deb6179bacdae6e4bb376fe3dc9335b4c"
+  },
+  "pending": [
+    "Orientação de época antes de criar camadas",
+    "Cena vazia e cópias dos exemplos",
+    "Eventos agendados e adaptadores de L4",
+    "Seleção individual Gaia"
+  ]
+}

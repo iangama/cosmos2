@@ -1,137 +1,49 @@
-# Cosmos2
+# Cosmos 2
 
-Novo projeto de explorador e laboratório do universo para PC, inspirado em
-SpaceEngine, Universe Sandbox, OpenSpace e Celestia.
+**Atlas astronômico e laboratório de física para Windows · Versão experimental 0.36.1**
 
-**Estado publicado em 26/11/2026: fontes da candidata local 0.29.0.**
-O Cosmos2 segue em desenvolvimento. A entrega mais recente inclui a lente
-gravitacional pontual no percurso original do aplicativo, a entrega de órbitas
-relativísticas e a compatibilidade dos arquivos espaciais. Os resultados e
-limites estão no [resultado da lente](C2-14-LENTE-PONTUAL-RESULTADO-20261121.md)
-e na [continuidade atual](LEIA-PRIMEIRO.md).
+Como muda uma órbita quando dobramos a distância inicial? E quanto divergem os relógios de uma partícula em órbita e de um observador distante? O Cosmos 2 permite explorar essas perguntas com modelos físicos, condições editáveis e resultados comparáveis.
 
-C2-14 continua parcial: o mapa quantitativo 3D de relógios/curvatura e resíduos
-está na etapa de contrato, sem implementação ou aceite novo. A integração
-visual final permanece para C2-16/17. Veja as
-[pendências atuais](C2-14-PENDENCIAS-20261121.md) e o
-[contrato dos mapas](C2-14-MAPAS-CONTRATO-20261121.md).
+**[Demonstração interativa offline](portfolio/Cosmos2.html)** · [Código da aplicação](output/original-flow-hotfix-product0.36.1/app) · [Validação numérica](C2-14-ORBITAS-CPU-RESULTADO-20261114.md) · [Créditos](TERCEIROS.md)
 
-Este repositório preserva código, planos, dados e evidências selecionadas.
-Executáveis, ambientes, builds, caches e sessões pessoais ficam fora do
-snapshot. O clone sozinho não instala nem executa o simulador; os atalhos
-abaixo pressupõem o ambiente Windows local já preparado. Consulte o
-[escopo da publicação](SNAPSHOT-GITHUB.md) e os
-[créditos dos componentes](TERCEIROS.md).
+Baixe o arquivo `Cosmos2.html` e abra-o no navegador. No GitHub, use **Download raw file** na página do arquivo. A demonstração contém os dados, gráficos e capturas necessários. Apenas os links para o GitHub exigem conexão.
 
-Palavras de retomada: **cosmos2** ou **cosmos 2**. O Cosmos original permanece separado.
+![Malha espacial e referência magnética de Júpiter na interface do Laboratório](output/native-laboratory-guidance-20261212b/jupiter-2026-1.png)
 
-A revisão 3.0 incorpora o pedido de instrumentos científicos, gravidade
-avançada, eletromagnetismo, magnetismo planetário, relatividade e maior riqueza
-visual e de conteúdo. A revisão 3.0 inclui forte/fraca como prioridade inicial
-e controles separados de atuação/visualização. Já existe uma bancada de
-doze palcos delimitados; o restante do escopo segue em construção.
+*Captura do aplicativo Windows em 0.33.3. O laboratório apresenta a malha espacial e a referência magnética de Júpiter em uma cópia pausada de 2026.*
 
-Comece pelo [plano de um mês](PLANO-UM-MES.md): meta,telemetria e orçamento
-semanal real, substituindo estimativas anteriores de prazo não calibradas.
-O [roteiro geral](ROADMAP-GERAL.md) preserva estado,27marcos, entregas,
-dependências e ciclos de esforço. A v1 mantém21marcos; seis etapas posteriores
-aprofundam matéria quântica, neutrinos, plasma, galáxias e cosmologia.
-O [plano diretor](PLANO-DIRETOR.md) detalha a experiência/arquitetura da v1.
-C2-10 é intermediária; C2-17 é candidata v1, não fim das expansões.
+## Um experimento em um minuto
 
-| Documento | Conteúdo |
-| --- | --- |
-| [Plano de um mês](PLANO-UM-MES.md) | Meta12/11/2026, capacidade semanal e entregas por bloco; revisão4.1 |
-| [Roteiro geral](ROADMAP-GERAL.md) | Etapas completas, estado, horas restantes e ciclos de5h; revisão4.0 |
-| [Pesquisa](PESQUISA-REFERENCIAS.md) | Quatro referências, alternativas técnicas e recomendação condicionada |
-| [Experiência](EXPERIENCIA.md) | Interface, navegação, direção visual e quinze percursos de uso |
-| [Quatro forças](QUATRO-FORCAS.md) | Prioridade atual, palcos, atuação e visualização independentes |
-| [Escopo científico](ESCOPO-CIENTIFICO.md) | Interações, instrumentos, modelos, metas de conteúdo e fontes da ampliação |
-| [Arquitetura](ARQUITETURA.md) | Escalas, tempo, dados, física, geração e salvamento |
-| [Validação](VALIDACAO.md) | Critérios de ciência, imagem, desempenho e instalação |
-| [Fontes](FONTES.md) | Referências oficiais e científicas, incluindo a ampliação |
-| [Retomada](LEIA-PRIMEIRO.md) | Estado atual, limites e próximo passo |
+Na demonstração, selecione a excentricidade **0,80** e mova o tempo do início até o fim do ciclo radial. Newton e Schwarzschild partem da mesma posição e velocidade coordenadas. Depois de 128,22 segundos de tempo coordenado, os pontos estão separados por cerca de 29.124 km no plano de coordenadas e a diferença entre tempo coordenado e próprio é de 34,64 ms. Experimente **0,05** e compare.
 
-Já há um protótipo Windows executável sobre build próprio OpenSpace0.22:
-interface própria, Terra/Lua com texturas locais, atmosfera e panorama celeste.
-Sol/Terra/Lua usam JPL DE442s; Saturno699 usa SAT441 + DE442s por época, com controle UTC de1950–2050
-e exportação de estados/fontes; iluminação e rotações IAU gerais declaradas.
-Abra **Iniciar-Cosmos2.cmd**. Arraste para orbitar e use a roda para aproximar.
-F1 alterna a interface; F12 captura a cena.
+A página percorre quatro casos calculados pelo simulador, com 257 amostras cada. Os marcadores representam posições calculadas. A estrela central é ilustrativa. Os dados vêm de um modelo de partícula de teste em torno de uma fonte esférica estática com parâmetro gravitacional equivalente a dez massas solares nominais.
 
-O modo Experimentos já oferece P32/P128, pausa, alteração de massa central
-e salvamento/retomada, com REBOUND em processo separado. O Atlas inclui
-catálogo estelar e Via Láctea volumétrica baseada em modelo NAOJ. Veja [a captura real](evidence/cosmos2-atmosphere.png) e
-[o resultado da integração](evidence/renderer-worker-check.json).
+## O que há no aplicativo
 
-C2-00/G0 passou naRX7600: abertura útil14,9s nesta coleta com cache do aplicativo
-novo; nove percursos1080p74–75FPS, sem pausas>100ms; soma dedicada por processo
-2,99GiB e residente1,00GiB, com compartilhamento declarado. Consulte
-[a decisão e seus limites](G0-DECISAO.md). Demais marcos permanecem em construção.
+| Área | O que é possível fazer | Evidência |
+|---|---|---|
+| Atlas | Consultar dados e exibir 100 mil posições do Gaia DR3 na época J2016.0. | [Camada estelar](evidence/c204-stars-layer-delivery-20261203a.json) |
+| Laboratório | Começar com um sistema vazio, criar corpos, agendar mudanças de massa e velocidade, comparar versões e restaurar o ponto de partida. | [Criação](evidence/native-laboratory-empty-20261212c.json) e [agenda](evidence/native-laboratory-overview-20261212b.json) |
+| Modelos físicos | Editar cópias de uma órbita, de uma carga sob campos elétrico e magnético, de fusão D–T, de captura eletrônica e da cadeia próton-próton I. | [Percurso das cópias](evidence/laboratory-samples-delivery-20261212a.json) |
+| Relatividade | Comparar órbitas, medir ritmos de relógios e consultar curvatura e resíduos de integração. | [Mapas quantitativos](C2-14-MAPAS-ENTREGA-20261126.md) |
 
-O botão **Forças fundamentais** abre a bancada na mesma janela: gravidade 3D,
-fontes binárias com sondas de potencial/maré, Lorentz em campos uniformes,
-dipolo3D com espelhamento, gravidade independente e curvasB/pitch/energia,
-campo terrestre IGRF14 por posição/altitude/época, globo e mapa de componentes,
-fusãoD+T/ligaçãoAME2020, seis misturas/sete canais com composição e energia,
-quatro decaimentos iniciais NUBASE e nova bancada ENSDF com dezpais/19ramos,
-beta−/beta+/EC, alimentação Sr90→Y90→Zr90 e contagem de leptões/energia;
-redespp-I/CNO-I
-com canais e neutrinos, e geodésicas/relógiosSchwarzschild.
-Use os controles Atuação/Referência e de efeitos, selecione condições e
-compare resultados. Salvar/retomar registra condições e geração científica,
-indicando mudanças de modelo, dados ou versões; exportação inclui
-modelo, unidades e dados. São modelos limitados e identificados; ainda faltam
-evolução térmica/hidrostática, transporte, magnetosfera, Kerr e integração geral das
-experiências. Os modelos e seus limites ficam identificados na bancada.
+![Exemplo e cópia com distâncias de uma e duas unidades astronômicas na versão 0.36.1](output/native-laboratory-samples-20261212a/precisao-1.5.png)
 
-O Atlas copia Sol/Terra/Lua para um experimento pausado, com IDs ramificados,
-GM/época/fontes e vetores originais preservados no checkpoint. As vistas do
-sistema e Terra–Lua têm rótulos. **Dados e fontes** consulta sete propriedades
-por corpo e quatorze pacotes locais/73arquivos, verifica SHA256 e exportaJSON real
-emuser/exports. O acervo nuclear mostra3558estadosAME2020, cartaN×Z e curvaB/A,
-comparação/incertezas/estimativas. Veja [o aceite localC2-01](C2-01-DECISAO.md)
-e seus limites. O [aceite C2-18](C2-18-DECISAO.md) inclui acervo, Q/limiares e
-fusão; o [aceite C2-19](C2-19-DECISAO.md) cobre os decaimentos avaliados.
-O [aceite C2-02](C2-02-DECISAO.md) cobre busca/tipo/proximidade, árvore, seleção na cena, viagens canceláveis, câmera livre/órbita/seguimento, favoritos com época e interface100–150%. Selecione um objeto e use **Visitar**; G visita, F segue, Espaço pausa e Esc cancela. Digitar nos campos preserva a câmera. O [aceite C2-03](C2-03-DECISAO.md) inclui anéis/sombras de Saturno, vistas geral/terminador/polo/órbita próxima, exposição e céu didático. Os mapas são fixos; origem e limites ficam na ficha. C2-06 também tem aceite local; demais marcos seguem em construção.
+*Na versão 0.36.1, uma cópia pode conservar o parâmetro gravitacional de um corpo pausado e registrar a origem da amostra. Editar a massa remove essa associação. Os modelos evoluem de forma independente.*
 
-O editor gravitacional já cria e remove corpos (1–128 massas ativas), edita
-massa/posição/velocidade em SI e conserva IDs estáveis. Em **Corpos · criar,
-editar ou remover**, escolha a operação e use **Pausar e preparar**. Raio e
-spin ficam em **Raio e rotação**: são geometria e orientação cinemática, sem
-colisões, torques ou energia interna. O tamanho pode mostrar marcadores
-ampliados ou os raios físicos definidos.
+## Engenharia e validação
 
-**Órbita e escape** compara a cônica instantânea atual com os campos preparados,
-sem aplicá-los; as curvas ficam fixas no instante calculado. **Conservação e
-baricentro** mostra massa, energia e momentos; intervenções externas ficam no
-histórico. **Sonda pontual · g e potencial** mede o campo em uma posição SI,
-com tempo/revisão/referencial; sua leitura ainda não é salva.
+- **Visualização.** OpenSpace renderiza a cena. O painel em HTML, CSS e JavaScript reúne as ações de montar, observar e comparar. [Interface](output/original-flow-hotfix-product0.36.1/app/ui)
+- **Simulação.** O núcleo em Python usa REBOUND na dinâmica gravitacional e NumPy/SciPy no módulo de órbitas relativísticas. A agenda interrompe o avanço no instante de cada evento. [Composição de eventos](output/original-flow-hotfix-product0.36.1/app/experiment_composer.py) e [cópias de modelos](output/original-flow-hotfix-product0.36.1/app/force_studies.py)
+- **Verificação científica.** O módulo integra geodésicas em tempo próprio com DOP853. Uma quadratura independente conferiu precessão e períodos em 20 cenários. O maior erro absoluto de precessão por ciclo foi de 1,72 × 10⁻¹² rad nesses testes. [Cálculo](output/original-flow-hotfix-product0.36.1/app/timelike_orbits.py) e [resultados](evidence/c214-orbits-numerics-20261114a.json)
+- **Uso real.** O percurso automatizado passou pelos três atalhos locais com mouse e teclado, em 100% e 150%. Foram 14 verificações dos modelos na 0.36.0 e sete de precisão e procedência na 0.36.1. [Relatório do percurso](evidence/native-laboratory-samples-20261212a.json)
 
-**Experiências prontas** oferece encontro hiperbólico, captura por troca de
-companheiro e ejeção de um terceiro corpo. São condições locais de modelo,
-sem fonte observacional. Carregue pausado, escolha o ritmo e inicie. Há pausa
-única no horizonte recomendado e continuação depois dele. Salvar/retomar
-preserva as condições originais, o estado e os balanços. Captura/escape são
-classificações do intervalo medido, sem garantia de estabilidade eterna.
+## Escopo e reprodução
 
-O [aceite local C2-06](C2-06-DECISAO.md) inclui ciência, cinco jornadas,
-revisão visual e perfis formais P128/G0 do motor final. Campo volumétrico e
-instrumentos avançados seguem em C2-11; colisões/energia interna em C2-07.
+Esta é uma versão de portfólio do projeto em desenvolvimento. A demonstração abre em um navegador moderno. O aplicativo completo depende do ambiente Windows preparado, de uma compilação própria do OpenSpace, dos ambientes Python e de dados externos. O clone por si só não instala o simulador.
 
-**C2-11 parcial, geração3.6:** em **Sondas salvas · campo e maré**, crie pontos
-fixos ou seguindo corpos por ID e exporte g, Φ e tensor. Em **Campo 3D e cortes
-equipotenciais**, prepare centro/escala, desloque/gire o corte e meça. A cena
-mostra setas omnidirecionais e curvas equipotenciais; cor de |g| usa linear/log,
-com legenda SI. Leituras são congeladas e marcadas quando o estado muda.
-Definições e configuração ficam no checkpoint; medições completas saem em JSON.
-Jornadas científicas/nativas passaram; dois perfis do mapaP128 não passaram
-as portas de desempenho e seguem em diagnóstico.
-Comparações/séries, ramos, J2/marés/ressonâncias e perfis256/10mil continuam
-pendentes, sem aceite completo deste marco.
+A seleção individual de estrelas na camada Gaia e a restauração conjunta de todos os componentes de um experimento continuam em desenvolvimento. Os exemplos das quatro forças têm domínios físicos próprios. A integração das quatro forças em uma única simulação dinâmica está fora do resultado demonstrado.
 
-Perfil fresco c211fields3 aprovado/auditado:128massasativas+569amostrascongeladas,
-p95<=22,264ms/p99<=27,325ms/zero>100ms/20pausas<=51,786ms. RAMsoma1,55343GiB/
-GPUWDDMsoma2,45255GiB/DXGI7,19014GiB. Releituras sob pedido<=1662,380ms fora
-das janelas formais. Recibo/sourcearchive próprios e backup3.6validado.
-C2-11 parcial; candidatos de comparação/histórico3.7 ainda fora do produto.
+Para gerar a apresentação a partir das evidências incluídas, execute `python3 portfolio/gerar.py` na raiz das fontes com Python 3.10 ou posterior. O gerador verifica os hashes dos quatro casos, das capturas e do código orbital. Usa apenas a biblioteca padrão.
+
+Dados estelares de ESA/Gaia/DPAC obtidos via ARI. [Fontes e limites do recorte](C2-04-ESTRELAS-CONTRATO-20261127.md) · [Tecnologias e créditos](TERCEIROS.md) · [Conteúdo do snapshot](SNAPSHOT-GITHUB.md) · [Documentação de novembro](README-20261126.md)

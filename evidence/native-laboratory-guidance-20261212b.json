@@ -1,0 +1,1099 @@
+{
+  "accepted": true,
+  "completed": true,
+  "checks": [
+    {
+      "name": "diferencas_visiveis_1",
+      "rows": [
+        "Sol · mesma massa, posição e velocidade",
+        "Terra · Δmassa -2,98608E24 kg",
+        "Lua · Δmassa -1,46916E22 kg",
+        "Júpiter · mesma massa, posição e velocidade",
+        "Visitante do laboratório · presente só na segunda versão"
+      ],
+      "automatic": {
+        "title": {
+          "point": {
+            "x": 207.5,
+            "y": 345.015625
+          },
+          "box": {
+            "left": 47,
+            "right": 368,
+            "top": 335.515625,
+            "bottom": 354.515625
+          },
+          "clip": {
+            "left": 29,
+            "top": 323.75,
+            "right": 397,
+            "bottom": 795
+          },
+          "width": 1440,
+          "height": 900,
+          "disabled": false
+        },
+        "first_row": {
+          "point": {
+            "x": 217.5,
+            "y": 371.015625
+          },
+          "box": {
+            "left": 67,
+            "right": 368,
+            "top": 360.515625,
+            "bottom": 381.515625
+          },
+          "clip": {
+            "left": 29,
+            "top": 323.75,
+            "right": 397,
+            "bottom": 795
+          },
+          "width": 1440,
+          "height": 900,
+          "disabled": false
+        }
+      }
+    },
+    {
+      "name": "orientacao_antes_de_abrir_1",
+      "messages": [
+        "Cena em 01/01/1995 UTC. IGRF14 aceita 01/01/2000 a 18/01/2027 UTC nesta versão. A época da cena está fora desse intervalo.",
+        "Cena em 01/01/1995 UTC. JRM33 aceita 01/01/2000 a 01/01/2030 UTC nesta versão. A época da cena está fora desse intervalo."
+      ]
+    },
+    {
+      "name": "copia_guardada_campo_joviano_e_volta_a_1995_1",
+      "utc": "2026-10-11T00:00:00.000000Z",
+      "field_T": 0.00010407539028849549
+    },
+    {
+      "name": "diferencas_visiveis_1.5",
+      "rows": [
+        "Sol · mesma massa, posição e velocidade",
+        "Terra · Δmassa -2,98608E24 kg",
+        "Lua · Δmassa -1,46916E22 kg",
+        "Júpiter · mesma massa, posição e velocidade",
+        "Visitante do laboratório · presente só na segunda versão"
+      ],
+      "automatic": {
+        "title": {
+          "point": {
+            "x": 291.50000953674316,
+            "y": 275.7500009536743
+          },
+          "box": {
+            "left": 70.00000190734863,
+            "right": 513.0000171661377,
+            "top": 261.75,
+            "bottom": 289.75000190734863
+          },
+          "clip": {
+            "left": 43.00000190734863,
+            "top": 175.00000762939453,
+            "right": 551.0000324249268,
+            "bottom": 743.0000381469727
+          },
+          "width": 1440,
+          "height": 900,
+          "disabled": false
+        },
+        "first_row": {
+          "point": {
+            "x": 306.50001525878906,
+            "y": 330.75000858306885
+          },
+          "box": {
+            "left": 100.00000762939453,
+            "right": 513.0000228881836,
+            "top": 298.75000762939453,
+            "bottom": 362.75000953674316
+          },
+          "clip": {
+            "left": 43.00000190734863,
+            "top": 175.00000762939453,
+            "right": 551.0000324249268,
+            "bottom": 743.0000381469727
+          },
+          "width": 1440,
+          "height": 900,
+          "disabled": false
+        }
+      }
+    },
+    {
+      "name": "orientacao_antes_de_abrir_1.5",
+      "messages": [
+        "Cena em 01/01/1995 UTC. IGRF14 aceita 01/01/2000 a 18/01/2027 UTC nesta versão. A época da cena está fora desse intervalo.",
+        "Cena em 01/01/1995 UTC. JRM33 aceita 01/01/2000 a 01/01/2030 UTC nesta versão. A época da cena está fora desse intervalo."
+      ]
+    },
+    {
+      "name": "copia_guardada_campo_joviano_e_volta_a_1995_1.5",
+      "utc": "2026-10-11T00:00:00.000000Z",
+      "field_T": 0.00010407539028849549
+    },
+    {
+      "name": "relogio_do_Atlas_preservado_antes_da_recuperacao",
+      "utc": "2026-10-11T12:00:00.000Z"
+    },
+    {
+      "name": "fase_original_restaurada_e_retorno_ao_Atlas"
+    }
+  ],
+  "captures": [
+    {
+      "path": "output/native-laboratory-guidance-20261212b/diferencas-inicio-1.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "c8e38deac5b45b451e9c107bfa5165794513b21ec4e837ebcbd2450b1eb118db"
+    },
+    {
+      "path": "output/native-laboratory-guidance-20261212b/diferencas-1.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "c8e38deac5b45b451e9c107bfa5165794513b21ec4e837ebcbd2450b1eb118db"
+    },
+    {
+      "path": "output/native-laboratory-guidance-20261212b/epoca-1995-1.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "2506bdf34b93462111325ab5af8614c0e08c7ff03860deb9b84370427bb66006"
+    },
+    {
+      "path": "output/native-laboratory-guidance-20261212b/jupiter-2026-1.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "f2de14d866a6932614050f791c017bba04ce6009a2a1e3ed122f5890c94b7a64"
+    },
+    {
+      "path": "output/native-laboratory-guidance-20261212b/diferencas-inicio-1.5.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "069539bd33d270ff0f660e29e6847b519f05bb1c63a522cb1743135cda0cdd36"
+    },
+    {
+      "path": "output/native-laboratory-guidance-20261212b/diferencas-1.5.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "069539bd33d270ff0f660e29e6847b519f05bb1c63a522cb1743135cda0cdd36"
+    },
+    {
+      "path": "output/native-laboratory-guidance-20261212b/epoca-1995-1.5.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "847115325f83ede932077fc20457579d0552fda429c658b670728deee4f585b4"
+    },
+    {
+      "path": "output/native-laboratory-guidance-20261212b/jupiter-2026-1.5.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "164bb2763b0fdbe2562d303b09e66f242c7b46365b593a1b2c1bb324d988672f"
+    },
+    {
+      "path": "output/native-laboratory-guidance-20261212b/Atlas-restaurado.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "bbe2e441c832c4571a533972cba9736632b59d2b4b3b101e24f517cfae27aed4"
+    }
+  ],
+  "entries": [
+    {
+      "shortcut": "Iniciar-Cosmos2.cmd",
+      "app": 26628
+    },
+    {
+      "shortcut": "Abrir-Planetas.cmd",
+      "app": 26628
+    },
+    {
+      "shortcut": "Abrir-Planetas-e-Luas.cmd",
+      "app": 26628
+    }
+  ],
+  "protected_sha256": {
+    "output/original-flow-hotfix-product0.33.3/gravity-sessions/latest.json": "6b52e2d3474667b2cbafcb768fdcf1cd90b8e0f4299eb4905ed494e8acb6e038",
+    "output/original-flow-hotfix-product0.33.3/gravity-sessions/05162f59ec4743799d0af9096362a5d1.bin": "c5716f6ede18f0fb9747686f8515b6f058820c28cd336216b1e2bd26ac24974a",
+    "output/original-flow-hotfix-product0.33.3/build-manifest.json": "4c90a332e73f8671eaacd3604c2ddbea1cbeae75d182cd869d5f0abf5164a398",
+    "config/local-working-product.json": "04968dd7a18c12f16e12de80651d63f2c363fc25126d70ed1b68123b4ac2648e"
+  },
+  "javascript_errors": [],
+  "candidate": "0.33.3",
+  "sources_sha256": {
+    "scripts/verify-native-laboratory-guidance.py": "9e1b78047128182d3f0bdb9d72563f21642691bdedf2923fa36c45aecee21850",
+    "scripts/laboratory_input.py": "caa22d6a9aeba65aa419bfc2456ad3390358904c4a7283bae03aec6cfbc7fc15",
+    "evidence/laboratory-clock-selection-20261212a.json": "12c676cc2acbaceeccdd747cb3df2c4029cd62ef3eb110bafc43db1440214e8d"
+  },
+  "initial_zoom": "1",
+  "initial_atlas_utc": "2026-10-11T12:00:00.000Z",
+  "initial_clock": {
+    "utc": "2026-10-11T12:00:00.000Z",
+    "et": 844992069.1823514,
+    "paused": true
+  },
+  "step": "#ui-scale → 1",
+  "clock_samples": [
+    {
+      "scale": "1",
+      "before": {
+        "utc": "2026-10-11T12:00:00.000Z",
+        "et": 844992069.1823514,
+        "paused": true
+      },
+      "copy": "2026-10-11T00:00:00.000Z",
+      "after": {
+        "utc": "2026-10-11T12:00:00.000Z",
+        "et": 844992069.1823514,
+        "paused": true
+      }
+    },
+    {
+      "scale": "1.5",
+      "before": {
+        "utc": "2026-10-11T12:00:00.000Z",
+        "et": 844992069.1823514,
+        "paused": true
+      },
+      "copy": "2026-10-11T00:00:00.000Z",
+      "after": {
+        "utc": "2026-10-11T12:00:00.000Z",
+        "et": 844992069.1823514,
+        "paused": true
+      }
+    }
+  ],
+  "clock_before_recovery": {
+    "utc": "2026-10-11T12:00:00.000Z",
+    "et": 844992069.1823514,
+    "paused": true
+  },
+  "actions": [
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#experiment",
+      "x": 316,
+      "y": 62
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-tab-build",
+      "x": 97,
+      "y": 302
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#load"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#load"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#load"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#load"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#load",
+      "x": 290,
+      "y": 783
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#ui-scale-choice",
+      "x": 1240,
+      "y": 849
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"1\"][aria-disabled=\"false\"]",
+      "x": 1321,
+      "y": 730
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-tab-compare",
+      "x": 329,
+      "y": 302
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#simulation-branches summary",
+      "x": 213,
+      "y": 660
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-first-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-first-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-first-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-first-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-first-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#branch-first-choice",
+      "x": 208,
+      "y": 779
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"branch:2ca766b6977140d1ac06133b051ffe97\"][aria-disabled=\"false\"]",
+      "x": 202,
+      "y": 554
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-second-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-second-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#branch-second-choice",
+      "x": 208,
+      "y": 768
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "[role=option][data-choice-value=\"branch:f3b3b11b7b5445afbf1ed7a69ef1aae1\"][aria-disabled=\"false\"]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "[role=option][data-choice-value=\"branch:f3b3b11b7b5445afbf1ed7a69ef1aae1\"][aria-disabled=\"false\"]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "[role=option][data-choice-value=\"branch:f3b3b11b7b5445afbf1ed7a69ef1aae1\"][aria-disabled=\"false\"]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "[role=option][data-choice-value=\"branch:f3b3b11b7b5445afbf1ed7a69ef1aae1\"][aria-disabled=\"false\"]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "[role=option][data-choice-value=\"branch:f3b3b11b7b5445afbf1ed7a69ef1aae1\"][aria-disabled=\"false\"]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "[role=option][data-choice-value=\"branch:f3b3b11b7b5445afbf1ed7a69ef1aae1\"][aria-disabled=\"false\"]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "[role=option][data-choice-value=\"branch:f3b3b11b7b5445afbf1ed7a69ef1aae1\"][aria-disabled=\"false\"]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"branch:f3b3b11b7b5445afbf1ed7a69ef1aae1\"][aria-disabled=\"false\"]",
+      "x": 202,
+      "y": 719
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-compare"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-compare"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-compare"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-compare"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#branch-compare",
+      "x": 208,
+      "y": 776
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#branch-body-differences li:last-child",
+      "x": 218,
+      "y": 507
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-tab-observe",
+      "x": 213,
+      "y": 302
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-tab-observe",
+      "x": 213,
+      "y": 302
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#open-layers",
+      "x": 208,
+      "y": 491
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#layers-body-choice",
+      "x": 208,
+      "y": 576
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"exp:0690e85773b8447ab5c291b9a93411ec:naif:399\"][aria-disabled=\"false\"]",
+      "x": 208,
+      "y": 626
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#layers-body-choice",
+      "x": 208,
+      "y": 576
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"exp:0690e85773b8447ab5c291b9a93411ec:naif:599\"][aria-disabled=\"false\"]",
+      "x": 208,
+      "y": 664
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#layers-compatible-copy",
+      "x": 208,
+      "y": 707
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#layers-create"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#layers-create"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#layers-create"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#layers-create"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#layers-create",
+      "x": 208,
+      "y": 771
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#layers-magnetic-visible",
+      "x": 58,
+      "y": 743
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-edit",
+      "x": 213,
+      "y": 456
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-tab-compare",
+      "x": 329,
+      "y": 302
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-restore-baseline"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-restore-baseline"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-restore-baseline"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-restore-baseline"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#workspace-restore-baseline"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#workspace-restore-baseline"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#workspace-restore-baseline"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-restore-baseline",
+      "x": 208,
+      "y": 335
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#ui-scale-choice",
+      "x": 1240,
+      "y": 849
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"1.5\"][aria-disabled=\"false\"]",
+      "x": 1321,
+      "y": 806
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-tab-compare",
+      "x": 447,
+      "y": 432
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#branch-first-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#branch-first-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#branch-first-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#branch-first-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-first-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-first-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-first-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-first-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-first-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-first-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#branch-first-choice",
+      "x": 292,
+      "y": 724
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"branch:2ca766b6977140d1ac06133b051ffe97\"][aria-disabled=\"false\"]",
+      "x": 286,
+      "y": 362
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-second-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-second-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#branch-second-choice",
+      "x": 292,
+      "y": 728
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"branch:f3b3b11b7b5445afbf1ed7a69ef1aae1\"][aria-disabled=\"false\"]",
+      "x": 286,
+      "y": 670
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-compare"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-compare"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-compare"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-compare"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#branch-compare"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#branch-compare",
+      "x": 292,
+      "y": 736
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#branch-body-differences li:last-child",
+      "x": 307,
+      "y": 553
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-tab-observe",
+      "x": 292,
+      "y": 212
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#layers-body-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#layers-body-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#layers-body-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#layers-body-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#layers-body-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#layers-body-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#layers-body-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#layers-body-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#layers-body-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#layers-body-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#layers-body-choice",
+      "x": 292,
+      "y": 249
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"exp:0690e85773b8447ab5c291b9a93411ec:naif:399\"][aria-disabled=\"false\"]",
+      "x": 292,
+      "y": 289
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#layers-body-choice",
+      "x": 292,
+      "y": 249
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"exp:0690e85773b8447ab5c291b9a93411ec:naif:599\"][aria-disabled=\"false\"]",
+      "x": 292,
+      "y": 337
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#layers-compatible-copy",
+      "x": 292,
+      "y": 413
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#layers-create"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#layers-create"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#layers-create"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#layers-create"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#layers-create"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -120,
+      "target": "#layers-create"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#layers-create",
+      "x": 292,
+      "y": 729
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#layers-magnetic-visible",
+      "x": 86,
+      "y": 312
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#workspace-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#workspace-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#workspace-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#workspace-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#workspace-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 120,
+      "target": "#workspace-edit"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-edit",
+      "x": 292,
+      "y": 188
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-tab-compare",
+      "x": 447,
+      "y": 212
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-restore-baseline",
+      "x": 292,
+      "y": 671
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#atlas",
+      "x": 314,
+      "y": 93
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#ui-scale-choice",
+      "x": 1141,
+      "y": 824
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"1\"][aria-disabled=\"false\"]",
+      "x": 1264,
+      "y": 674
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "accepted": true,
+  "completed": true,
+  "checks": [
+    {
+      "name": "comparacao_de_quatro_e_cinco_corpos_no_mesmo_instante",
+      "rows": [
+        {
+          "id": "exp:32f3dcdfa7b1421c88a30f9a94543686:naif:10",
+          "available_in_first": true,
+          "available_in_second": true,
+          "delta_position_m": [
+            0,
+            0,
+            0
+          ],
+          "delta_velocity_m_s": [
+            0,
+            0,
+            0
+          ],
+          "delta_mass_kg": 0
+        },
+        {
+          "id": "exp:32f3dcdfa7b1421c88a30f9a94543686:naif:399",
+          "available_in_first": true,
+          "available_in_second": true,
+          "delta_position_m": [
+            0,
+            0,
+            0
+          ],
+          "delta_velocity_m_s": [
+            0,
+            0,
+            0
+          ],
+          "delta_mass_kg": -2.986084200170805e+24
+        },
+        {
+          "id": "exp:32f3dcdfa7b1421c88a30f9a94543686:naif:301",
+          "available_in_first": true,
+          "available_in_second": true,
+          "delta_position_m": [
+            0,
+            0,
+            0
+          ],
+          "delta_velocity_m_s": [
+            0,
+            0,
+            0
+          ],
+          "delta_mass_kg": -1.4691578454669403e+22
+        },
+        {
+          "id": "exp:32f3dcdfa7b1421c88a30f9a94543686:naif:599",
+          "available_in_first": true,
+          "available_in_second": true,
+          "delta_position_m": [
+            0,
+            0,
+            0
+          ],
+          "delta_velocity_m_s": [
+            0,
+            0,
+            0
+          ],
+          "delta_mass_kg": 0
+        },
+        {
+          "id": "exp:c315f759ee4644faa51e2ba6d1416c45:body:c15bd9e02aa641d99e20cbc4a6599319",
+          "available_in_first": false,
+          "available_in_second": true
+        }
+      ]
+    },
+    {
+      "name": "fase_original_restaurada_e_retorno_ao_Atlas"
+    }
+  ],
+  "captures": [
+    {
+      "path": "output/laboratory-archived-comparison-20261210a/comparacao-1.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "dfc38c3be4fe04d26291d9728ff2f166f930dde166a8f154bcd24f38376a60d4"
+    }
+  ],
+  "attempts": [
+    {
+      "ui": {
+        "first": "branch:2ca766b6977140d1ac06133b051ffe97",
+        "second": "branch:f3b3b11b7b5445afbf1ed7a69ef1aae1",
+        "disabled": false,
+        "focused": "",
+        "notice": "Arquivo confirmado.",
+        "result": "initial_subset_barycenter_inertial_axes_J2000\nInstantes finais: 0.00000e+0 / 0.00000e+0 s.\nDiferenças dos estados finais calculadas no mesmo instante físico.\n1 identidades ausentes de um dos ramos; leituras indisponíveis ficam como lacunas.",
+        "error": "",
+        "pending": false,
+        "comparedFirst": "branch:2ca766b6977140d1ac06133b051ffe97",
+        "comparedSecond": "branch:f3b3b11b7b5445afbf1ed7a69ef1aae1"
+      },
+      "requests": [
+        "{\"command\":\"pause\"}",
+        "{\"system_id\":\"19d87a5e9f134456a5bce436593a57b3\",\"edit_token\":\"3ad2c552df5b4938bb7fcd3c86d6bbe5\",\"revision\":0,\"expected_time\":0,\"frame\":\"initial_subset_barycenter_inertial_axes_J2000\",\"command\":\"compare_branches\",\"first_id\":\"branch:2ca766b6977140d1ac06133b051ffe97\",\"second_id\":\"branch:f3b3b11b7b5445afbf1ed7a69ef1aae1\"}"
+      ]
+    }
+  ],
+  "initial_zoom": "1",
+  "step": "#atlas",
+  "selected": {
+    "first": "branch:2ca766b6977140d1ac06133b051ffe97",
+    "second": "branch:f3b3b11b7b5445afbf1ed7a69ef1aae1",
+    "disabled": false,
+    "focused": "branch-second-choice",
+    "notice": "Sessão restaurada e pausada.",
+    "result": "",
+    "error": "",
+    "pending": false
+  },
+  "actions": [
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#experiment",
+      "x": 316,
+      "y": 62
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-tab-build",
+      "x": 97,
+      "y": 302
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#load"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#load"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#load",
+      "x": 290,
+      "y": 789
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#ui-scale-choice",
+      "x": 1240,
+      "y": 849
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"1\"][aria-disabled=\"false\"]",
+      "x": 1321,
+      "y": 730
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-tab-compare",
+      "x": 329,
+      "y": 302
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#simulation-branches summary",
+      "x": 213,
+      "y": 660
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#branch-first-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#branch-first-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#branch-first-choice",
+      "x": 208,
+      "y": 738
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"branch:2ca766b6977140d1ac06133b051ffe97\"][aria-disabled=\"false\"]",
+      "x": 202,
+      "y": 471
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#branch-second-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#branch-second-choice",
+      "x": 208,
+      "y": 689
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "[role=option][data-choice-value=\"branch:f3b3b11b7b5445afbf1ed7a69ef1aae1\"][aria-disabled=\"false\"]"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"branch:f3b3b11b7b5445afbf1ed7a69ef1aae1\"][aria-disabled=\"false\"]",
+      "x": 202,
+      "y": 631
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#branch-compare"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#branch-compare",
+      "x": 208,
+      "y": 737
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#ui-scale-choice",
+      "x": 1240,
+      "y": 849
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"1\"][aria-disabled=\"false\"]",
+      "x": 1321,
+      "y": 730
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#atlas",
+      "x": 240,
+      "y": 62
+    }
+  ],
+  "protected_sha256": {
+    "output/original-flow-hotfix-product0.33.1/gravity-sessions/latest.json": "6b52e2d3474667b2cbafcb768fdcf1cd90b8e0f4299eb4905ed494e8acb6e038",
+    "output/original-flow-hotfix-product0.33.1/gravity-sessions/05162f59ec4743799d0af9096362a5d1.bin": "c5716f6ede18f0fb9747686f8515b6f058820c28cd336216b1e2bd26ac24974a"
+  }
+}

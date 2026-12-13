@@ -1,0 +1,47 @@
+{
+  "format": "c204.gaia-star-index/0.1.0",
+  "acquisition_label": "20261127e",
+  "source_admission": "evidence/c204-stars-acquisition-audit-20261127e.json",
+  "rows": 100000,
+  "database_sha256": "982355edcb8c59c74a67f9194955cb17e3c43935371915f81d26288b68f35aaf",
+  "adapter_sha256": "ddb75311318208340853f349a93c6f90f60ed489db543fabae37dafa421802a5",
+  "raw_file": "output/c204-stars-acquisition-20261127e/gaia-dr3.csv",
+  "raw_sha256": "9aa6cc0158c43841cd4f98b734c07e2678897cea2264c8ceb579b698675b4ab7",
+  "source_sha256": {
+    "scripts/c204_stars_recipe_v1.py": "00b67b243100216f9c25e876474d51a653be00d8374e82765eaa91a21fa45106",
+    "C2-04-ESTRELAS-CONTRATO-20261127.md": "7b2d722e73570a510762bb4dec52df074429067065c3466f9a5a1646a40fcb6b",
+    "scripts/c204_stars_recipe_v2.py": "eef703e97cf252b25b075fb4951ae39f62ec73ab1ed5be6cfcd741715c00576b",
+    "C2-04-ESTRELAS-AQUISICAO-C-20261127.md": "cf54beecb5931d6858decff25c6bbe1d6afd0dfa8343815bf6931fd842759dd2",
+    "output/c204-stars-staging-v1/app/star_catalogue.py": "ddb75311318208340853f349a93c6f90f60ed489db543fabae37dafa421802a5",
+    "scripts/build-c204-stars-index-v2.py": "ca9521801e4839502ed7e7f4e36a820c226663e0f10321146aeeae3d6209e77e",
+    "evidence/c204-stars-acquisition-20261127e.json": "e7205d394b1ae67a99fb0df442935bdc5fdec84bf5485ea702554cd0deab88e5",
+    "evidence/c204-stars-acquisition-audit-20261127e.json": "908efb4510381ec0ba28ba7c36272818ce413e3937d79ea77e5066e24f9f0f48"
+  },
+  "selection": "SELECT TOP 100000 source_id,solution_id,designation,ref_epoch,ra,ra_error,dec,dec_error,parallax,parallax_error,parallax_over_error,ruwe,astrometric_params_solved,pmra,pmra_error,pmdec,pmdec_error,radial_velocity,radial_velocity_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,bp_rp,ra_dec_corr,ra_parallax_corr,ra_pmra_corr,ra_pmdec_corr,dec_parallax_corr,dec_pmra_corr,dec_pmdec_corr,parallax_pmra_corr,parallax_pmdec_corr,pmra_pmdec_corr FROM gaiadr3.gaia_source WHERE parallax > 5 AND parallax_over_error >= 50 AND ruwe < 1.4 AND astrometric_params_solved IN (31,95) AND phot_g_mean_mag IS NOT NULL ORDER BY parallax DESC,source_id ASC",
+  "epoch": {
+    "julian_year": 2016.0,
+    "scale": "TCB"
+  },
+  "frame": "ICRS",
+  "units": {
+    "angles": "deg",
+    "parallax": "mas",
+    "position": "pc",
+    "proper_motion": "mas/Julian_year",
+    "radial_velocity": "km/s"
+  },
+  "position_method": "inverse_parallax",
+  "sigma_method": "linearized_formal_parallax_only",
+  "limitations": [
+    "No parallax zero-point correction or Bayesian prior",
+    "No systematic or3D covariance propagation",
+    "Catalog epoch only; no kinematic propagation",
+    "Quality-selected subset, not complete nearby-star census"
+  ],
+  "attribution": "ESA/Gaia/DPAC; acquisition via ARI Gaia Services",
+  "source_urls": [
+    "https://gaia.ari.uni-heidelberg.de/help.html",
+    "https://gaia.aip.de/metadata/gaiadr3/gaia_source/",
+    "https://gaia.aip.de/cms/credit/"
+  ]
+}

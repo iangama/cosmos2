@@ -1,0 +1,49 @@
+{
+  "accepted": true,
+  "completed": true,
+  "candidate": "0.36.1",
+  "sources_sha256": {
+    "evidence/native-laboratory-samples-20261212a.json": "fd0bc31de40d70eb64d2426812cf4e6280d709207c8037bfc415181618bcb374",
+    "evidence/native-laboratory-studies-20261212a.json": "22975a3ff88837c5db01186002e43633a11408f91208616b519229258b5bc4a8",
+    "evidence/laboratory-samples-selection-20261212a.json": "bf0b033613b9faab93c894f4a3f19aed5b0d6a2c99786632e77750dbc0f48fd2",
+    "output/original-flow-hotfix-product0.36.1/build-manifest.json": "7898a25e9b95b6404e08734e545035322598748fb3fe8e50343f5836eff9412e",
+    "scripts/verify-laboratory-samples-delivery.py": "e66f0a5897820164f1c8a1b24d14c6369ce5e4c4f08a2120de4c76944aca3a1d"
+  },
+  "files": 300,
+  "admissions": 34,
+  "prior_gravity_and_study_files": 112,
+  "shortcuts": [
+    "Iniciar-Cosmos2.cmd",
+    "Abrir-Planetas.cmd",
+    "Abrir-Planetas-e-Luas.cmd"
+  ],
+  "native_checks": {
+    "0.36.0": [
+      "copia_solar_fora_da_faixa_correcao_reproducao_e_visibilidade_1",
+      "copia_guardada_sem_substituir_exemplo",
+      "copia_electromagnetic_1",
+      "copia_strong_1",
+      "copia_weak_1",
+      "copia_stellar_1",
+      "reabertura_recalculo_restauracao_e_fechamento_1",
+      "copia_solar_fora_da_faixa_correcao_reproducao_e_visibilidade_1.5",
+      "copia_electromagnetic_1.5",
+      "copia_strong_1.5",
+      "copia_weak_1.5",
+      "copia_stellar_1.5",
+      "reabertura_recalculo_restauracao_e_fechamento_1.5",
+      "fase_original_restaurada_e_retorno_ao_Atlas"
+    ],
+    "0.36.1": [
+      "arquivo_antigo_sem_origem_inventada_1",
+      "origem_da_massa_reaberta_1",
+      "edicao_manual_desvincula_amostra_1",
+      "arquivo_antigo_sem_origem_inventada_1.5",
+      "origem_da_massa_reaberta_1.5",
+      "edicao_manual_desvincula_amostra_1.5",
+      "fase_original_restaurada_e_retorno_ao_Atlas"
+    ]
+  },
+  "captures": 27,
+  "scope": "Modelos independentes, gráficos, persistência e procedência da amostra de GM. Sem acoplamento à cena em evolução."
+}

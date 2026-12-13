@@ -1,0 +1,146 @@
+{
+  "scope": "Verificação do produto local pelo atalho Iniciar-Cosmos2.cmd. Ações com mouse/teclado do Windows, leituras de confirmação, sem troca de versão ou criação de ramos. Não certifica o percurso integral das camadas.",
+  "started_utc": "2026-12-04T10:34:57.654934+00:00",
+  "version": "0.33.0",
+  "session_started": "2026-12-04T10:32:55Z",
+  "save_before": {
+    "output/original-flow-hotfix-product0.33.0/gravity-sessions/latest.json": "6b52e2d3474667b2cbafcb768fdcf1cd90b8e0f4299eb4905ed494e8acb6e038",
+    "output/original-flow-hotfix-product0.33.0/gravity-sessions/05162f59ec4743799d0af9096362a5d1.bin": "c5716f6ede18f0fb9747686f8515b6f058820c28cd336216b1e2bd26ac24974a"
+  },
+  "checks": {
+    "bancada_de_forcas_pelo_Atlas": [
+      "◎\nGravidade\nCampo 3D e órbita",
+      "⊕\nEletromagnetismo\nCampos e cargas",
+      "◉\nNuclear forte\nReação e ligação nuclear",
+      "β\nNuclear fraca\nDecaimento e produtos",
+      "◍\nFontes binárias\nCampo somado e marés",
+      "∿\nDipolo planetário\nPartículas e espelhamento",
+      "⊙\nCampo terrestre\nIGRF14 por posição e época",
+      "☀\nRegião estelar\nRede pp-I e energia",
+      "↻\nCiclo CNO\nCatalisadores e neutrinos",
+      "◌\nLuz e relógios\nGeodésicas e curvatura",
+      "⇌\nFusão e canais\nMisturas, produtos e energia",
+      "β\nDecaimentos e cadeias\nRamos, alimentação e neutrinos",
+      "◉\nLente pontual\nFonte, lente, observador e imagens",
+      "◉\nÓrbitas e relógios\nNewton, precessão e tempo próprio"
+    ],
+    "exemplo_pronto_em_Montar": {
+      "modelo": "Encontro hiperbólico",
+      "corpos": [
+        "Massa A",
+        "Massa B"
+      ],
+      "leitura": "Encontro hiperbólico · condições iniciais preservadas. Par Massa A / Massa B: energia específica 3.31781e+6 J/kg · aproximando. Erro E relativo: 0.00000e+0."
+    }
+  },
+  "captures": [],
+  "last_action": "#atlas",
+  "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 62, in <module>\n  File \"<stdin>\", line 37, in click\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\ordinary_native_input_v10.py\", line 23, in click\n    assert row and row['width']>0 and row['height']>0 and not row['disabled'],(selector,row)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('#composer-prepare', {'x': 207.5, 'y': 1334.390625, 'width': 321, 'height': 41, 'clip': {'left': 29, 'top': 323.75, 'right': 397, 'bottom': 795}, 'vw': 1440, 'vh': 900, 'disabled': True, 'hitTarget': False, 'effectiveZoom': 1})\n",
+  "recovered_save_after_check": true,
+  "final_mode": "atlas",
+  "final_scale": "1",
+  "final_phase_matches_saved": true,
+  "save_after": {
+    "output/original-flow-hotfix-product0.33.0/gravity-sessions/latest.json": "6b52e2d3474667b2cbafcb768fdcf1cd90b8e0f4299eb4905ed494e8acb6e038",
+    "output/original-flow-hotfix-product0.33.0/gravity-sessions/05162f59ec4743799d0af9096362a5d1.bin": "c5716f6ede18f0fb9747686f8515b6f058820c28cd336216b1e2bd26ac24974a"
+  },
+  "saved_bytes_preserved": true,
+  "actions": [
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#forces",
+      "x": 425,
+      "y": 62
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "a.back",
+      "x": 1346,
+      "y": 40
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#experiment",
+      "x": 316,
+      "y": 62
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-tab-build",
+      "x": 97,
+      "y": 302
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-examples",
+      "x": 208,
+      "y": 431
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#gravity-experience-choice",
+      "x": 208,
+      "y": 414
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"flyby\"][aria-disabled=\"false\"]",
+      "x": 208,
+      "y": 465
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#load-gravity-experience",
+      "x": 208,
+      "y": 560
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-tab-build",
+      "x": 97,
+      "y": 302
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#load"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#load"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#load"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#load",
+      "x": 290,
+      "y": 773
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#atlas",
+      "x": 240,
+      "y": 62
+    }
+  ],
+  "finished_utc": "2026-12-04T10:35:05.682486+00:00"
+}

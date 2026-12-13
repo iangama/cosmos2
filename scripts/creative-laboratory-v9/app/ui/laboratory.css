@@ -1,0 +1,91 @@
+/* One laboratory panel; existing controls keep their IDs and scientific owners. */
+body.creative-laboratory #lab-panel:not([hidden]){display:block!important;width:370px;max-width:calc(100% - 48px);padding:0;overflow:hidden;background:#091822;border:1px solid #304b5b;border-radius:12px}
+#workspace-shell{height:100%;display:flex;flex-direction:column;min-height:0}
+.workspace-heading{display:flex;justify-content:space-between;gap:10px;padding:16px 18px 5px;flex-shrink:0}
+#lab-panel .workspace-heading h1{font-size:23px;margin:3px 0}.workspace-heading .eyebrow{font-size:9px;margin:0}
+.workspace-heading button{align-self:start;border:1px solid #35546a;border-radius:5px;padding:7px;background:#142e3e;color:#bcdde6;font-size:12px}
+#workspace-state{margin:4px 18px;font-size:12px;line-height:1.5;color:#a9dbe0;font-variant-numeric:tabular-nums;white-space:pre-line;flex-shrink:0}
+.workspace-transport{display:flex;gap:8px;padding:3px 18px;flex-shrink:0}.workspace-transport button{flex:1;padding:9px 6px;background:#253d4e;border:1px solid #35546a;border-radius:6px;font-size:13px;color:#d3e6ee}.workspace-transport button.primary{background:#68c9ca;color:#112f3b}
+#workspace-shell>#workspace-resume,#workspace-shell>#workspace-edit{margin:4px 18px;width:calc(100% - 36px);flex-shrink:0;font-size:12px;padding:8px}
+#workspace-reference-state{margin:4px 18px 6px!important;font-size:11px!important;flex-shrink:0}
+#workspace-error{color:#ffc477;font-size:12px;line-height:1.5;white-space:pre-line;overflow-wrap:anywhere;margin:4px 18px;flex-shrink:0;max-height:95px;overflow:auto}#workspace-error:empty{display:none}
+.workspace-tabs{display:flex;gap:4px;padding:10px 12px 0;border-bottom:1px solid #304b5b;flex-shrink:0}.workspace-tabs button{flex:1;background:transparent;color:#9fb9c9;padding:10px 6px;font-size:14px;border:0;border-bottom:2px solid transparent}.workspace-tabs button[aria-selected=true]{color:#a7eeee;border-color:#7bd4d5;background:#132c39;border-radius:6px 6px 0 0}
+.workspace-page{padding:16px 18px 20px;min-height:0;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:#385565 #10212e;flex:1}
+#lab-panel .workspace-page .intro{display:block!important;font-size:12px;line-height:1.65;margin:0 0 12px}
+.workspace-start{display:grid;gap:7px;margin-bottom:10px}.workspace-start button{padding:10px;border:1px solid #35546a;background:#152f3e;border-radius:6px;color:#c0e5e9;font-size:13px;text-align:left}
+#workspace-shell details{padding-top:13px;margin-top:13px;border-top:1px solid #304b5b}#workspace-shell summary{font-size:14px;line-height:1.5;cursor:pointer;color:#b5dce6}#workspace-shell .field{font-size:12px;margin-top:12px}#workspace-shell .field input,#workspace-shell .field select{font-size:14px;padding:9px}#workspace-shell .field-help{font-size:12px!important;line-height:1.65!important}
+#workspace-shell button:disabled{opacity:.45;cursor:default}#workspace-shell fieldset:disabled{opacity:.6}#workspace-shell fieldset:disabled button{opacity:1}
+#composer-panel legend{font-size:12px;line-height:1.6;color:#a7c1d0;margin-top:8px}#composer-list{padding-left:23px;margin:12px 0;list-style:decimal}#composer-list li{font-size:12px;line-height:1.6;padding:7px 0;color:#d2e5eb;border-bottom:1px solid #263e4b}#composer-list button{display:block;padding:4px 8px;margin-top:5px;border:1px solid #35546a;background:#152d3b;color:#b2d8de;border-radius:4px;font-size:11px}
+.workspace-reading{font-size:12px;line-height:1.65;white-space:pre-line;overflow-wrap:anywhere;color:#accbd5}
+#lab-panel #spatial-panel,#lab-panel #layers-panel{position:static;inset:auto;width:100%;max-width:none;padding:0;overflow:visible;z-index:auto;background:transparent;border:0;box-shadow:none}
+#lab-panel #lab-details{position:static;inset:auto;width:auto;max-height:none;margin:12px 0 0;padding:0;border:0;background:transparent;box-shadow:none;overflow:visible}
+body.creative-laboratory #lab-panel #lab-details:not([hidden]){display:block!important}
+#workspace-shell .spatial-heading h1,#workspace-shell .layers-heading h1{font-size:19px}#workspace-shell #spatial-panel-close,#workspace-shell #layers-panel-close{font-size:11px}#workspace-shell #spatial-leave,#workspace-shell #layers-leave{position:static;box-shadow:none}
+body.creative-laboratory.spatial-active #lab-panel:not([hidden]),body.creative-laboratory.layers-active #lab-panel:not([hidden]){display:block!important}
+body.creative-laboratory.spatial-active nav button#experiment{pointer-events:auto;opacity:1}
+body.creative-laboratory.layers-active #lab-panel #spatial-panel:not([hidden]){display:block!important}
+body.creative-laboratory #panel-toggle{display:none!important}
+body.creative-laboratory.workspace-collapsed #lab-panel:not([hidden]){display:none!important}
+#workspace-reopen{pointer-events:auto;position:absolute;left:24px;top:116px;z-index:8;padding:12px 16px;border:1px solid #426475;border-radius:9px;background:#091822;color:#bcf0ed;font-size:14px}
+#workspace-shell :is(button,input,select,summary):focus-visible,#workspace-reopen:focus-visible{outline:2px solid #8dd6dc;outline-offset:2px}
+body.large-ui.creative-laboratory #lab-panel{width:340px}.large-ui #workspace-shell .workspace-heading h1{font-size:20px}.large-ui .workspace-heading{padding-top:12px}.large-ui .workspace-tabs{padding-top:6px}.large-ui .workspace-tabs button{padding:8px 4px}.large-ui .workspace-page{padding-top:12px}.large-ui #workspace-shell .field-help{font-size:11px!important}
+@media(max-height:650px){.workspace-heading{padding-top:10px}#lab-panel .workspace-heading h1{font-size:20px}.workspace-tabs{padding-top:5px}.workspace-tabs button{padding:8px 4px}#workspace-state{font-size:11px}#workspace-reference-state{font-size:10px!important}.workspace-page{padding-top:10px}}
+
+/* Preserve the existing dedicated particle/stellar views until their adapters join the laboratory. */
+body.creative-laboratory.particle-active #lab-panel:not([hidden]),body.creative-laboratory.zone-active #lab-panel:not([hidden]),body.particle-active #workspace-reopen,body.zone-active #workspace-reopen{display:none!important}
+
+/* At larger interface scales, the heading and reference controls share the
+   scrollbar with the instrument, so a full wheel step stays inside the panel. */
+body.creative-laboratory.large-ui #workspace-shell {
+  display: block;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #385565 #10212e;
+}
+
+body.creative-laboratory.large-ui .workspace-page {
+  overflow: visible;
+}
+
+body.creative-laboratory.large-ui .workspace-tabs {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #091822;
+}
+
+#branch-results {scroll-margin-block-start:12px}
+#branch-results h3 {font-size:1rem;margin:12px 0 6px}
+#branch-body-differences {padding-inline-start:1.25em;margin:0}
+#branch-body-differences li {margin-block:5px;overflow-wrap:anywhere}
+body.creative-laboratory.large-ui #branch-results {scroll-margin-block-start:58px}
+#event-schedule {border-top:1px solid #304b5b;margin-top:16px;padding-top:12px}
+#event-title {font-size:15px;margin:0}
+#event-list,#event-applied {padding-left:20px;font-size:13px;line-height:1.55;overflow-wrap:anywhere}
+#event-list li,#event-applied li {padding:10px 0;border-bottom:1px solid #263e4b;white-space:pre-line}
+#event-list button {display:block;margin-top:8px;padding:8px 12px;background:#152d3b;color:#b9e8ef;border:1px solid #385565;border-radius:6px}
+#event-error,#event-feedback[role=alert] {color:#ffc477;font-size:13px;line-height:1.5}
+#event-history-title {font-size:14px;margin:12px 0 0;color:#b4e5ec}
+#event-feedback {scroll-margin-block-start:14px;overflow-wrap:anywhere}
+body.creative-laboratory.large-ui #event-feedback {scroll-margin-block-start:58px}
+#workspace-agenda[hidden] {display:none}
+#empty-scene {
+  width:min(420px,90%);
+  max-height:calc(90vh / var(--ui-scale,1));
+  overflow:auto;
+  pointer-events:auto;
+  padding:22px;
+  color:#e9f4fc;
+  border:1px solid #385565;
+  border-radius:12px;
+  background:#091822;
+}
+#empty-scene::backdrop {background:#030c14ed;pointer-events:auto}
+#empty-form {display:grid;gap:12px;font-size:14px;line-height:1.5}
+#empty-form p,#empty-form h2 {margin:0}
+#empty-form p {color:#b2cedb}
+#empty-form input {display:block;width:100%;margin-top:4px;background:#102635;color:#f1f8fd;border:1px solid #365568;border-radius:6px;padding:10px}
+#empty-form #empty-error {color:#ffcf86}
+#empty-form button {margin:0;padding:10px}
+body.creative-laboratory.large-ui #composer-panel {scroll-margin-block-start:50px}

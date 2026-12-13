@@ -1,0 +1,558 @@
+{
+  "scope": "Percurso gravitacional em 100% e navegação de instrumentos em 150% pelos controles do Windows.",
+  "version": "0.33.0",
+  "launcher": "Iniciar-Cosmos2.cmd",
+  "session_started": "2026-12-04T10:32:55Z",
+  "checks": {
+    "alterar_uma_coisa": {
+      "modelo": "Encontro hiperbólico",
+      "alteracao": "Metade da massa de Massa A. Massa B, posições e velocidades preservadas na precisão numérica.",
+      "t_canonico": 0,
+      "antes_J_kg": 3317810.999999996,
+      "depois_J_kg": 4668498.339107172,
+      "leitura_antes": "Encontro hiperbólico · condições iniciais preservadas. Par Massa A / Massa B: energia específica 3.31781e+6 J/kg · aproximando. Erro E relativo: 0.00000e+0.",
+      "leitura_depois": "Encontro hiperbólico · CONDIÇÕES MODIFICADAS. Par Massa A / Massa B: energia específica 4.66850e+6 J/kg · aproximando. Erro E relativo: 0.00000e+0."
+    },
+    "evoluir_e_pausar": {
+      "tempo_de_modelo_apos_pausa": 0.06333333333333334
+    },
+    "carregar_original": {
+      "corpos": [
+        "Sol",
+        "Terra",
+        "Lua",
+        "Júpiter"
+      ],
+      "tempo": 0.0,
+      "revisao": 0,
+      "epoca": "1995-01-01T00:00:00.000Z",
+      "fase_igual": true
+    },
+    "comparar_duas_versoes_arquivadas_em_100": {
+      "leitura": "initial_subset_barycenter_inertial_axes_J2000\nInstantes finais: 0.00000e+0 / 0.00000e+0 s.\nDiferenças dos estados finais calculadas no mesmo instante físico.\n1 identidades ausentes de um dos ramos; leituras indisponíveis ficam como lacunas.",
+      "versoes": [
+        "Ponto de partida do laboratório",
+        "Combinação: massa e impulso"
+      ],
+      "linhas": 5
+    },
+    "navegacao_em_150": {
+      "secoes_abertas": [
+        "Observar",
+        "Malha espacial",
+        "Camadas",
+        "Comparar"
+      ],
+      "referencias_calculadas_neste_passo": false
+    }
+  },
+  "captures": [
+    {
+      "path": "output/creative-laboratory-review-20261204b/energia-do-par.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "a2a875f1dd1f688f6ae62d97f1824171f5122afd81a402680eeea91db2828b04"
+    }
+  ],
+  "previous_reviews": [
+    "evidence/creative-laboratory-review-20261204a.json",
+    "evidence/native-creative-laboratory-20261203e.json"
+  ],
+  "save_before": {
+    "output/original-flow-hotfix-product0.33.0/gravity-sessions/latest.json": "6b52e2d3474667b2cbafcb768fdcf1cd90b8e0f4299eb4905ed494e8acb6e038",
+    "output/original-flow-hotfix-product0.33.0/gravity-sessions/05162f59ec4743799d0af9096362a5d1.bin": "c5716f6ede18f0fb9747686f8515b6f058820c28cd336216b1e2bd26ac24974a"
+  },
+  "last_action": "#atlas",
+  "final_mode": "atlas",
+  "final_scale": "1",
+  "final_phase_matches_saved": true,
+  "save_after": {
+    "output/original-flow-hotfix-product0.33.0/gravity-sessions/latest.json": "6b52e2d3474667b2cbafcb768fdcf1cd90b8e0f4299eb4905ed494e8acb6e038",
+    "output/original-flow-hotfix-product0.33.0/gravity-sessions/05162f59ec4743799d0af9096362a5d1.bin": "c5716f6ede18f0fb9747686f8515b6f058820c28cd336216b1e2bd26ac24974a"
+  },
+  "saved_bytes_preserved": true,
+  "actions": [
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#experiment",
+      "x": 316,
+      "y": 62
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-tab-build",
+      "x": 97,
+      "y": 302
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-examples"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-examples"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-examples"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-examples"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-examples"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-examples",
+      "x": 208,
+      "y": 384
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#gravity-experience-choice",
+      "x": 208,
+      "y": 414
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"flyby\"][aria-disabled=\"false\"]",
+      "x": 208,
+      "y": 465
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#load-gravity-experience",
+      "x": 208,
+      "y": 560
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#composer-prepare"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#composer-prepare"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#composer-prepare"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#composer-prepare"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#composer-prepare"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#composer-prepare",
+      "x": 208,
+      "y": 709
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#composer-body-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#composer-body-choice",
+      "x": 208,
+      "y": 726
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"exp:1848e57bc72e4dea9eb18af30dae194d:body:f7c2e190d446433dace08f66d450418b\"][aria-disabled=\"false\"]",
+      "x": 208,
+      "y": 776
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#composer-kind-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#composer-kind-choice",
+      "x": 208,
+      "y": 677
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"mass_factor\"][aria-disabled=\"false\"]",
+      "x": 208,
+      "y": 727
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#composer-factor",
+      "x": 208,
+      "y": 752
+    },
+    {
+      "input": "Windows keyboard",
+      "key": 65,
+      "ctrl": true,
+      "alt": false,
+      "scancode": 30,
+      "extended": false
+    },
+    {
+      "input": "Windows keyboard",
+      "action": "type",
+      "characters": 3
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#composer-add"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#composer-add",
+      "x": 208,
+      "y": 677
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#composer-apply"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#composer-apply",
+      "x": 208,
+      "y": 756
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-examples"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-examples"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-examples"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-examples"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-examples"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-examples"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-examples"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-examples"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-examples"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-examples"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#workspace-examples"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-examples",
+      "x": 208,
+      "y": 384
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#rate-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#rate-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#rate-choice",
+      "x": 208,
+      "y": 666
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"0.1\"][aria-disabled=\"false\"]",
+      "x": 208,
+      "y": 717
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#play",
+      "x": 128,
+      "y": 250
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#play",
+      "x": 128,
+      "y": 250
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#rate-choice",
+      "x": 208,
+      "y": 666
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"1\"][aria-disabled=\"false\"]",
+      "x": 208,
+      "y": 755
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#load"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#load",
+      "x": 290,
+      "y": 773
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-tab-compare",
+      "x": 329,
+      "y": 302
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#simulation-branches summary",
+      "x": 213,
+      "y": 660
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#branch-first-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#branch-first-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#branch-first-choice",
+      "x": 208,
+      "y": 738
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"branch:0e3725f2c38e4e26874dafb1650539d3\"][aria-disabled=\"false\"]",
+      "x": 208,
+      "y": 422
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#branch-second-choice"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#branch-second-choice",
+      "x": 208,
+      "y": 689
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"branch:6bd29d2c291d443fbb3d994b8ac9ccb0\"][aria-disabled=\"false\"]",
+      "x": 208,
+      "y": 449
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#branch-compare"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#branch-compare",
+      "x": 208,
+      "y": 737
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#ui-scale-choice",
+      "x": 1240,
+      "y": 849
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"1.5\"][aria-disabled=\"false\"]",
+      "x": 1321,
+      "y": 806
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-tab-observe",
+      "x": 297,
+      "y": 432
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#open-spatial",
+      "x": 292,
+      "y": 628
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": 360,
+      "target": "#open-layers"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#open-layers",
+      "x": 292,
+      "y": 541
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#workspace-tab-compare",
+      "x": 456,
+      "y": 432
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#ui-scale-choice",
+      "x": 1141,
+      "y": 824
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "[role=option][data-choice-value=\"1\"][aria-disabled=\"false\"]",
+      "x": 1264,
+      "y": 674
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#atlas",
+      "x": 240,
+      "y": 62
+    }
+  ],
+  "finished_utc": "2026-12-04T10:36:47.461904+00:00",
+  "review_passed": true
+}

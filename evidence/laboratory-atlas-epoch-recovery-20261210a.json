@@ -1,0 +1,148 @@
+{
+  "checks": [
+    {
+      "name": "epoca_do_Atlas_restaurada",
+      "utc": "2026-10-11T12:00:00.000Z"
+    }
+  ],
+  "captures": [
+    {
+      "path": "output/laboratory-atlas-epoch-recovery-20261210a/Atlas-original.png",
+      "size": [
+        1440,
+        900
+      ],
+      "method": "Unedited Windows client-area capture",
+      "sha256": "a2a29a3a8a5250c2704149610b5405e328b25d0faa816161a40f00069da8de26"
+    }
+  ],
+  "source": "evidence/native-laboratory-guidance-20261210a.json",
+  "step": "#time-panel summary",
+  "actions": [
+    {
+      "input": "Windows window management",
+      "action": "Activate existing Cosmos2 after foreground-lock refusal"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#time-panel summary"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#time-panel summary"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#time-panel summary"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#time-panel summary"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#time-panel summary"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#time-panel summary"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#time-panel summary"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#time-panel summary"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#time-panel summary"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#time-panel summary"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#time-panel summary",
+      "x": 178,
+      "y": 778
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#atlas-epoch"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#atlas-epoch"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#atlas-epoch",
+      "x": 178,
+      "y": 749
+    },
+    {
+      "input": "Windows keyboard",
+      "key": 65,
+      "ctrl": true,
+      "alt": false,
+      "scancode": 30,
+      "extended": false
+    },
+    {
+      "input": "Windows keyboard",
+      "action": "type",
+      "characters": 19
+    },
+    {
+      "input": "Windows mouse",
+      "action": "wheel",
+      "delta": -360,
+      "target": "#apply-atlas-epoch"
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#apply-atlas-epoch",
+      "x": 178,
+      "y": 672
+    },
+    {
+      "input": "Windows mouse",
+      "action": "click",
+      "target": "#time-panel summary",
+      "x": 178,
+      "y": 403
+    }
+  ],
+  "accepted": true,
+  "completed": true
+}

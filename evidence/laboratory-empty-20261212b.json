@@ -1,0 +1,21 @@
+{
+  "installed": false,
+  "native_user_flow_accepted": false,
+  "checks": [
+    "recusa_atomica_e_corpo_em_repouso",
+    "restauracao_da_fase_com_agenda",
+    "preserva_32_reabre_128_restaura_primeiro_e_ultimo",
+    "recusa_129_preserva_todos_os_arquivos_e_a_fase"
+  ],
+  "sources_sha256": {
+    "scripts/verify-laboratory-empty.py": "9763da796a89ec089bcfd15382168eea35e2c2a9baa92d832936b54b2164c804",
+    "output/creative-laboratory-empty-staging/preparation.json": "bb6367739f28074d97ff92dc15e19891189a42075fb22476f738a0071a6447af",
+    "output/creative-laboratory-empty-staging/app/session.py": "8452da4c0611a76b9133b09ba006eb62269f96b7d38c856219051863c15f399a",
+    "output/creative-laboratory-empty-staging/app/branch_store.py": "c929d5b8dd08b49202c997d75cfdc68cd507df337fd6179cae20a4930d5b1a96"
+  },
+  "open_seconds": 0.04484369999408955,
+  "public_bytes": 49418,
+  "file_count": 386,
+  "completed": true,
+  "accepted": true
+}

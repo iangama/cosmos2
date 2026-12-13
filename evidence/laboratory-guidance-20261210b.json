@@ -1,0 +1,43 @@
+{
+  "accepted": true,
+  "completed": true,
+  "checks": [
+    {
+      "name": "nomes_originais_e_diferencas_de_cinco_corpos",
+      "names": [
+        "Sol",
+        "Terra",
+        "Lua",
+        "Júpiter",
+        "Visitante do laboratório"
+      ]
+    },
+    {
+      "name": "arquivo_divergente_nao_atribui_rotulos"
+    },
+    {
+      "name": "fronteiras_inclusivas_de_IGRF14",
+      "limits": [
+        "2000-01-01T00:00:00.000000Z",
+        "2027-01-18T00:00:00.000000Z"
+      ]
+    },
+    {
+      "name": "fronteiras_inclusivas_de_JRM33",
+      "limits": [
+        "2000-01-01T00:00:00Z",
+        "2030-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "name": "epoca_da_fase_evoluida_e_copia_de_2026",
+      "original": "1995-01-01T00:00:00.000000Z",
+      "evolved": "2026-10-11T00:00:00.000000Z"
+    }
+  ],
+  "sources_sha256": {
+    "scripts/verify-laboratory-guidance.py": "76aac7a1ce40d9506540725abfb144c79d3f4de621b265636c3a45fbc2c8375b",
+    "output/creative-laboratory-guidance-staging/preparation.json": "df5c2350a9d695137fe39a46aac3389c87c6b0960fe28804c878c01e58f4e17d",
+    "output/creative-laboratory-guidance-staging/app/laboratory_readings.py": "8c3682541bd1d811ae896dcad18f35c69f8fb19a439e779819908a12964d4134"
+  }
+}

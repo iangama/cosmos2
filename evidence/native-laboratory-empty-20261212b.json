@@ -1,0 +1,29 @@
+{
+  "accepted": false,
+  "completed": false,
+  "entries": [
+    {
+      "shortcut": "Iniciar-Cosmos2.cmd",
+      "app": 32984
+    },
+    {
+      "shortcut": "Abrir-Planetas.cmd",
+      "app": 32984
+    },
+    {
+      "shortcut": "Abrir-Planetas-e-Luas.cmd",
+      "app": 32984
+    }
+  ],
+  "checks": [],
+  "captures": [],
+  "javascript_errors": [],
+  "sources_sha256": {
+    "evidence/laboratory-empty-selection-20261212a.json": "0ad06376ecac1c5dd24b2baeb17439d035a9733e610d2c48d372b5e82e7af036",
+    "evidence/native-laboratory-overview-20261212b.json": "55790fdc55e87f6a9a10fa48cd6d0ee0028577cdd7d0f80b29330b7a77837ca7",
+    "scripts/verify-native-laboratory-empty-search.py": "f5f6ed574df6130edbaba5724f898ebf46d5c8d67fd12810cd16fba9e45b06fc",
+    "scripts/laboratory_input.py": "caa22d6a9aeba65aa419bfc2456ad3390358904c4a7283bae03aec6cfbc7fc15",
+    "scripts/verify-native-laboratory-events.py": "e0eac09d7849dbc2334c891b23232fd8b29bfa81f7d19653ace524f9747a7bf5"
+  },
+  "exception": "Traceback (most recent call last):\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\verify-native-laboratory-empty-search.py\", line 91, in main\n    assert all(sha(ROOT[row['path']])==row['sha256'] for row in prior['captures'])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Ian\\cosmos2\\scripts\\verify-native-laboratory-empty-search.py\", line 91, in <genexpr>\n    assert all(sha(ROOT[row['path']])==row['sha256'] for row in prior['captures'])\n                   ~~~~^^^^^^^^^^^^^\nTypeError: 'WindowsPath' object is not subscriptable\n"
+}
