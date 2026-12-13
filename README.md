@@ -44,6 +44,7 @@ Esta é uma versão de portfólio do projeto em desenvolvimento. A demonstraçã
 
 A seleção individual de estrelas na camada Gaia e a restauração conjunta de todos os componentes de um experimento continuam em desenvolvimento. Os exemplos das quatro forças têm domínios físicos próprios. A integração das quatro forças em uma única simulação dinâmica está fora do resultado demonstrado.
 
-Para gerar a apresentação a partir das evidências incluídas, execute `python3 portfolio/gerar.py` na raiz das fontes com Python 3.10 ou posterior. O gerador verifica os hashes dos quatro casos, das capturas e do código orbital. Usa apenas a biblioteca padrão.
+Para gerar a apresentação a partir das evidências incluídas, execute `python3 portfolio/gerar.py` na raiz das fontes com Python 3.10 ou posterior. O gerador verifica os hashes dos quatro casos, das capturas e do código orbital. Usa apenas a biblioteca padrão. (Planos de retomada no futuro e maior integração entre experimentos e visualização mas suspenso no dia 13/12/2026)
+
 
 Dados estelares de ESA/Gaia/DPAC obtidos via ARI. [Fontes e limites do recorte](C2-04-ESTRELAS-CONTRATO-20261127.md) · [Tecnologias e créditos](TERCEIROS.md) · [Conteúdo do snapshot](SNAPSHOT-GITHUB.md) · [Documentação de novembro](README-20261126.md)
